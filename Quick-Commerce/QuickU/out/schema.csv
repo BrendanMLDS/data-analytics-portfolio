@@ -1,0 +1,34 @@
+table,field,raw_type,parsed_type,distinct,missing,missing_pct,min,max
+transactions,sessions_id,int64,int64,37741,0,0.0,7,214114
+transactions,user_id,int64,int64,10672,0,0.0,1,11099
+transactions,transactions_id,int64,int64,37741,0,0.0,1,37741
+transactions,payment_method_id,int64,int64,5,0,0.0,1,5
+transactions,total_amount,int64,int64,669,0,0.0,0,427000
+transactions,transactions_timestamps,object,"datetime64[ns, UTC]",37719,0,0.0,2019-12-01 08:41:56+00:00,2022-12-31 23:24:55+00:00
+transactions,status,object,object,2,0,0.0,,
+transactions_item,transactions_id,int64,int64,37737,0,0.0,1,37741
+transactions_item,transaction_items_id,int64,int64,107664,0,0.0,1,107664
+transactions_item,product qty,int64,int64,10,0,0.0,1,10
+transactions_item,product amount,int64,int64,70,0,0.0,3500,156000
+transactions_item,product price,int64,int64,44,0,0.0,3500,100000
+transactions_item,product_id,int64,int64,75,0,0.0,1,75
+sessions,sessions_id,int64,int64,123248,0,0.0,1,214120
+sessions,user_id,int64,int64,11056,0,0.0,1,11101
+sessions,traffic_medium,object,object,5,15286,12.402635336881735,,
+sessions,visits_timestamps,object,"datetime64[ns, UTC]",123081,0,0.0,2019-12-01 02:04:56+00:00,2022-12-31 23:57:03+00:00
+sessions,traffic_source,object,object,5,0,0.0,,
+sessions,traffic_name,object,object,1,104483,84.77460080488122,,
+events,sessions_id,int64,int64,108609,0,0.0,3,214114
+events,event_id,int64,int64,132777,0,0.0,10,818361
+events,user_id,int64,int64,11074,0,0.0,1,11102
+events,event,object,object,3,0,0.0,,
+events,timestamp,object,"datetime64[ns, UTC]",132628,0,0.0,2019-12-01 03:48:27+00:00,2022-12-31 23:00:21+00:00
+users,user_id,int64,int64,11102,0,0.0,1,11102
+users,register_date,object,"datetime64[ns, UTC]",11102,0,0.0,2019-11-29 09:25:25+00:00,2022-12-30 04:50:14+00:00
+users,location,object,object,5,0,0.0,,
+users,age,int64,int64,51,0,0.0,15,65
+products,product_category,object,object,10,0,0.0,,
+products,product name,object,object,75,0,0.0,,
+products,product_id,int64,int64,75,0,0.0,1,75
+payment_method,payment_method,object,object,5,0,0.0,,
+payment_method,payment_method_id,int64,int64,5,0,0.0,1,5

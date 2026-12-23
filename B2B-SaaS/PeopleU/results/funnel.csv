@@ -1,0 +1,9 @@
+stage_id,stage,reached,progression
+101,leads_registered,3397,0.8510450397409479
+102,leads_qualification,2891,0.9014181943964026
+103,initial_communication_success,2606,0.8564850345356869
+104,approach_success,2232,0.8086917562724014
+105,discussion_success,1805,0.7706371191135734
+106,offer_sent,1391,0.794392523364486
+107,quotation_recieved,1105,0.8153846153846154
+108,deal_won,901,

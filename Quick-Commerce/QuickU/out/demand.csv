@@ -1,0 +1,361 @@
+month,product_category,sold,attempt_cancel
+2020-01,Bumbu Dapur,30,0
+2020-01,Daging Beku,33,2
+2020-01,Kebutuhan Pokok,41,7
+2020-01,Makanan Beku,44,3
+2020-01,Minuman,30,8
+2020-01,Paket Masak,54,8
+2020-01,Sayur & Buah,60,11
+2020-01,Snack,11,4
+2020-01,"Susu, Roti, dan Olahannya",28,5
+2020-01,Unggas,30,3
+2020-02,Bumbu Dapur,66,20
+2020-02,Daging Beku,71,6
+2020-02,Kebutuhan Pokok,76,12
+2020-02,Makanan Beku,61,7
+2020-02,Minuman,87,15
+2020-02,Paket Masak,74,17
+2020-02,Sayur & Buah,120,20
+2020-02,Snack,22,3
+2020-02,"Susu, Roti, dan Olahannya",53,13
+2020-02,Unggas,46,3
+2020-03,Bumbu Dapur,108,16
+2020-03,Daging Beku,97,18
+2020-03,Kebutuhan Pokok,123,20
+2020-03,Makanan Beku,122,17
+2020-03,Minuman,197,25
+2020-03,Paket Masak,117,31
+2020-03,Sayur & Buah,163,40
+2020-03,Snack,52,9
+2020-03,"Susu, Roti, dan Olahannya",89,12
+2020-03,Unggas,80,9
+2020-04,Bumbu Dapur,202,46
+2020-04,Daging Beku,164,35
+2020-04,Kebutuhan Pokok,192,46
+2020-04,Makanan Beku,178,35
+2020-04,Minuman,242,91
+2020-04,Paket Masak,215,28
+2020-04,Sayur & Buah,299,50
+2020-04,Snack,77,15
+2020-04,"Susu, Roti, dan Olahannya",198,38
+2020-04,Unggas,120,30
+2020-05,Bumbu Dapur,236,46
+2020-05,Daging Beku,209,51
+2020-05,Kebutuhan Pokok,251,56
+2020-05,Makanan Beku,238,53
+2020-05,Minuman,414,71
+2020-05,Paket Masak,254,58
+2020-05,Sayur & Buah,336,91
+2020-05,Snack,83,17
+2020-05,"Susu, Roti, dan Olahannya",264,48
+2020-05,Unggas,175,38
+2020-06,Bumbu Dapur,309,67
+2020-06,Daging Beku,258,62
+2020-06,Kebutuhan Pokok,252,60
+2020-06,Makanan Beku,287,58
+2020-06,Minuman,237,97
+2020-06,Paket Masak,343,67
+2020-06,Sayur & Buah,464,107
+2020-06,Snack,78,24
+2020-06,"Susu, Roti, dan Olahannya",283,65
+2020-06,Unggas,211,38
+2020-07,Bumbu Dapur,200,36
+2020-07,Daging Beku,178,29
+2020-07,Kebutuhan Pokok,163,30
+2020-07,Makanan Beku,180,33
+2020-07,Minuman,246,23
+2020-07,Paket Masak,222,38
+2020-07,Sayur & Buah,341,66
+2020-07,Snack,62,10
+2020-07,"Susu, Roti, dan Olahannya",164,25
+2020-07,Unggas,129,27
+2020-08,Bumbu Dapur,202,37
+2020-08,Daging Beku,183,32
+2020-08,Kebutuhan Pokok,186,37
+2020-08,Makanan Beku,195,39
+2020-08,Minuman,199,13
+2020-08,Paket Masak,249,50
+2020-08,Sayur & Buah,379,56
+2020-08,Snack,47,9
+2020-08,"Susu, Roti, dan Olahannya",185,36
+2020-08,Unggas,176,20
+2020-09,Bumbu Dapur,259,32
+2020-09,Daging Beku,204,45
+2020-09,Kebutuhan Pokok,261,44
+2020-09,Makanan Beku,203,44
+2020-09,Minuman,250,80
+2020-09,Paket Masak,264,50
+2020-09,Sayur & Buah,356,64
+2020-09,Snack,65,10
+2020-09,"Susu, Roti, dan Olahannya",210,44
+2020-09,Unggas,158,35
+2020-10,Bumbu Dapur,275,48
+2020-10,Daging Beku,251,40
+2020-10,Kebutuhan Pokok,276,51
+2020-10,Makanan Beku,263,37
+2020-10,Minuman,494,45
+2020-10,Paket Masak,332,59
+2020-10,Sayur & Buah,452,71
+2020-10,Snack,87,11
+2020-10,"Susu, Roti, dan Olahannya",244,50
+2020-10,Unggas,219,27
+2020-11,Bumbu Dapur,295,41
+2020-11,Daging Beku,268,42
+2020-11,Kebutuhan Pokok,261,49
+2020-11,Makanan Beku,274,49
+2020-11,Minuman,236,58
+2020-11,Paket Masak,339,59
+2020-11,Sayur & Buah,504,96
+2020-11,Snack,47,15
+2020-11,"Susu, Roti, dan Olahannya",245,46
+2020-11,Unggas,246,45
+2020-12,Bumbu Dapur,327,73
+2020-12,Daging Beku,280,54
+2020-12,Kebutuhan Pokok,284,48
+2020-12,Makanan Beku,306,56
+2020-12,Minuman,221,63
+2020-12,Paket Masak,326,90
+2020-12,Sayur & Buah,429,102
+2020-12,Snack,56,11
+2020-12,"Susu, Roti, dan Olahannya",241,55
+2020-12,Unggas,220,45
+2021-01,Bumbu Dapur,506,144
+2021-01,Daging Beku,579,167
+2021-01,Kebutuhan Pokok,604,164
+2021-01,Makanan Beku,537,168
+2021-01,Minuman,710,208
+2021-01,Paket Masak,702,208
+2021-01,Sayur & Buah,1046,262
+2021-01,Snack,142,49
+2021-01,"Susu, Roti, dan Olahannya",617,184
+2021-01,Unggas,461,144
+2021-02,Bumbu Dapur,543,191
+2021-02,Daging Beku,638,190
+2021-02,Kebutuhan Pokok,680,188
+2021-02,Makanan Beku,601,167
+2021-02,Minuman,708,208
+2021-02,Paket Masak,702,225
+2021-02,Sayur & Buah,1072,375
+2021-02,Snack,161,51
+2021-02,"Susu, Roti, dan Olahannya",645,218
+2021-02,Unggas,502,159
+2021-03,Bumbu Dapur,598,208
+2021-03,Daging Beku,670,235
+2021-03,Kebutuhan Pokok,713,247
+2021-03,Makanan Beku,593,223
+2021-03,Minuman,828,286
+2021-03,Paket Masak,735,306
+2021-03,Sayur & Buah,1092,405
+2021-03,Snack,172,53
+2021-03,"Susu, Roti, dan Olahannya",651,247
+2021-03,Unggas,505,170
+2021-04,Bumbu Dapur,252,71
+2021-04,Daging Beku,200,82
+2021-04,Kebutuhan Pokok,263,90
+2021-04,Makanan Beku,233,80
+2021-04,Minuman,206,82
+2021-04,Paket Masak,203,99
+2021-04,Sayur & Buah,273,130
+2021-04,Snack,54,19
+2021-04,"Susu, Roti, dan Olahannya",158,69
+2021-04,Unggas,164,74
+2021-05,Bumbu Dapur,203,58
+2021-05,Daging Beku,223,94
+2021-05,Kebutuhan Pokok,271,102
+2021-05,Makanan Beku,224,90
+2021-05,Minuman,233,62
+2021-05,Paket Masak,240,106
+2021-05,Sayur & Buah,419,155
+2021-05,Snack,72,25
+2021-05,"Susu, Roti, dan Olahannya",175,71
+2021-05,Unggas,185,73
+2021-06,Bumbu Dapur,235,107
+2021-06,Daging Beku,205,89
+2021-06,Kebutuhan Pokok,265,103
+2021-06,Makanan Beku,229,95
+2021-06,Minuman,299,122
+2021-06,Paket Masak,199,112
+2021-06,Sayur & Buah,364,167
+2021-06,Snack,60,33
+2021-06,"Susu, Roti, dan Olahannya",173,79
+2021-06,Unggas,192,74
+2021-07,Bumbu Dapur,351,110
+2021-07,Daging Beku,248,87
+2021-07,Kebutuhan Pokok,336,116
+2021-07,Makanan Beku,305,105
+2021-07,Minuman,357,126
+2021-07,Paket Masak,263,93
+2021-07,Sayur & Buah,488,164
+2021-07,Snack,82,33
+2021-07,"Susu, Roti, dan Olahannya",236,86
+2021-07,Unggas,217,73
+2021-08,Bumbu Dapur,337,124
+2021-08,Daging Beku,238,89
+2021-08,Kebutuhan Pokok,334,114
+2021-08,Makanan Beku,282,111
+2021-08,Minuman,321,93
+2021-08,Paket Masak,287,100
+2021-08,Sayur & Buah,375,146
+2021-08,Snack,93,43
+2021-08,"Susu, Roti, dan Olahannya",252,90
+2021-08,Unggas,221,80
+2021-09,Bumbu Dapur,339,139
+2021-09,Daging Beku,226,95
+2021-09,Kebutuhan Pokok,321,132
+2021-09,Makanan Beku,284,111
+2021-09,Minuman,370,150
+2021-09,Paket Masak,288,106
+2021-09,Sayur & Buah,476,165
+2021-09,Snack,100,50
+2021-09,"Susu, Roti, dan Olahannya",229,96
+2021-09,Unggas,203,83
+2021-10,Bumbu Dapur,370,132
+2021-10,Daging Beku,251,103
+2021-10,Kebutuhan Pokok,344,127
+2021-10,Makanan Beku,282,116
+2021-10,Minuman,335,128
+2021-10,Paket Masak,300,99
+2021-10,Sayur & Buah,483,190
+2021-10,Snack,88,49
+2021-10,"Susu, Roti, dan Olahannya",238,95
+2021-10,Unggas,204,98
+2021-11,Bumbu Dapur,385,147
+2021-11,Daging Beku,211,103
+2021-11,Kebutuhan Pokok,334,127
+2021-11,Makanan Beku,294,116
+2021-11,Minuman,335,165
+2021-11,Paket Masak,274,81
+2021-11,Sayur & Buah,432,219
+2021-11,Snack,109,26
+2021-11,"Susu, Roti, dan Olahannya",234,98
+2021-11,Unggas,213,92
+2021-12,Bumbu Dapur,352,149
+2021-12,Daging Beku,229,118
+2021-12,Kebutuhan Pokok,204,103
+2021-12,Makanan Beku,293,140
+2021-12,Minuman,185,62
+2021-12,Paket Masak,271,120
+2021-12,Sayur & Buah,439,228
+2021-12,Snack,58,15
+2021-12,"Susu, Roti, dan Olahannya",198,92
+2021-12,Unggas,174,83
+2022-01,Bumbu Dapur,718,422
+2022-01,Daging Beku,789,518
+2022-01,Kebutuhan Pokok,831,489
+2022-01,Makanan Beku,767,457
+2022-01,Minuman,1027,514
+2022-01,Paket Masak,972,553
+2022-01,Sayur & Buah,1444,851
+2022-01,Snack,277,118
+2022-01,"Susu, Roti, dan Olahannya",867,506
+2022-01,Unggas,617,376
+2022-02,Bumbu Dapur,700,405
+2022-02,Daging Beku,773,539
+2022-02,Kebutuhan Pokok,772,572
+2022-02,Makanan Beku,711,521
+2022-02,Minuman,1106,866
+2022-02,Paket Masak,865,599
+2022-02,Sayur & Buah,1216,918
+2022-02,Snack,267,142
+2022-02,"Susu, Roti, dan Olahannya",867,518
+2022-02,Unggas,589,417
+2022-03,Bumbu Dapur,696,481
+2022-03,Daging Beku,679,580
+2022-03,Kebutuhan Pokok,765,621
+2022-03,Makanan Beku,686,573
+2022-03,Minuman,923,692
+2022-03,Paket Masak,856,647
+2022-03,Sayur & Buah,1276,1077
+2022-03,Snack,211,167
+2022-03,"Susu, Roti, dan Olahannya",799,625
+2022-03,Unggas,542,488
+2022-04,Bumbu Dapur,225,115
+2022-04,Daging Beku,151,171
+2022-04,Kebutuhan Pokok,218,194
+2022-04,Makanan Beku,195,188
+2022-04,Minuman,166,137
+2022-04,Paket Masak,207,191
+2022-04,Sayur & Buah,341,330
+2022-04,Snack,59,55
+2022-04,"Susu, Roti, dan Olahannya",148,147
+2022-04,Unggas,148,142
+2022-05,Bumbu Dapur,218,168
+2022-05,Daging Beku,158,173
+2022-05,Kebutuhan Pokok,190,185
+2022-05,Makanan Beku,170,172
+2022-05,Minuman,168,158
+2022-05,Paket Masak,193,177
+2022-05,Sayur & Buah,269,372
+2022-05,Snack,63,50
+2022-05,"Susu, Roti, dan Olahannya",135,141
+2022-05,Unggas,128,152
+2022-06,Bumbu Dapur,222,159
+2022-06,Daging Beku,142,180
+2022-06,Kebutuhan Pokok,153,159
+2022-06,Makanan Beku,192,166
+2022-06,Minuman,151,168
+2022-06,Paket Masak,169,209
+2022-06,Sayur & Buah,333,299
+2022-06,Snack,30,61
+2022-06,"Susu, Roti, dan Olahannya",145,140
+2022-06,Unggas,130,159
+2022-07,Bumbu Dapur,350,196
+2022-07,Daging Beku,142,185
+2022-07,Kebutuhan Pokok,308,232
+2022-07,Makanan Beku,207,206
+2022-07,Minuman,268,260
+2022-07,Paket Masak,163,211
+2022-07,Sayur & Buah,277,309
+2022-07,Snack,72,55
+2022-07,"Susu, Roti, dan Olahannya",161,161
+2022-07,Unggas,142,156
+2022-08,Bumbu Dapur,325,168
+2022-08,Daging Beku,140,153
+2022-08,Kebutuhan Pokok,320,222
+2022-08,Makanan Beku,225,172
+2022-08,Minuman,251,159
+2022-08,Paket Masak,174,131
+2022-08,Sayur & Buah,266,274
+2022-08,Snack,58,41
+2022-08,"Susu, Roti, dan Olahannya",166,139
+2022-08,Unggas,129,125
+2022-09,Bumbu Dapur,330,210
+2022-09,Daging Beku,142,153
+2022-09,Kebutuhan Pokok,327,210
+2022-09,Makanan Beku,225,175
+2022-09,Minuman,293,161
+2022-09,Paket Masak,162,166
+2022-09,Sayur & Buah,300,301
+2022-09,Snack,45,48
+2022-09,"Susu, Roti, dan Olahannya",157,138
+2022-09,Unggas,127,133
+2022-10,Bumbu Dapur,312,191
+2022-10,Daging Beku,127,135
+2022-10,Kebutuhan Pokok,312,199
+2022-10,Makanan Beku,214,153
+2022-10,Minuman,222,205
+2022-10,Paket Masak,144,133
+2022-10,Sayur & Buah,292,300
+2022-10,Snack,57,45
+2022-10,"Susu, Roti, dan Olahannya",128,135
+2022-10,Unggas,119,125
+2022-11,Bumbu Dapur,320,159
+2022-11,Daging Beku,107,130
+2022-11,Kebutuhan Pokok,311,155
+2022-11,Makanan Beku,206,160
+2022-11,Minuman,258,124
+2022-11,Paket Masak,160,140
+2022-11,Sayur & Buah,275,192
+2022-11,Snack,63,45
+2022-11,"Susu, Roti, dan Olahannya",144,111
+2022-11,Unggas,123,114
+2022-12,Bumbu Dapur,356,160
+2022-12,Daging Beku,123,131
+2022-12,Kebutuhan Pokok,304,173
+2022-12,Makanan Beku,228,155
+2022-12,Minuman,233,187
+2022-12,Paket Masak,126,139
+2022-12,Sayur & Buah,308,255
+2022-12,Snack,61,55
+2022-12,"Susu, Roti, dan Olahannya",123,140
+2022-12,Unggas,104,123

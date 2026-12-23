@@ -1,0 +1,449 @@
+table,field,level,n,pct
+transactions,payment_method_id,3,12385,32.81577064730664
+transactions,payment_method_id,5,9885,26.191674836384834
+transactions,payment_method_id,2,8111,21.491216448954717
+transactions,payment_method_id,4,4143,10.977451577859622
+transactions,payment_method_id,1,3217,8.523886489494185
+transactions,status,completed,26247,69.54505709970589
+transactions,status,canceled,11494,30.45494290029411
+transactions_item,product qty,1,82365,76.50189478377173
+transactions_item,product qty,2,12847,11.932493684054094
+transactions_item,product qty,3,6748,6.267647495913211
+transactions_item,product qty,4,3470,3.2229900430970426
+transactions_item,product qty,6,564,0.5238519839500668
+transactions_item,product qty,5,527,0.48948580769802347
+transactions_item,product qty,8,420,0.3901025412394115
+transactions_item,product qty,7,410,0.38081438549561597
+transactions_item,product qty,10,165,0.15325456977262594
+transactions_item,product qty,9,148,0.13746470500817357
+transactions_item,product amount,40000,6693,6.216562639322336
+transactions_item,product amount,35000,5952,5.528310298707089
+transactions_item,product amount,63000,5445,5.057400802496656
+transactions_item,product amount,42000,4959,4.605996433348194
+transactions_item,product amount,30000,4866,4.519616584930896
+transactions_item,product amount,45000,4109,3.8165031951255757
+transactions_item,product amount,15000,4069,3.7793505721503937
+transactions_item,product amount,22000,3430,3.1858374201218607
+transactions_item,product amount,74000,3318,3.081810075791351
+transactions_item,product amount,52000,3269,3.0362981126467528
+transactions_item,product amount,48000,3231,3.00100312082033
+transactions_item,product amount,82000,3094,2.8737553871303314
+transactions_item,product amount,38000,3036,2.8198840838163175
+transactions_item,product amount,66000,3034,2.8180264526675582
+transactions_item,product amount,25000,2977,2.765083964927924
+transactions_item,product amount,33000,2885,2.6796329320850054
+transactions_item,product amount,90000,2857,2.6536260960023776
+transactions_item,product amount,59000,2826,2.624832813196612
+transactions_item,product amount,12000,2508,2.3294694605439146
+transactions_item,product amount,50000,2453,2.278384603953039
+transactions_item,product amount,24000,2436,2.262594739188587
+transactions_item,product amount,27000,2300,2.1362758210729678
+transactions_item,product amount,28000,2166,2.011814534106108
+transactions_item,product amount,36000,2126,1.9746619111309258
+transactions_item,product amount,47000,1908,1.7721801159161836
+transactions_item,product amount,39000,1750,1.6254272551642146
+transactions_item,product amount,26000,1667,1.5483355624907118
+transactions_item,product amount,55000,1645,1.5279016198543618
+transactions_item,product amount,56000,1616,1.5009659681973548
+transactions_item,product amount,100000,1561,1.4498811116064794
+transactions_item,product amount,54000,1243,1.154517758953782
+transactions_item,product amount,46000,1032,0.9585376727596968
+transactions_item,product amount,64000,1030,0.9566800416109378
+transactions_item,product amount,32000,1021,0.9483207014415218
+transactions_item,product amount,18000,1015,0.9427478079952445
+transactions_item,product amount,23000,997,0.9260291276564125
+transactions_item,product amount,67000,919,0.8535815128548075
+transactions_item,product amount,18500,777,0.7216897012929113
+transactions_item,product amount,53000,770,0.7151879922722544
+transactions_item,product amount,72000,649,0.6028013077723288
+transactions_item,product amount,60000,591,0.5489300044583147
+transactions_item,product amount,40500,576,0.5349977708426215
+transactions_item,product amount,20000,481,0.44676029127656414
+transactions_item,product amount,44000,301,0.27957348788824493
+transactions_item,product amount,58000,195,0.1811190370040125
+transactions_item,product amount,29000,155,0.14396641402883043
+transactions_item,product amount,52500,149,0.13839352058255314
+transactions_item,product amount,37500,143,0.13282062713627582
+transactions_item,product amount,31500,142,0.13189181156189628
+transactions_item,product amount,3500,94,0.08730866399167782
+transactions_item,product amount,120000,89,0.08266458611978006
+transactions_item,product amount,80000,88,0.0817357705454005
+transactions_item,product amount,7000,85,0.07894932382226186
+transactions_item,product amount,22500,84,0.0780205082478823
+transactions_item,product amount,24500,84,0.0780205082478823
+transactions_item,product amount,14000,81,0.07523406152474364
+transactions_item,product amount,13500,78,0.072447614801605
+transactions_item,product amount,17500,77,0.07151879922722544
+transactions_item,product amount,9000,75,0.06966116807846634
+transactions_item,product amount,4500,74,0.06873235250408678
+transactions_item,product amount,21000,71,0.06594590578094814
+transactions_item,product amount,43000,68,0.06315945905780948
+transactions_item,product amount,10500,63,0.05851538118591173
+transactions_item,product amount,86000,60,0.05572893446277307
+transactions_item,product amount,129000,59,0.05480011888839352
+transactions_item,product amount,75000,34,0.03157972952890474
+transactions_item,product amount,10000,11,0.010216971318175063
+transactions_item,product amount,70000,11,0.010216971318175063
+transactions_item,product amount,104000,3,0.0027864467231386537
+transactions_item,product amount,156000,3,0.0027864467231386537
+transactions_item,product price,40000,6732,6.252786446723139
+transactions_item,product price,15000,5964,5.539456085599643
+transactions_item,product price,35000,5888,5.468866101946797
+transactions_item,product price,63000,5445,5.057400802496656
+transactions_item,product price,12000,4170,3.8731609451627285
+transactions_item,product price,24000,3959,3.677180858968643
+transactions_item,product price,42000,3795,3.524855104770397
+transactions_item,product price,18000,3665,3.404109080101055
+transactions_item,product price,30000,3462,3.215559518502006
+transactions_item,product price,13000,3417,3.1737628176549264
+transactions_item,product price,74000,3318,3.081810075791351
+transactions_item,product price,52000,3275,3.04187100609303
+transactions_item,product price,45000,3250,3.018650616733541
+transactions_item,product price,22000,3141,2.9174097191261703
+transactions_item,product price,82000,3094,2.8737553871303314
+transactions_item,product price,38000,3036,2.8198840838163175
+transactions_item,product price,66000,3034,2.8180264526675582
+transactions_item,product price,25000,2977,2.765083964927924
+transactions_item,product price,14000,2850,2.6471243869817207
+transactions_item,product price,59000,2826,2.624832813196612
+transactions_item,product price,90000,2809,2.609042948432159
+transactions_item,product price,33000,2619,2.4325679893000447
+transactions_item,product price,50000,2453,2.278384603953039
+transactions_item,product price,23000,2029,1.8845668004161094
+transactions_item,product price,28000,1916,1.7796106405112202
+transactions_item,product price,47000,1908,1.7721801159161836
+transactions_item,product price,27000,1790,1.6625798781393966
+transactions_item,product price,16000,1678,1.5585525338088868
+transactions_item,product price,55000,1645,1.5279016198543618
+transactions_item,product price,100000,1561,1.4498811116064794
+transactions_item,product price,13500,1417,1.316131668895824
+transactions_item,product price,10000,957,0.8888765046812305
+transactions_item,product price,67000,919,0.8535815128548075
+transactions_item,product price,11000,856,0.7950661316688958
+transactions_item,product price,18500,777,0.7216897012929113
+transactions_item,product price,3500,775,0.7198320701441522
+transactions_item,product price,53000,770,0.7151879922722544
+transactions_item,product price,4500,747,0.6938252340615247
+transactions_item,product price,7500,727,0.6752489225739338
+transactions_item,product price,32000,680,0.6315945905780949
+transactions_item,product price,8000,640,0.5944419676029128
+transactions_item,product price,29000,350,0.3250854510328429
+transactions_item,product price,43000,187,0.17368851240897606
+transactions_item,product price,54000,156,0.14489522960321
+transactions_item,product_id,23,3319,3.0827388913657305
+transactions_item,product_id,15,3318,3.081810075791351
+transactions_item,product_id,8,3250,3.018650616733541
+transactions_item,product_id,66,3141,2.9174097191261703
+transactions_item,product_id,16,3094,2.8737553871303314
+transactions_item,product_id,13,3091,2.8709689404071925
+transactions_item,product_id,9,3083,2.8635384158121564
+transactions_item,product_id,24,3036,2.8198840838163175
+transactions_item,product_id,14,3034,2.8180264526675582
+transactions_item,product_id,67,2977,2.765083964927924
+transactions_item,product_id,10,2826,2.624832813196612
+transactions_item,product_id,17,2809,2.609042948432159
+transactions_item,product_id,71,2761,2.564459800861941
+transactions_item,product_id,65,2724,2.5300936246098975
+transactions_item,product_id,25,2631,2.4437137761925993
+transactions_item,product_id,22,2619,2.4325679893000447
+transactions_item,product_id,72,2547,2.365693267944717
+transactions_item,product_id,64,2490,2.3127507802050826
+transactions_item,product_id,11,2354,2.1864318620894636
+transactions_item,product_id,26,2346,2.179001337494427
+transactions_item,product_id,73,2219,2.061041759548224
+transactions_item,product_id,68,2131,1.9793059890028235
+transactions_item,product_id,40,2091,1.9421533660276415
+transactions_item,product_id,7,2083,1.9347228414326052
+transactions_item,product_id,39,2029,1.8845668004161094
+transactions_item,product_id,42,1916,1.7796106405112202
+transactions_item,product_id,38,1909,1.7731089314905633
+transactions_item,product_id,74,1908,1.7721801159161836
+transactions_item,product_id,41,1868,1.7350274929410017
+transactions_item,product_id,70,1790,1.6625798781393966
+transactions_item,product_id,51,1756,1.631000148610492
+transactions_item,product_id,50,1678,1.5585525338088868
+transactions_item,product_id,27,1645,1.5279016198543618
+transactions_item,product_id,18,1561,1.4498811116064794
+transactions_item,product_id,49,1543,1.4331624312676474
+transactions_item,product_id,48,1417,1.316131668895824
+transactions_item,product_id,47,1220,1.1331550007430524
+transactions_item,product_id,4,1205,1.1192227671273591
+transactions_item,product_id,5,1174,1.0904294843215931
+transactions_item,product_id,6,1167,1.0839277753009362
+transactions_item,product_id,3,1165,1.0820701441521772
+transactions_item,product_id,69,1164,1.0811413285777975
+transactions_item,product_id,37,1124,1.0439887056026156
+transactions_item,product_id,2,1047,0.9724699063753901
+transactions_item,product_id,12,919,0.8535815128548075
+transactions_item,product_id,1,881,0.8182865210283846
+transactions_item,product_id,46,856,0.7950661316688958
+transactions_item,product_id,55,783,0.7272625947391886
+transactions_item,product_id,56,777,0.7216897012929113
+transactions_item,product_id,28,775,0.7198320701441522
+transactions_item,product_id,75,770,0.7151879922722544
+transactions_item,product_id,29,747,0.6938252340615247
+transactions_item,product_id,30,727,0.6752489225739338
+transactions_item,product_id,57,701,0.6510997176400654
+transactions_item,product_id,58,680,0.6315945905780949
+transactions_item,product_id,31,640,0.5944419676029128
+transactions_item,product_id,32,303,0.281431119037004
+transactions_item,product_id,59,299,0.2777158567394858
+transactions_item,product_id,20,179,0.16625798781393966
+transactions_item,product_id,33,166,0.15418338534700549
+transactions_item,product_id,44,157,0.14582404517758954
+transactions_item,product_id,21,156,0.14489522960321
+transactions_item,product_id,60,155,0.14396641402883043
+transactions_item,product_id,54,119,0.1105290533511666
+transactions_item,product_id,45,116,0.10774260662802794
+transactions_item,product_id,53,115,0.10681379105364838
+transactions_item,product_id,19,107,0.09938326645861198
+transactions_item,product_id,43,77,0.07151879922722544
+transactions_item,product_id,52,54,0.05015604101649576
+transactions_item,product_id,35,42,0.03901025412394115
+transactions_item,product_id,62,32,0.02972209838014564
+transactions_item,product_id,34,22,0.020433942636350125
+transactions_item,product_id,61,22,0.020433942636350125
+transactions_item,product_id,36,14,0.013003418041313717
+transactions_item,product_id,63,13,0.012074602466934165
+sessions,traffic_medium,Direct,29379,23.837303647929378
+sessions,traffic_medium,Email,26677,21.644975983383098
+sessions,traffic_medium,Organic Social,18865,15.306536414384006
+sessions,traffic_medium,CPC,18765,15.225399195118785
+sessions,traffic_medium,,15286,12.402635336881735
+sessions,traffic_medium,Organic Search,14276,11.583149422302998
+sessions,traffic_source,Facebook,37630,30.531935609502792
+sessions,traffic_source,Direct,29379,23.837303647929378
+sessions,traffic_source,Newsletter,26677,21.644975983383098
+sessions,traffic_source,Instagram,15286,12.402635336881735
+sessions,traffic_source,Google,14276,11.583149422302998
+sessions,traffic_name,,104483,84.77460080488122
+sessions,traffic_name,Facebook,18765,15.225399195118785
+events,event,checkout,108609,81.79805237352855
+events,event,chooseaddress,12625,9.508423898717398
+events,event,cancel,11543,8.693523727754053
+users,location,Selatan,3185,28.688524590163933
+users,location,Timur,3075,27.69771212394163
+users,location,Pusat,2730,24.59016393442623
+users,location,Barat,1529,13.772293280490002
+users,location,Utara,583,5.2513060709782025
+users,age,25,604,5.440461178166096
+users,age,20,385,3.467843631778058
+users,age,15,381,3.4318140875517926
+users,age,40,378,3.4047919293820934
+users,age,16,362,3.260673752477031
+users,age,23,357,3.2156368221941993
+users,age,22,357,3.2156368221941993
+users,age,19,342,3.0805260313457037
+users,age,21,322,2.900378310214376
+users,age,18,320,2.882363538101243
+users,age,24,318,2.8643487659881104
+users,age,17,310,2.792289677535579
+users,age,31,295,2.6571788866870834
+users,age,32,290,2.6121419564042516
+users,age,36,266,2.3959646910466583
+users,age,30,260,2.34192037470726
+users,age,39,257,2.3148982165375607
+users,age,29,257,2.3148982165375607
+users,age,38,255,2.296883444424428
+users,age,28,254,2.2878760583678615
+users,age,27,252,2.269861286254729
+users,age,35,247,2.2248243559718968
+users,age,33,245,2.2068095838587642
+users,age,34,243,2.1887948117456313
+users,age,37,242,2.179787425689065
+users,age,26,217,1.9546027742749055
+users,age,42,153,1.3781300666546568
+users,age,52,139,1.2520266618627274
+users,age,59,134,1.2069897315798954
+users,age,55,131,1.1799675734101964
+users,age,58,131,1.1799675734101964
+users,age,60,131,1.1799675734101964
+users,age,62,130,1.17096018735363
+users,age,51,129,1.1619528012970637
+users,age,57,128,1.1529454152404972
+users,age,44,127,1.1439380291839307
+users,age,48,127,1.1439380291839307
+users,age,47,126,1.1349306431273645
+users,age,41,125,1.125923257070798
+users,age,46,125,1.125923257070798
+users,age,61,124,1.1169158710142317
+users,age,56,124,1.1169158710142317
+users,age,53,123,1.1079084849576653
+users,age,43,117,1.053864168618267
+users,age,64,117,1.053864168618267
+users,age,54,114,1.0268420104485678
+users,age,65,112,1.008827238335435
+users,age,63,111,0.9998198522788687
+users,age,49,109,0.9818050801657359
+users,age,45,101,0.9097459917132048
+users,age,50,98,0.8827238335435057
+products,product_category,Minuman,9,12.0
+products,product_category,Kebutuhan Pokok,9,12.0
+products,product_category,Snack,9,12.0
+products,product_category,Sayur & Buah,9,12.0
+products,product_category,Paket Masak,9,12.0
+products,product_category,Bumbu Dapur,6,8.0
+products,product_category,Daging Beku,6,8.0
+products,product_category,Makanan Beku,6,8.0
+products,product_category,"Susu, Roti, dan Olahannya",6,8.0
+products,product_category,Unggas,6,8.0
+products,product name,Bumbu Dapur A,1,1.3333333333333333
+products,product name,Bumbu Dapur B,1,1.3333333333333333
+products,product name,Bumbu Dapur C,1,1.3333333333333333
+products,product name,Bumbu Dapur D,1,1.3333333333333333
+products,product name,Bumbu Dapur E,1,1.3333333333333333
+products,product name,Bumbu Dapur F,1,1.3333333333333333
+products,product name,Daging Beku A,1,1.3333333333333333
+products,product name,Daging Beku B,1,1.3333333333333333
+products,product name,Daging Beku C,1,1.3333333333333333
+products,product name,Daging Beku D,1,1.3333333333333333
+products,product name,Daging Beku E,1,1.3333333333333333
+products,product name,Daging Beku F,1,1.3333333333333333
+products,product name,Kebutuhan Pokok A,1,1.3333333333333333
+products,product name,Kebutuhan Pokok B,1,1.3333333333333333
+products,product name,Kebutuhan Pokok C,1,1.3333333333333333
+products,product name,Kebutuhan Pokok D,1,1.3333333333333333
+products,product name,Kebutuhan Pokok E,1,1.3333333333333333
+products,product name,Kebutuhan Pokok F,1,1.3333333333333333
+products,product name,Kebutuhan Pokok G,1,1.3333333333333333
+products,product name,Kebutuhan Pokok H,1,1.3333333333333333
+products,product name,Kebutuhan Pokok I,1,1.3333333333333333
+products,product name,Makanan Beku A,1,1.3333333333333333
+products,product name,Makanan Beku B,1,1.3333333333333333
+products,product name,Makanan Beku C,1,1.3333333333333333
+products,product name,Makanan Beku D,1,1.3333333333333333
+products,product name,Makanan Beku E,1,1.3333333333333333
+products,product name,Makanan Beku F,1,1.3333333333333333
+products,product name,Minuman A,1,1.3333333333333333
+products,product name,Minuman B,1,1.3333333333333333
+products,product name,Minuman C,1,1.3333333333333333
+products,product name,Minuman D,1,1.3333333333333333
+products,product name,Minuman E,1,1.3333333333333333
+products,product name,Minuman F,1,1.3333333333333333
+products,product name,Minuman G,1,1.3333333333333333
+products,product name,Minuman H,1,1.3333333333333333
+products,product name,Minuman I,1,1.3333333333333333
+products,product name,Paket Masak A,1,1.3333333333333333
+products,product name,Paket Masak B,1,1.3333333333333333
+products,product name,Paket Masak C,1,1.3333333333333333
+products,product name,Paket Masak D,1,1.3333333333333333
+products,product name,Paket Masak E,1,1.3333333333333333
+products,product name,Paket Masak F,1,1.3333333333333333
+products,product name,Paket Masak G,1,1.3333333333333333
+products,product name,Paket Masak H,1,1.3333333333333333
+products,product name,Paket Masak I,1,1.3333333333333333
+products,product name,Sayur & Buah A,1,1.3333333333333333
+products,product name,Sayur & Buah B,1,1.3333333333333333
+products,product name,Sayur & Buah C,1,1.3333333333333333
+products,product name,Sayur & Buah D,1,1.3333333333333333
+products,product name,Sayur & Buah E,1,1.3333333333333333
+products,product name,Sayur & Buah F,1,1.3333333333333333
+products,product name,Sayur & Buah G,1,1.3333333333333333
+products,product name,Sayur & Buah H,1,1.3333333333333333
+products,product name,Sayur & Buah I,1,1.3333333333333333
+products,product name,Snack A,1,1.3333333333333333
+products,product name,Snack B,1,1.3333333333333333
+products,product name,Snack C,1,1.3333333333333333
+products,product name,Snack D,1,1.3333333333333333
+products,product name,Snack E,1,1.3333333333333333
+products,product name,Snack F,1,1.3333333333333333
+products,product name,Snack G,1,1.3333333333333333
+products,product name,Snack H,1,1.3333333333333333
+products,product name,Snack I,1,1.3333333333333333
+products,product name,"Susu, Roti, dan Olahannya A",1,1.3333333333333333
+products,product name,"Susu, Roti, dan Olahannya B",1,1.3333333333333333
+products,product name,"Susu, Roti, dan Olahannya C",1,1.3333333333333333
+products,product name,"Susu, Roti, dan Olahannya D",1,1.3333333333333333
+products,product name,"Susu, Roti, dan Olahannya E",1,1.3333333333333333
+products,product name,"Susu, Roti, dan Olahannya F",1,1.3333333333333333
+products,product name,Unggas A,1,1.3333333333333333
+products,product name,Unggas B,1,1.3333333333333333
+products,product name,Unggas C,1,1.3333333333333333
+products,product name,Unggas D,1,1.3333333333333333
+products,product name,Unggas E,1,1.3333333333333333
+products,product name,Unggas F,1,1.3333333333333333
+products,product_id,1,1,1.3333333333333333
+products,product_id,2,1,1.3333333333333333
+products,product_id,3,1,1.3333333333333333
+products,product_id,4,1,1.3333333333333333
+products,product_id,5,1,1.3333333333333333
+products,product_id,6,1,1.3333333333333333
+products,product_id,7,1,1.3333333333333333
+products,product_id,8,1,1.3333333333333333
+products,product_id,9,1,1.3333333333333333
+products,product_id,10,1,1.3333333333333333
+products,product_id,11,1,1.3333333333333333
+products,product_id,12,1,1.3333333333333333
+products,product_id,13,1,1.3333333333333333
+products,product_id,14,1,1.3333333333333333
+products,product_id,15,1,1.3333333333333333
+products,product_id,16,1,1.3333333333333333
+products,product_id,17,1,1.3333333333333333
+products,product_id,18,1,1.3333333333333333
+products,product_id,19,1,1.3333333333333333
+products,product_id,20,1,1.3333333333333333
+products,product_id,21,1,1.3333333333333333
+products,product_id,22,1,1.3333333333333333
+products,product_id,23,1,1.3333333333333333
+products,product_id,24,1,1.3333333333333333
+products,product_id,25,1,1.3333333333333333
+products,product_id,26,1,1.3333333333333333
+products,product_id,27,1,1.3333333333333333
+products,product_id,28,1,1.3333333333333333
+products,product_id,29,1,1.3333333333333333
+products,product_id,30,1,1.3333333333333333
+products,product_id,31,1,1.3333333333333333
+products,product_id,32,1,1.3333333333333333
+products,product_id,33,1,1.3333333333333333
+products,product_id,34,1,1.3333333333333333
+products,product_id,35,1,1.3333333333333333
+products,product_id,36,1,1.3333333333333333
+products,product_id,37,1,1.3333333333333333
+products,product_id,38,1,1.3333333333333333
+products,product_id,39,1,1.3333333333333333
+products,product_id,40,1,1.3333333333333333
+products,product_id,41,1,1.3333333333333333
+products,product_id,42,1,1.3333333333333333
+products,product_id,43,1,1.3333333333333333
+products,product_id,44,1,1.3333333333333333
+products,product_id,45,1,1.3333333333333333
+products,product_id,46,1,1.3333333333333333
+products,product_id,47,1,1.3333333333333333
+products,product_id,48,1,1.3333333333333333
+products,product_id,49,1,1.3333333333333333
+products,product_id,50,1,1.3333333333333333
+products,product_id,51,1,1.3333333333333333
+products,product_id,52,1,1.3333333333333333
+products,product_id,53,1,1.3333333333333333
+products,product_id,54,1,1.3333333333333333
+products,product_id,55,1,1.3333333333333333
+products,product_id,56,1,1.3333333333333333
+products,product_id,57,1,1.3333333333333333
+products,product_id,58,1,1.3333333333333333
+products,product_id,59,1,1.3333333333333333
+products,product_id,60,1,1.3333333333333333
+products,product_id,61,1,1.3333333333333333
+products,product_id,62,1,1.3333333333333333
+products,product_id,63,1,1.3333333333333333
+products,product_id,64,1,1.3333333333333333
+products,product_id,65,1,1.3333333333333333
+products,product_id,66,1,1.3333333333333333
+products,product_id,67,1,1.3333333333333333
+products,product_id,68,1,1.3333333333333333
+products,product_id,69,1,1.3333333333333333
+products,product_id,70,1,1.3333333333333333
+products,product_id,71,1,1.3333333333333333
+products,product_id,72,1,1.3333333333333333
+products,product_id,73,1,1.3333333333333333
+products,product_id,74,1,1.3333333333333333
+products,product_id,75,1,1.3333333333333333
+payment_method,payment_method,Kartu Debit,1,20.0
+payment_method,payment_method,Kartu Kredit,1,20.0
+payment_method,payment_method,QRIS,1,20.0
+payment_method,payment_method,Transfer Rekening,1,20.0
+payment_method,payment_method,Virtual Account,1,20.0
+payment_method,payment_method_id,1,1,20.0
+payment_method,payment_method_id,2,1,20.0
+payment_method,payment_method_id,3,1,20.0
+payment_method,payment_method_id,4,1,20.0
+payment_method,payment_method_id,5,1,20.0

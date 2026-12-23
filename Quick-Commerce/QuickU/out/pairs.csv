@@ -1,0 +1,1936 @@
+product_name_a,product_name_b,baskets,lift
+Kebutuhan Pokok E,Makanan Beku E,103,2.940592345629041
+Daging Beku E,Kebutuhan Pokok E,100,2.666597023241006
+Daging Beku E,Makanan Beku E,97,3.3558479192482444
+Makanan Beku E,Unggas E,92,3.795716055939104
+Daging Beku C,Makanan Beku C,91,1.7976720446354209
+Daging Beku E,Unggas E,91,3.5067683172302737
+Kebutuhan Pokok E,"Susu, Roti, dan Olahannya E",90,2.574234444782379
+Daging Beku E,"Susu, Roti, dan Olahannya E",89,3.0848108059176496
+Daging Beku E,Makanan Beku F,88,4.367814814814815
+Kebutuhan Pokok E,Makanan Beku C,84,1.6498801837914685
+Daging Beku B,Unggas B,84,1.6919435019332438
+Daging Beku D,Kebutuhan Pokok E,84,2.0512023906596637
+Paket Masak B,"Susu, Roti, dan Olahannya B",80,2.3979646042441356
+Daging Beku B,Makanan Beku B,77,1.1195697577276524
+Daging Beku E,Kebutuhan Pokok F,77,3.771550621345029
+Daging Beku B,Makanan Beku C,77,1.3228675909723158
+Kebutuhan Pokok E,Unggas C,77,1.9516321976037145
+Daging Beku C,Unggas C,77,1.962880798166272
+Daging Beku B,"Susu, Roti, dan Olahannya C",77,1.256965317302978
+Paket Masak D,"Susu, Roti, dan Olahannya D",76,2.061939467557445
+Daging Beku B,Kebutuhan Pokok E,75,1.443571320852274
+Daging Beku C,Kebutuhan Pokok E,75,1.6598990115851795
+Kebutuhan Pokok C,"Susu, Roti, dan Olahannya D",74,1.1627982646420825
+Daging Beku D,Unggas D,74,2.5025676937441643
+Daging Beku D,Makanan Beku D,73,2.0600158982511925
+Makanan Beku C,"Susu, Roti, dan Olahannya C",71,1.182733931440398
+Paket Masak D,"Susu, Roti, dan Olahannya A",71,2.0688698270847943
+Daging Beku D,"Susu, Roti, dan Olahannya C",71,1.470425968817792
+"Susu, Roti, dan Olahannya E",Unggas E,71,2.934757548068211
+Daging Beku B,Kebutuhan Pokok C,71,1.0345698845813014
+Daging Beku C,"Susu, Roti, dan Olahannya B",70,1.4209840684371768
+Makanan Beku C,Unggas C,70,1.5836308694808099
+Daging Beku C,Makanan Beku E,70,2.0099793235700587
+Makanan Beku B,"Susu, Roti, dan Olahannya D",69,1.0818839943839944
+Daging Beku D,Makanan Beku E,69,2.186006583885438
+Makanan Beku C,Unggas D,69,1.8769257703081232
+Kebutuhan Pokok E,Unggas E,68,2.162427995989725
+Daging Beku D,Unggas C,68,1.9125858531799125
+"Susu, Roti, dan Olahannya C",Unggas C,68,1.4617454455044532
+Daging Beku B,Makanan Beku D,68,1.512531328320802
+Paket Masak C,"Susu, Roti, dan Olahannya C",68,1.7716354799513974
+Daging Beku E,Makanan Beku C,67,1.5947068591929525
+Daging Beku B,Unggas C,67,1.4853697775792616
+Kebutuhan Pokok E,Makanan Beku D,67,1.7037965616045845
+Makanan Beku F,Unggas E,67,3.965808143547274
+Daging Beku D,Kebutuhan Pokok D,67,1.443719989789745
+Makanan Beku C,"Susu, Roti, dan Olahannya B",66,1.189016336695222
+Kebutuhan Pokok F,Unggas E,66,3.855214122262177
+Daging Beku B,"Susu, Roti, dan Olahannya B",66,1.1651764101449418
+Daging Beku E,Kebutuhan Pokok D,66,1.5530315002107038
+Kebutuhan Pokok D,Makanan Beku C,65,1.1265887655562417
+Paket Masak D,"Susu, Roti, dan Olahannya C",65,1.585650834391397
+Daging Beku E,Unggas D,65,2.400466407627866
+Daging Beku C,Unggas E,65,2.0789404597824594
+Kebutuhan Pokok C,Unggas C,65,1.2472258614147749
+Paket Masak C,"Susu, Roti, dan Olahannya D",64,1.8544432432432432
+Paket Masak D,"Susu, Roti, dan Olahannya B",64,1.6884544778947472
+Daging Beku C,Unggas B,63,1.4591184234971852
+Daging Beku B,"Susu, Roti, dan Olahannya E",63,1.5761540723316672
+Daging Beku B,Kebutuhan Pokok D,63,1.0700312728724466
+Kebutuhan Pokok C,Makanan Beku B,63,0.7928169986196016
+Daging Beku D,Unggas E,63,2.223197622174604
+Kebutuhan Pokok B,"Susu, Roti, dan Olahannya C",63,0.869368731593797
+Kebutuhan Pokok D,"Susu, Roti, dan Olahannya C",62,1.0210585981723306
+Makanan Beku B,"Susu, Roti, dan Olahannya B",62,0.9453015228310891
+Kebutuhan Pokok F,Makanan Beku E,62,3.2513304637057328
+Daging Beku D,Makanan Beku C,62,1.3513554174002496
+Makanan Beku E,"Susu, Roti, dan Olahannya E",62,2.3007552629575017
+Kebutuhan Pokok D,Makanan Beku E,62,1.5619539522227288
+Daging Beku D,Kebutuhan Pokok C,61,1.1276739927371546
+Daging Beku C,Makanan Beku B,61,1.0198438689072695
+Daging Beku C,Kebutuhan Pokok C,61,1.022056111573012
+Kebutuhan Pokok C,Makanan Beku C,61,0.9070421245929288
+Paket Masak C,"Susu, Roti, dan Olahannya B",61,1.7187411300919841
+Kebutuhan Pokok E,Unggas D,61,1.8589990676308727
+Daging Beku C,"Susu, Roti, dan Olahannya C",61,1.1450008929165456
+Daging Beku E,Kebutuhan Pokok C,60,1.2112481923355025
+Daging Beku B,Unggas D,60,1.5993853681823607
+Makanan Beku B,Unggas B,59,1.0263358580450035
+Daging Beku B,"Susu, Roti, dan Olahannya D",59,1.0711559303664566
+"Susu, Roti, dan Olahannya D",Unggas B,59,1.281532882207545
+Daging Beku E,Makanan Beku D,59,1.8181423611111112
+Kebutuhan Pokok D,"Susu, Roti, dan Olahannya D",59,1.0806351863873989
+Daging Beku C,Makanan Beku D,59,1.5090057636887608
+Kebutuhan Pokok D,Unggas E,58,1.6275699968329
+Daging Beku D,"Susu, Roti, dan Olahannya E",58,1.8409345921669287
+Makanan Beku D,"Susu, Roti, dan Olahannya E",58,1.9171322160148976
+Makanan Beku D,"Susu, Roti, dan Olahannya D",58,1.3912162162162163
+Kebutuhan Pokok F,Makanan Beku F,58,4.363635087719298
+Kebutuhan Pokok C,"Susu, Roti, dan Olahannya B",58,0.8862325801477107
+Paket Masak E,"Susu, Roti, dan Olahannya D",58,1.8508691510894153
+Paket Masak B,"Susu, Roti, dan Olahannya C",58,1.6075540963263617
+Kebutuhan Pokok E,"Susu, Roti, dan Olahannya C",58,1.082450466007722
+Kebutuhan Pokok E,Sayur & Buah F,58,2.057405851095509
+Makanan Beku B,"Susu, Roti, dan Olahannya C",57,0.8035970712155402
+Daging Beku C,Kebutuhan Pokok D,57,1.1132025634206144
+Kebutuhan Pokok D,"Susu, Roti, dan Olahannya E",57,1.4386640205100678
+Makanan Beku D,Unggas C,57,1.6695544554455446
+Paket Masak F,"Susu, Roti, dan Olahannya B",57,1.734380986708974
+Makanan Beku C,Unggas E,57,1.6179171101332783
+Kebutuhan Pokok E,Makanan Beku F,56,2.293700095510984
+Kebutuhan Pokok D,Makanan Beku D,56,1.2566371681415929
+Makanan Beku C,Unggas B,56,1.1510408478625138
+Kebutuhan Pokok D,Unggas B,56,1.1379443021851905
+Makanan Beku C,"Susu, Roti, dan Olahannya D",56,1.037492223681482
+Kebutuhan Pokok C,"Susu, Roti, dan Olahannya E",56,1.212601542271073
+"Susu, Roti, dan Olahannya C",Unggas D,56,1.4474146078034291
+Paket Masak B,"Susu, Roti, dan Olahannya D",56,1.726210465784934
+Daging Beku D,"Susu, Roti, dan Olahannya D",56,1.28985519700941
+Daging Beku C,Kebutuhan Pokok A,55,0.8822917695362416
+Kebutuhan Pokok C,"Susu, Roti, dan Olahannya C",55,0.7770826798944658
+Kebutuhan Pokok D,Unggas D,55,1.4790776192482893
+Makanan Beku B,"Susu, Roti, dan Olahannya A",55,0.9262042988458082
+Daging Beku E,"Susu, Roti, dan Olahannya C",55,1.243871928581072
+Paket Masak C,"Susu, Roti, dan Olahannya A",55,1.7116255442670536
+Kebutuhan Pokok E,"Susu, Roti, dan Olahannya D",55,1.14159180670642
+Makanan Beku E,"Susu, Roti, dan Olahannya C",55,1.3317290536481365
+Paket Masak E,"Susu, Roti, dan Olahannya C",55,1.5781282618121089
+Sayur & Buah F,Unggas E,54,2.7681781016453173
+Daging Beku B,Paket Masak D,54,1.358579031849286
+Kebutuhan Pokok C,Unggas E,54,1.3000229045687879
+Daging Beku E,Unggas C,54,1.6585705445544554
+Daging Beku A,Unggas C,53,1.736380026891578
+Makanan Beku C,"Susu, Roti, dan Olahannya E",53,1.353100725352079
+Paket Masak E,"Susu, Roti, dan Olahannya B",53,1.644639270146515
+"Susu, Roti, dan Olahannya C",Unggas B,53,1.0351075980843114
+Makanan Beku E,Sayur & Buah F,53,2.4391639551156024
+Makanan Beku F,"Susu, Roti, dan Olahannya E",53,2.8216660459342022
+Daging Beku C,Unggas D,52,1.5938543524998856
+Daging Beku D,Makanan Beku B,52,0.9592151356857239
+Daging Beku E,Sayur & Buah F,52,2.235261098280729
+Kebutuhan Pokok D,"Susu, Roti, dan Olahannya B",52,0.9261418288199538
+Makanan Beku E,Unggas D,52,2.0560128636336814
+Paket Masak F,"Susu, Roti, dan Olahannya D",51,1.5958525480123753
+Daging Beku B,Makanan Beku E,51,1.2735626240321996
+Daging Beku D,Kebutuhan Pokok B,51,0.920837150710032
+Paket Masak B,"Susu, Roti, dan Olahannya A",51,1.6884507303214649
+Daging Beku C,"Susu, Roti, dan Olahannya D",51,1.064668198457824
+Daging Beku C,"Susu, Roti, dan Olahannya E",51,1.4671405341876902
+Kebutuhan Pokok F,"Susu, Roti, dan Olahannya F",51,4.961624319419237
+Paket Masak F,"Susu, Roti, dan Olahannya C",51,1.4349099459649546
+Kebutuhan Pokok C,Makanan Beku E,51,1.1022808828391488
+"Susu, Roti, dan Olahannya B",Unggas C,50,1.1623797070902886
+Kebutuhan Pokok C,Makanan Beku D,50,0.9625813449023861
+Daging Beku B,"Susu, Roti, dan Olahannya A",50,0.9749518935219035
+Kebutuhan Pokok A,Makanan Beku C,50,0.7118233992770886
+Daging Beku B,Paket Masak B,50,1.4292379885884925
+Makanan Beku F,"Susu, Roti, dan Olahannya F",50,4.92919540229885
+Kebutuhan Pokok D,Unggas C,50,1.118294509602667
+Makanan Beku D,Unggas B,49,1.3039730134932535
+Makanan Beku D,Unggas E,49,1.8007246376811594
+Kebutuhan Pokok B,Makanan Beku C,49,0.7116273462222029
+Kebutuhan Pokok D,Sayur & Buah F,48,1.5024919489756294
+"Susu, Roti, dan Olahannya B",Unggas B,48,1.0138321115394997
+"Susu, Roti, dan Olahannya D",Unggas C,48,1.1475515119079476
+Kebutuhan Pokok B,Makanan Beku B,48,0.5899735857362975
+Daging Beku D,Unggas B,48,1.2265917915446092
+Daging Beku E,Unggas B,48,1.339455272363818
+Kebutuhan Pokok F,"Susu, Roti, dan Olahannya E",48,2.5218465157306675
+Makanan Beku C,Sayur & Buah F,48,1.5197840558052722
+Makanan Beku D,Unggas D,48,1.6904761904761905
+Kebutuhan Pokok E,Unggas B,47,1.0823105639157498
+"Susu, Roti, dan Olahannya A",Unggas C,47,1.2068166903773105
+Kebutuhan Pokok B,Unggas B,47,0.8002677686580438
+Makanan Beku C,"Susu, Roti, dan Olahannya A",47,0.9352057728499363
+Kebutuhan Pokok C,Unggas B,47,0.8193630950251556
+Kebutuhan Pokok B,Makanan Beku D,47,0.883739406779661
+Makanan Beku E,Unggas C,47,1.5455328990148085
+Daging Beku A,Makanan Beku C,46,1.1678649237472767
+Makanan Beku D,"Susu, Roti, dan Olahannya C",46,0.9921020656136087
+Bumbu Dapur E,Kebutuhan Pokok C,46,1.6407582875317728
+Kebutuhan Pokok E,Unggas F,46,3.446544133063107
+Makanan Beku B,Paket Masak D,46,0.9994933281450136
+Kebutuhan Pokok D,Makanan Beku B,46,0.6747527651446741
+Daging Beku F,Makanan Beku E,46,3.8841755402936173
+Daging Beku E,Unggas F,46,4.176541327913279
+Kebutuhan Pokok C,Sayur & Buah E,45,1.3990888210934147
+Daging Beku C,"Susu, Roti, dan Olahannya A",45,1.0089487751115722
+Makanan Beku B,Unggas D,45,1.0359655225726654
+Daging Beku A,Makanan Beku D,45,1.4791666666666667
+Kebutuhan Pokok A,"Susu, Roti, dan Olahannya B",45,0.6583197219595466
+Kebutuhan Pokok A,Makanan Beku A,45,0.6238870590426089
+Kebutuhan Pokok C,"Susu, Roti, dan Olahannya A",45,0.7594473426544806
+Daging Beku D,Makanan Beku F,45,2.0453418124006357
+Daging Beku C,Kebutuhan Pokok B,44,0.7200398085283056
+Daging Beku A,"Susu, Roti, dan Olahannya D",44,1.1804904904904905
+Paket Masak E,"Susu, Roti, dan Olahannya E",44,1.9348969228623696
+Kebutuhan Pokok A,Unggas B,44,0.7344053829782928
+Kebutuhan Pokok E,Sayur & Buah E,44,1.8070116298668464
+Daging Beku B,Kebutuhan Pokok B,44,0.6262000339832633
+Kebutuhan Pokok C,Sayur & Buah F,43,1.1547419256260865
+Daging Beku A,Kebutuhan Pokok E,43,1.223079167993208
+Makanan Beku E,Sayur & Buah E,43,2.291130747669125
+Bumbu Dapur D,Kebutuhan Pokok A,43,1.3835707297162647
+Kebutuhan Pokok E,Sayur & Buah D,43,1.5953206539041844
+Kebutuhan Pokok C,Paket Masak C,42,0.9767505422993492
+Paket Masak F,"Susu, Roti, dan Olahannya E",42,1.8110452839750473
+Kebutuhan Pokok F,Sayur & Buah F,42,2.7366111583809407
+Makanan Beku E,Sayur & Buah D,42,2.02163137761974
+Paket Masak A,"Susu, Roti, dan Olahannya B",42,1.9336528303831388
+Daging Beku A,Makanan Beku B,42,0.9024410774410775
+Kebutuhan Pokok B,"Susu, Roti, dan Olahannya D",42,0.6445860054970225
+Daging Beku F,Kebutuhan Pokok E,42,2.733487931620611
+Daging Beku A,Makanan Beku E,42,1.5499173895084675
+Kebutuhan Pokok D,Paket Masak F,42,1.2294959766050575
+Daging Beku C,Paket Masak C,42,1.29764265129683
+"Susu, Roti, dan Olahannya E",Unggas D,42,1.6637181874612041
+"Susu, Roti, dan Olahannya F",Unggas E,42,3.2146926536731635
+Makanan Beku F,Unggas C,42,1.9814389438943893
+Daging Beku E,Paket Masak F,42,1.6884224262059035
+Daging Beku E,Sayur & Buah E,41,2.0404458184789065
+Kebutuhan Pokok C,Makanan Beku A,41,0.5937077067288341
+Daging Beku A,Kebutuhan Pokok C,41,0.8828653490800996
+Bumbu Dapur F,Kebutuhan Pokok E,41,1.9618179221451588
+Kebutuhan Pokok E,Paket Masak F,41,1.360137263517486
+Kebutuhan Pokok D,"Susu, Roti, dan Olahannya A",41,0.8065354248356419
+Makanan Beku B,Unggas C,41,0.78500885802866
+Daging Beku B,Makanan Beku A,41,0.6859630396039913
+Daging Beku E,"Susu, Roti, dan Olahannya F",40,2.5672892720306515
+Kebutuhan Pokok C,Paket Masak F,40,1.004577334464002
+Daging Beku A,"Susu, Roti, dan Olahannya E",40,1.478860611076626
+Daging Beku C,Kebutuhan Pokok F,40,1.6261186106476566
+"Susu, Roti, dan Olahannya E",Unggas C,40,1.3177965841276864
+Paket Masak D,Unggas B,40,1.204004739203432
+Daging Beku F,Unggas E,40,3.7621504017966805
+Kebutuhan Pokok B,Sayur & Buah D,40,1.0972938671906984
+Paket Masak A,"Susu, Roti, dan Olahannya C",40,1.702840715062858
+Daging Beku D,Kebutuhan Pokok F,40,1.7941594845619613
+Daging Beku A,Kebutuhan Pokok B,40,0.8412586315128688
+Sayur & Buah F,"Susu, Roti, dan Olahannya D",40,1.3383683914861744
+Kebutuhan Pokok B,"Susu, Roti, dan Olahannya B",40,0.5969509343192498
+Kebutuhan Pokok B,"Susu, Roti, dan Olahannya A",40,0.6593318737546432
+Makanan Beku A,"Susu, Roti, dan Olahannya B",39,0.6842262016780044
+Daging Beku E,"Susu, Roti, dan Olahannya D",39,0.9809473536036036
+Kebutuhan Pokok A,Makanan Beku D,39,0.7188473520249221
+Makanan Beku E,Unggas B,39,1.1651767053276336
+Kebutuhan Pokok C,Unggas D,39,0.8997843714492304
+Makanan Beku C,Paket Masak D,39,1.0012715882640306
+Makanan Beku C,Paket Masak F,39,1.1548143156220136
+Sayur & Buah E,"Susu, Roti, dan Olahannya E",39,2.0818719565022556
+Kebutuhan Pokok B,Unggas A,39,1.0229160958233843
+Makanan Beku F,Unggas D,39,2.2122698412698414
+Daging Beku B,Unggas E,39,1.0848005105932532
+Kebutuhan Pokok D,Paket Masak D,39,0.9898791176011023
+Makanan Beku C,Paket Masak E,39,1.1777071104250931
+Kebutuhan Pokok B,Makanan Beku A,39,0.5515848935137303
+Daging Beku C,Unggas A,38,1.3557247539117876
+Makanan Beku C,Sayur & Buah D,38,1.2583799745481052
+Kebutuhan Pokok D,Sayur & Buah D,38,1.2440621240159524
+Daging Beku C,Sayur & Buah D,38,1.4179440059029083
+Daging Beku C,Makanan Beku F,38,1.5654101825168107
+Kebutuhan Pokok C,Unggas A,38,1.0204696086928207
+Daging Beku A,"Susu, Roti, dan Olahannya B",38,0.9913807368472283
+Daging Beku B,Paket Masak C,38,1.021047619047619
+Sayur & Buah C,"Susu, Roti, dan Olahannya C",38,1.3904938086201484
+Daging Beku D,Sayur & Buah F,38,1.4958234963669008
+Kebutuhan Pokok A,Makanan Beku B,38,0.45784727560428495
+Makanan Beku B,Paket Masak B,38,0.9380998434189923
+Kebutuhan Pokok A,"Susu, Roti, dan Olahannya A",38,0.6140070865868785
+Kebutuhan Pokok A,"Susu, Roti, dan Olahannya D",38,0.5716903819707558
+Kebutuhan Pokok B,"Susu, Roti, dan Olahannya E",38,0.803660480383802
+Paket Masak F,"Susu, Roti, dan Olahannya A",38,1.2770816941321037
+Kebutuhan Pokok F,"Susu, Roti, dan Olahannya C",38,1.3026731470230863
+Makanan Beku B,Paket Masak E,37,0.9456037721456224
+Kebutuhan Pokok B,Unggas D,37,0.8337473937315039
+Kebutuhan Pokok B,Unggas C,37,0.6934136739945181
+Makanan Beku A,"Susu, Roti, dan Olahannya A",37,0.7169720948475149
+Makanan Beku D,Paket Masak D,37,1.229868913857678
+Daging Beku B,Makanan Beku F,37,1.3255705931495405
+Daging Beku B,Unggas A,37,1.1480114836745443
+Daging Beku A,Kebutuhan Pokok D,37,0.9286814627522592
+Daging Beku A,Unggas B,37,1.1013298906102504
+Paket Masak F,Unggas C,37,1.413785115012581
+Kebutuhan Pokok F,Makanan Beku C,37,1.334893659981155
+Bumbu Dapur B,Kebutuhan Pokok C,36,1.4000246664586946
+Kebutuhan Pokok C,Paket Masak D,36,0.7839089424553365
+Kebutuhan Pokok E,"Susu, Roti, dan Olahannya F",36,1.9067088232388103
+Kebutuhan Pokok D,Sayur & Buah E,36,1.3046370599728225
+Daging Beku A,Unggas D,36,1.4181216931216931
+Kebutuhan Pokok C,Paket Masak B,36,0.8906539899386163
+Kebutuhan Pokok A,Makanan Beku E,36,0.7449536184553383
+Daging Beku B,Sayur & Buah E,36,1.293192875236219
+Kebutuhan Pokok A,"Susu, Roti, dan Olahannya C",36,0.48698061570956497
+Paket Masak D,"Susu, Roti, dan Olahannya E",36,1.3459293201933338
+Makanan Beku A,Unggas B,36,0.72060358363782
+Daging Beku A,Kebutuhan Pokok A,36,0.7421945309795777
+Daging Beku B,Paket Masak E,36,1.0653174787188235
+Daging Beku E,Kebutuhan Pokok A,36,0.6958073727933541
+Bumbu Dapur E,Kebutuhan Pokok E,36,1.6961520206725613
+Daging Beku B,Sayur & Buah C,36,1.358579031849286
+Daging Beku C,Paket Masak E,36,1.2249615965671774
+Kebutuhan Pokok D,Paket Masak E,36,1.0747450670260696
+Kebutuhan Pokok D,Paket Masak C,35,0.9487610619469027
+Sayur & Buah E,Unggas C,35,1.6556140908208468
+Daging Beku C,Sayur & Buah E,35,1.445680315615898
+Daging Beku D,Paket Masak E,35,1.3140044683190575
+Bumbu Dapur D,Kebutuhan Pokok B,35,1.148828622513961
+"Susu, Roti, dan Olahannya D",Unggas D,35,1.00609984984985
+Daging Beku B,Kebutuhan Pokok A,35,0.488285875644459
+Makanan Beku D,Unggas F,35,3.0304878048780486
+Kebutuhan Pokok B,Makanan Beku E,35,0.7388377386428077
+Bumbu Dapur E,Kebutuhan Pokok B,35,1.2193089061037745
+Daging Beku D,Paket Masak F,35,1.288462264831214
+Makanan Beku B,Paket Masak F,35,0.8771025590680018
+Kebutuhan Pokok D,Makanan Beku F,35,1.2650147492625368
+Kebutuhan Pokok E,Sayur & Buah C,35,1.5100729210263675
+Daging Beku A,Unggas E,34,1.3975692048155817
+Daging Beku D,Sayur & Buah E,34,1.5495013730307847
+"Susu, Roti, dan Olahannya E",Unggas B,34,1.0176866873825656
+Kebutuhan Pokok D,Unggas A,34,1.0642651305244042
+Daging Beku A,Paket Masak C,34,1.3500518518518518
+Sayur & Buah D,Unggas C,34,1.4529184802538224
+Daging Beku C,Sayur & Buah F,34,1.2130168850789678
+Sayur & Buah D,Unggas D,34,1.746961506019477
+Paket Masak C,Unggas C,34,1.203016501650165
+Kebutuhan Pokok C,Sayur & Buah D,34,0.9549550965659614
+Kebutuhan Pokok F,Unggas B,34,1.4381519766432573
+Makanan Beku F,Unggas B,34,1.457327336331834
+Daging Beku B,Paket Masak F,34,0.9865755100494216
+Daging Beku D,"Susu, Roti, dan Olahannya A",34,0.8410936335464637
+Paket Masak E,Unggas C,34,1.3249080414649395
+Sayur & Buah F,"Susu, Roti, dan Olahannya E",34,1.567660555390696
+Kebutuhan Pokok C,Paket Masak E,34,0.8708180836526609
+"Susu, Roti, dan Olahannya A",Unggas B,34,0.7931752556232768
+Paket Masak B,Unggas B,33,1.128562314587387
+Kebutuhan Pokok B,Paket Masak D,33,0.7018365549419159
+Makanan Beku B,Paket Masak C,33,0.7657857142857143
+Makanan Beku C,Unggas A,33,1.0448515383661245
+Daging Beku A,Sayur & Buah F,33,1.513099820374647
+Kebutuhan Pokok A,Unggas D,33,0.7289410572120852
+Makanan Beku D,Sayur & Buah E,33,1.5661764705882353
+Makanan Beku D,Sayur & Buah F,33,1.3527713625866051
+Sayur & Buah E,Unggas E,33,1.9585312385823894
+Daging Beku C,Paket Masak F,33,1.1010543940346444
+Kebutuhan Pokok F,Makanan Beku D,33,1.5414473684210526
+Makanan Beku E,"Susu, Roti, dan Olahannya D",33,0.8886591982316889
+Kebutuhan Pokok F,Unggas C,33,1.5363600833767588
+Kebutuhan Pokok E,Makanan Beku B,33,0.5485571019238641
+Kebutuhan Pokok E,"Susu, Roti, dan Olahannya A",33,0.7356556780517423
+Kebutuhan Pokok E,Unggas A,33,1.1705929842439964
+Makanan Beku C,Sayur & Buah C,33,1.2708447081812695
+"Susu, Roti, dan Olahannya C",Unggas E,33,0.8900251315064565
+Kebutuhan Pokok D,Sayur & Buah C,32,1.2183127601244337
+Bumbu Dapur B,Kebutuhan Pokok A,32,1.1914828590976498
+Sayur & Buah E,Unggas D,32,1.8200492318139376
+Sayur & Buah E,"Susu, Roti, dan Olahannya D",32,1.2396010984246277
+Sayur & Buah B,"Susu, Roti, dan Olahannya C",32,1.3667390394996315
+Daging Beku C,Paket Masak B,32,1.0517873566742288
+Makanan Beku D,"Susu, Roti, dan Olahannya B",32,0.7463863337713534
+Daging Beku E,Paket Masak E,32,1.3119187469407734
+Daging Beku A,"Susu, Roti, dan Olahannya A",32,0.9220878352953825
+Paket Masak F,Unggas B,32,1.1109089083967736
+Kebutuhan Pokok B,Sayur & Buah B,32,1.1915532092247847
+Kebutuhan Pokok A,Unggas C,32,0.5878768562214477
+Daging Beku F,Makanan Beku F,32,3.8765197740112995
+Daging Beku D,Kebutuhan Pokok A,32,0.5663805641815537
+Makanan Beku B,Unggas A,32,0.857482778960839
+"Susu, Roti, dan Olahannya D",Unggas E,32,0.959856751161099
+Makanan Beku D,"Susu, Roti, dan Olahannya A",32,0.8243831640058055
+Kebutuhan Pokok A,"Susu, Roti, dan Olahannya E",32,0.6634141059035331
+Bumbu Dapur C,Kebutuhan Pokok A,32,1.0894598619883709
+Kebutuhan Pokok B,Paket Masak C,32,0.7268474576271187
+Bumbu Dapur E,Daging Beku E,32,1.8270279481935923
+Kebutuhan Pokok C,Sayur & Buah C,32,1.045211923273782
+Makanan Beku E,Unggas A,31,1.426680803935541
+Kebutuhan Pokok B,Sayur & Buah F,31,0.8130871530903825
+Kebutuhan Pokok A,Paket Masak B,31,0.734298844479795
+Makanan Beku A,"Susu, Roti, dan Olahannya C",31,0.5028999695855003
+Daging Beku B,Sayur & Buah D,31,1.0059902170886152
+Bumbu Dapur F,Daging Beku E,31,1.7975023797161647
+Bumbu Dapur F,Kebutuhan Pokok D,31,1.3089271437629721
+Kebutuhan Pokok C,"Susu, Roti, dan Olahannya F",31,1.242991248410502
+Kebutuhan Pokok F,Unggas D,31,1.7353331244778614
+Kebutuhan Pokok D,Paket Masak B,31,0.8939693896764128
+Sayur & Buah E,"Susu, Roti, dan Olahannya C",31,1.0797558170512211
+Daging Beku E,Kebutuhan Pokok B,31,0.6112269744585688
+Daging Beku A,"Susu, Roti, dan Olahannya C",31,0.7478308806984384
+Daging Beku D,Unggas A,31,1.2202770628256296
+Daging Beku D,"Susu, Roti, dan Olahannya B",31,0.6943232170873819
+Paket Masak E,"Susu, Roti, dan Olahannya A",31,1.0624828168257643
+Daging Beku A,Makanan Beku A,30,0.7417323924173239
+Makanan Beku C,Paket Masak B,30,0.8750884257495782
+"Susu, Roti, dan Olahannya B",Unggas A,30,0.9760768163926765
+Paket Masak F,"Susu, Roti, dan Olahannya F",30,2.3953973337305428
+Makanan Beku A,"Susu, Roti, dan Olahannya D",30,0.5412641782504796
+Daging Beku B,Sayur & Buah F,30,0.9308201218982792
+Makanan Beku D,Paket Masak F,30,1.150107991360691
+Makanan Beku D,Paket Masak E,30,1.172907488986784
+Sayur & Buah F,"Susu, Roti, dan Olahannya C",30,0.9025449055587202
+Bumbu Dapur F,Unggas C,30,1.6534036581228215
+Sayur & Buah F,Unggas C,30,1.2257334278462488
+Kebutuhan Pokok B,Unggas E,30,0.7054032003368775
+Daging Beku F,Sayur & Buah F,30,3.1474341409950286
+Daging Beku A,Paket Masak F,30,1.2864170866330693
+Kebutuhan Pokok D,Makanan Beku A,29,0.48948711610852474
+Daging Beku C,Sayur & Buah C,29,1.2584148236894084
+Makanan Beku E,Unggas F,29,2.8190135098377005
+Kebutuhan Pokok B,Sayur & Buah C,29,0.9251481860597981
+Daging Beku B,Paket Masak A,29,1.2732361950628204
+Daging Beku E,Sayur & Buah C,29,1.5162150827091136
+Paket Masak A,"Susu, Roti, dan Olahannya D",29,1.373030383324501
+Paket Masak C,"Susu, Roti, dan Olahannya E",29,1.157947858472998
+Kebutuhan Pokok C,Makanan Beku F,29,0.8992306579898771
+Paket Masak E,Unggas B,29,1.0267190193449531
+Daging Beku B,Kebutuhan Pokok F,28,0.9899353647276085
+Sayur & Buah E,Unggas B,28,1.203360886401719
+Sayur & Buah D,Unggas B,28,1.087094134092374
+"Susu, Roti, dan Olahannya B",Unggas D,28,0.7826690027741277
+Sayur & Buah F,Unggas D,28,1.3755452912496793
+Makanan Beku C,Sayur & Buah E,28,1.026396050166172
+Daging Beku A,Kebutuhan Pokok F,28,1.4629044834307992
+Daging Beku D,"Susu, Roti, dan Olahannya F",28,1.6456773203223507
+Kebutuhan Pokok A,Sayur & Buah E,28,0.8334804893353547
+Sayur & Buah D,"Susu, Roti, dan Olahannya C",28,0.8810349786629569
+Daging Beku D,Makanan Beku A,28,0.5943292937652325
+Daging Beku F,"Susu, Roti, dan Olahannya F",28,4.38614845119813
+Bumbu Dapur C,Kebutuhan Pokok C,28,0.9956682388372571
+Paket Masak C,Unggas B,28,0.9001139430284858
+Kebutuhan Pokok B,Paket Masak F,28,0.6868159021854523
+Makanan Beku A,Unggas C,28,0.6168863461688635
+Makanan Beku C,Paket Masak C,28,0.7677442455242967
+Makanan Beku F,Sayur & Buah E,28,2.1403778966131908
+Daging Beku E,Unggas A,28,1.2036021298434694
+Kebutuhan Pokok A,Unggas E,28,0.6453865486778937
+Daging Beku F,Kebutuhan Pokok C,28,1.379591161439759
+Bumbu Dapur F,Makanan Beku E,27,1.676145641524511
+Bumbu Dapur D,Makanan Beku C,27,1.0698335378383572
+Bumbu Dapur E,Kebutuhan Pokok F,27,2.3366725863739104
+Kebutuhan Pokok C,Sayur & Buah B,27,1.029362398207745
+Kebutuhan Pokok C,Sayur & Buah A,27,1.35911485477646
+Makanan Beku F,Unggas F,27,3.7654243902439024
+Daging Beku D,Paket Masak D,27,0.8618013254497061
+Daging Beku E,Sayur & Buah D,27,1.2138813405797102
+Kebutuhan Pokok C,Paket Masak A,27,1.0259984688018375
+Bumbu Dapur E,Unggas E,27,1.8383759478718134
+Bumbu Dapur E,Daging Beku D,27,1.4116622938347947
+Bumbu Dapur E,Kebutuhan Pokok D,27,1.122548145160665
+Paket Masak A,"Susu, Roti, dan Olahannya A",27,1.3729616665243747
+Kebutuhan Pokok B,Paket Masak B,27,0.6524229174179589
+Kebutuhan Pokok B,Sayur & Buah E,27,0.8198897625305901
+Kebutuhan Pokok F,Sayur & Buah D,27,1.8399885583524027
+Makanan Beku A,Paket Masak D,27,0.6750598178180139
+Daging Beku F,"Susu, Roti, dan Olahannya E",27,2.284087681090806
+Makanan Beku A,Paket Masak C,27,0.7209638854296389
+Sayur & Buah C,Unggas D,26,1.553560281790619
+"Susu, Roti, dan Olahannya A",Unggas A,26,0.9343326506601595
+Sayur & Buah D,"Susu, Roti, dan Olahannya B",26,0.8847562640055355
+Makanan Beku E,Paket Masak F,26,1.119039398781183
+Daging Beku C,Makanan Beku A,26,0.5001884144831522
+Paket Masak F,Unggas E,26,1.2464662454332847
+Sayur & Buah D,"Susu, Roti, dan Olahannya E",26,1.2538166050432265
+Sayur & Buah D,"Susu, Roti, dan Olahannya D",26,0.9098642120381251
+Bumbu Dapur E,Makanan Beku E,26,1.5893105571646864
+Bumbu Dapur B,Kebutuhan Pokok B,26,0.9875644804716286
+Makanan Beku F,Sayur & Buah F,26,1.7166805234795997
+Bumbu Dapur F,Daging Beku D,26,1.3805526251925373
+Kebutuhan Pokok A,Sayur & Buah F,26,0.6684893004204049
+Kebutuhan Pokok B,Paket Masak A,26,0.9649731361471142
+Paket Masak D,Unggas D,26,1.0357068545270793
+Makanan Beku E,"Susu, Roti, dan Olahannya A",26,0.7519814827803886
+Daging Beku A,Paket Masak D,26,0.9666597308919407
+Sayur & Buah C,"Susu, Roti, dan Olahannya B",26,1.0289019474671115
+"Susu, Roti, dan Olahannya E",Unggas F,26,2.5320979243311985
+Makanan Beku F,"Susu, Roti, dan Olahannya C",26,0.9031867152693398
+Daging Beku D,Sayur & Buah D,25,1.0292581584141687
+Makanan Beku D,Paket Masak B,25,0.9441489361702128
+Paket Masak D,Unggas A,25,1.1591673802665836
+Kebutuhan Pokok D,Sayur & Buah A,25,1.4668538372710307
+Bumbu Dapur C,Kebutuhan Pokok B,25,0.868271523350438
+Kebutuhan Pokok E,"Susu, Roti, dan Olahannya B",25,0.5045860333071023
+Bumbu Dapur D,Kebutuhan Pokok D,25,0.9793157121664974
+Sayur & Buah A,"Susu, Roti, dan Olahannya C",25,1.4098194231851584
+Paket Masak F,Unggas D,25,1.148586684493812
+Kebutuhan Pokok E,Paket Masak E,25,0.8457928884288654
+Bumbu Dapur E,Kebutuhan Pokok A,25,0.8537513776605572
+Bumbu Dapur F,Daging Beku C,25,1.203125140276693
+Bumbu Dapur E,Unggas B,25,1.2326275512550473
+Bumbu Dapur E,Sayur & Buah F,25,1.8987588376145879
+Makanan Beku D,Paket Masak C,25,0.8875
+Makanan Beku A,Unggas D,25,0.6622610646583249
+Daging Beku D,Unggas F,25,2.0785994028461747
+Bumbu Dapur F,Kebutuhan Pokok C,25,0.9056061251106561
+Daging Beku F,Makanan Beku C,25,1.4523007065759244
+Makanan Beku F,Unggas A,25,1.650654349499615
+Daging Beku C,"Susu, Roti, dan Olahannya F",25,1.3317350690648913
+Makanan Beku E,"Susu, Roti, dan Olahannya F",25,1.7178887322138188
+Sayur & Buah E,"Susu, Roti, dan Olahannya B",25,0.9417140407710092
+Minuman B,Snack B,25,6.13722751419674
+Daging Beku F,Unggas B,25,1.7026973801234975
+Bumbu Dapur D,Daging Beku B,24,0.9318962145247511
+Kebutuhan Pokok F,Unggas F,24,3.3030038510911424
+"Susu, Roti, dan Olahannya F",Unggas C,24,1.4641174462273814
+Bumbu Dapur D,Kebutuhan Pokok C,24,0.8065652702719647
+Bumbu Dapur C,Kebutuhan Pokok E,24,1.1273100076233538
+Kebutuhan Pokok E,Sayur & Buah A,24,1.5958024783239684
+Kebutuhan Pokok F,Sayur & Buah E,24,1.8104700253307064
+Bumbu Dapur A,Kebutuhan Pokok A,24,0.9751460990972554
+Makanan Beku F,Sayur & Buah D,24,1.657352657004831
+Bumbu Dapur F,Kebutuhan Pokok A,24,0.8323676982948535
+Makanan Beku B,Sayur & Buah C,24,0.7822121698526193
+Daging Beku F,Kebutuhan Pokok F,24,2.869134701159679
+Sayur & Buah F,Unggas B,24,0.890907894782401
+Kebutuhan Pokok A,Paket Masak E,24,0.5885242976930573
+Kebutuhan Pokok B,Paket Masak E,24,0.6003695960576421
+Makanan Beku A,Unggas A,24,0.7400193845826419
+Kebutuhan Pokok A,Sayur & Buah D,24,0.6453865486778937
+Kebutuhan Pokok A,Unggas A,24,0.6170670465419121
+Daging Beku B,Unggas F,24,1.5728589767100678
+Daging Beku D,Sayur & Buah B,24,1.3412077458364826
+Daging Beku F,Unggas C,24,1.799127370364155
+Kebutuhan Pokok A,Paket Masak C,24,0.534380062305296
+Makanan Beku D,Unggas A,23,0.9428406466512702
+Daging Beku C,Paket Masak A,23,1.1611337138121338
+"Susu, Roti, dan Olahannya C",Unggas A,23,0.6919510942616856
+Sayur & Buah C,"Susu, Roti, dan Olahannya E",23,1.2898489318519448
+Daging Beku C,Paket Masak D,23,0.6653687573530206
+Paket Masak E,Unggas D,23,1.077647542129921
+Kebutuhan Pokok D,Sayur & Buah B,23,1.02208451638308
+Bumbu Dapur C,Kebutuhan Pokok D,23,0.9533204204796313
+"Susu, Roti, dan Olahannya F",Unggas D,23,1.687075807334428
+Sayur & Buah C,Unggas E,23,1.434055644729802
+Sayur & Buah C,Unggas B,23,1.03845408756296
+"Susu, Roti, dan Olahannya F",Unggas F,23,4.147737594617325
+Sayur & Buah D,Unggas E,23,1.2331492983666896
+Paket Masak E,"Susu, Roti, dan Olahannya F",23,1.8728771077016557
+Bumbu Dapur E,"Susu, Roti, dan Olahannya D",23,1.0221480683137125
+Kebutuhan Pokok A,Paket Masak F,23,0.5530391213562728
+Kebutuhan Pokok B,Makanan Beku F,23,0.6965621468926554
+Kebutuhan Pokok F,"Susu, Roti, dan Olahannya D",23,0.8768954480796586
+Daging Beku D,Sayur & Buah C,23,1.1011905825190689
+Daging Beku A,Unggas A,23,1.0545847232914207
+Daging Beku A,Sayur & Buah D,23,1.1029835390946503
+Makanan Beku C,Unggas F,23,1.5381635581061692
+Paket Masak C,Unggas D,23,0.9785039682539682
+Makanan Beku F,Paket Masak F,23,1.4202044636429085
+Daging Beku A,Makanan Beku F,23,1.2176938271604938
+Bumbu Dapur F,Daging Beku A,23,1.4225395177108573
+Sayur & Buah F,"Susu, Roti, dan Olahannya F",23,1.963709484749542
+Bumbu Dapur F,Makanan Beku C,23,0.9823162910023823
+"Susu, Roti, dan Olahannya E",Unggas A,23,1.060476258058412
+Sayur & Buah B,Unggas C,23,1.334107017259103
+"Susu, Roti, dan Olahannya F",Unggas B,22,1.2193661789794759
+Daging Beku E,"Susu, Roti, dan Olahannya A",22,0.594314425092727
+Daging Beku F,Kebutuhan Pokok D,22,1.2634832544087082
+Bumbu Dapur D,Daging Beku C,22,0.9822508370675151
+Makanan Beku B,Sayur & Buah F,22,0.5895194105355768
+Makanan Beku B,"Susu, Roti, dan Olahannya E",22,0.47534805356034404
+"Susu, Roti, dan Olahannya D",Unggas A,22,0.736102615317396
+Kebutuhan Pokok A,Makanan Beku F,22,0.6531311872620283
+Bumbu Dapur F,Daging Beku B,22,0.9207676512152656
+Bumbu Dapur E,"Susu, Roti, dan Olahannya C",22,0.879104577745641
+Bumbu Dapur E,Makanan Beku D,22,1.1978527607361964
+Kebutuhan Pokok E,Makanan Beku A,22,0.42081092750323823
+Kebutuhan Pokok C,Unggas F,22,1.2478810644939422
+Paket Masak B,"Susu, Roti, dan Olahannya E",22,0.9345140457228892
+Makanan Beku D,Sayur & Buah D,22,0.9432367149758454
+Bumbu Dapur F,"Susu, Roti, dan Olahannya D",22,0.9929359265807864
+Bumbu Dapur F,"Susu, Roti, dan Olahannya C",22,0.8927977954675358
+Paket Masak D,Unggas C,22,0.7288599646481502
+Paket Masak D,"Susu, Roti, dan Olahannya F",22,1.5230659950923415
+Paket Masak D,Sayur & Buah E,22,1.18098700154219
+Daging Beku E,Makanan Beku B,22,0.4431630291005291
+Sayur & Buah C,Unggas C,22,1.0932899469722253
+Kebutuhan Pokok D,"Susu, Roti, dan Olahannya F",22,1.0282139587601902
+Kebutuhan Pokok B,Snack A,22,1.1006775927723438
+Paket Masak D,Sayur & Buah D,22,1.0668819772385967
+Paket Masak E,Sayur & Buah D,21,1.1978388559024453
+Bumbu Dapur D,Kebutuhan Pokok E,21,0.9322299882405551
+Daging Beku B,Sayur & Buah A,21,1.2213488266119845
+Bumbu Dapur A,Makanan Beku A,21,1.0232658552326586
+Bumbu Dapur F,Kebutuhan Pokok F,21,1.845720609936055
+"Susu, Roti, dan Olahannya A",Unggas D,21,0.6483430091920658
+Sayur & Buah A,"Susu, Roti, dan Olahannya E",21,1.8149652954122228
+Kebutuhan Pokok A,Sayur & Buah B,21,0.766528777896941
+Makanan Beku D,Sayur & Buah C,21,1.0470505617977528
+Makanan Beku D,Sayur & Buah B,21,1.2221311475409835
+Minuman A,Snack A,21,4.350046371435196
+Daging Beku A,Sayur & Buah C,21,1.1711454431960049
+Daging Beku B,"Susu, Roti, dan Olahannya F",21,0.9728675136116153
+Makanan Beku E,Paket Masak D,21,0.7836660958188881
+Paket Masak E,Unggas E,21,1.0267190193449531
+Daging Beku F,Sayur & Buah E,21,2.550768150095169
+Bumbu Dapur E,Daging Beku C,21,0.9951247325895936
+Makanan Beku C,Sayur & Buah A,20,1.1869886294438725
+Daging Beku A,Paket Masak E,20,0.8746124979605155
+Daging Beku D,Sayur & Buah A,20,1.4757155933626522
+Makanan Beku F,"Susu, Roti, dan Olahannya D",20,0.7726846846846847
+Bumbu Dapur F,Unggas E,20,1.3829711757383436
+Bumbu Dapur F,Kebutuhan Pokok B,20,0.7076007180949364
+Daging Beku E,"Susu, Roti, dan Olahannya B",20,0.48916812673382976
+Bumbu Dapur F,Makanan Beku F,20,1.7812668743509865
+Bumbu Dapur A,Kebutuhan Pokok B,20,0.8289774836075714
+Bumbu Dapur F,Makanan Beku D,20,1.1059190031152648
+Sayur & Buah E,"Susu, Roti, dan Olahannya F",20,1.9769500276599667
+Daging Beku B,Sayur & Buah B,20,0.8809729241135626
+Bumbu Dapur E,"Susu, Roti, dan Olahannya E",20,1.2248232054929111
+Makanan Beku A,Paket Masak B,20,0.5681354495111417
+Makanan Beku A,Paket Masak E,20,0.5881578442075697
+Kebutuhan Pokok E,Paket Masak C,20,0.6143839541547278
+"Susu, Roti, dan Olahannya F",Unggas A,20,1.7075734649996017
+Snack D,"Susu, Roti, dan Olahannya D",20,1.5662527392257122
+Bumbu Dapur B,Kebutuhan Pokok D,20,0.9066039770156739
+Makanan Beku B,Paket Masak A,20,0.7583538465891407
+Bumbu Dapur B,Daging Beku A,20,1.3280069367025888
+Daging Beku D,Paket Masak B,20,0.7252985150356865
+Daging Beku A,Sayur & Buah E,20,1.061695385224797
+Makanan Beku A,Sayur & Buah D,20,0.6449846890585426
+Makanan Beku A,Paket Masak A,20,0.8726263440203811
+Kebutuhan Pokok A,Paket Masak A,20,0.7276416970388017
+Paket Masak B,Sayur & Buah C,20,1.2814965335883337
+Kebutuhan Pokok F,Sayur & Buah C,19,1.505758426966292
+Minuman D,Snack C,19,6.711442786069652
+Makanan Beku A,Sayur & Buah C,19,0.7125631410301257
+Makanan Beku E,"Susu, Roti, dan Olahannya B",19,0.4975330835478655
+Daging Beku C,Unggas F,19,1.4317776059604976
+Makanan Beku A,Minuman B,19,1.2314197971200231
+Bumbu Dapur E,Unggas C,19,1.0310949806637106
+Paket Masak B,Unggas C,19,0.715185029141212
+Kebutuhan Pokok E,Paket Masak D,19,0.5465025809428758
+Sayur & Buah B,"Susu, Roti, dan Olahannya B",19,0.877615734258202
+Sayur & Buah D,Unggas A,19,1.1363200232062567
+Sayur & Buah E,Unggas F,19,2.656827964001565
+Minuman B,Snack C,19,4.919552721827754
+Bumbu Dapur F,Makanan Beku B,19,0.6867709134064274
+Kebutuhan Pokok F,Paket Masak F,19,1.1577753779697624
+Minuman C,Snack D,19,5.505378378378379
+Bumbu Dapur C,Unggas B,19,0.9339321165105521
+Bumbu Dapur C,Daging Beku E,19,1.0814804196398233
+Makanan Beku C,"Susu, Roti, dan Olahannya F",19,0.8982229473498545
+Minuman A,Snack B,19,4.214229559748428
+Bumbu Dapur E,Makanan Beku C,18,0.7569783314766291
+Kebutuhan Pokok E,Sayur & Buah B,18,0.9064681290807459
+Kebutuhan Pokok A,Paket Masak D,18,0.37526689768630334
+Daging Beku F,Unggas D,18,1.6224273607748183
+Bumbu Dapur C,Makanan Beku E,18,1.096927117083319
+Daging Beku F,"Susu, Roti, dan Olahannya C",18,0.9935642646786251
+Sayur & Buah D,"Susu, Roti, dan Olahannya A",18,0.6765318356786774
+Sayur & Buah C,"Susu, Roti, dan Olahannya D",18,0.7325311266322502
+Sayur & Buah F,"Susu, Roti, dan Olahannya B",18,0.5856460898356058
+Makanan Beku B,Sayur & Buah E,18,0.5584241961247309
+Daging Beku F,Makanan Beku D,18,1.353813559322034
+Sayur & Buah F,Unggas A,18,1.0292763842145405
+Daging Beku E,Paket Masak C,18,0.6700625
+Kebutuhan Pokok F,Paket Masak D,18,0.9510053222945003
+Paket Masak F,Sayur & Buah F,18,0.9625846098593868
+Minuman C,Snack B,18,4.551367924528302
+Kebutuhan Pokok F,Paket Masak E,18,1.1185833526547646
+Sayur & Buah B,"Susu, Roti, dan Olahannya D",18,0.8550199379707576
+Makanan Beku B,Unggas E,18,0.4324030007259821
+Bumbu Dapur A,Kebutuhan Pokok C,18,0.7638820716626818
+Bumbu Dapur F,Sayur & Buah D,18,1.4521197345252608
+Sayur & Buah D,"Susu, Roti, dan Olahannya F",18,1.6073463268365817
+Daging Beku D,Paket Masak C,18,0.6136025437201907
+Paket Masak A,Unggas C,18,1.0406717142302466
+Bumbu Dapur F,"Susu, Roti, dan Olahannya E",18,1.1195113037122122
+Bumbu Dapur C,Makanan Beku A,18,0.73492750808322
+Bumbu Dapur D,"Susu, Roti, dan Olahannya E",18,1.038621758646301
+Makanan Beku A,"Susu, Roti, dan Olahannya E",18,0.4475256892797262
+Bumbu Dapur E,Daging Beku B,18,0.7418008210710826
+Paket Masak D,Sayur & Buah B,18,1.1848590900718365
+Sayur & Buah E,"Susu, Roti, dan Olahannya A",18,0.7488881817405679
+Daging Beku E,Sayur & Buah B,18,1.0984631147540984
+Bumbu Dapur F,Unggas F,18,2.932573512651014
+Bumbu Dapur F,Unggas D,18,1.1928126390743212
+Daging Beku A,Unggas F,17,1.646404697380307
+Makanan Beku C,Minuman A,17,1.022215865751335
+Bumbu Dapur C,"Susu, Roti, dan Olahannya B",17,0.7324058558069818
+Bumbu Dapur D,Daging Beku D,17,0.8374472738634589
+Bumbu Dapur E,Sayur & Buah D,17,1.3504119617083075
+Minuman A,Unggas C,17,1.3190970412830756
+Sayur & Buah F,Unggas F,17,2.0532529713287895
+Bumbu Dapur C,"Susu, Roti, dan Olahannya D",17,0.7531903463096123
+Daging Beku F,Unggas F,17,3.767197188921042
+Daging Beku F,"Susu, Roti, dan Olahannya D",17,1.0436154374713698
+Sayur & Buah C,"Susu, Roti, dan Olahannya A",17,0.743044797051581
+Makanan Beku E,Paket Masak E,17,0.7461842687060904
+Kebutuhan Pokok B,Snack B,17,0.9107021506236009
+Kebutuhan Pokok A,Sayur & Buah C,17,0.5316281050555964
+Bumbu Dapur C,"Susu, Roti, dan Olahannya E",17,1.0379159334620356
+Daging Beku A,Paket Masak B,17,0.7181126871552403
+Paket Masak D,Sayur & Buah F,17,0.7882338185812768
+Kebutuhan Pokok F,Unggas A,17,1.1076759450589522
+Bumbu Dapur C,Sayur & Buah F,17,1.2872075202519935
+Bumbu Dapur B,Makanan Beku B,16,0.6208863600167948
+Minuman C,Snack C,16,4.267064676616916
+Kebutuhan Pokok F,Sayur & Buah B,16,1.4800345125107852
+Daging Beku E,Paket Masak D,16,0.5576883062838119
+Sayur & Buah A,Unggas D,16,1.473373187658902
+Makanan Beku B,Sayur & Buah B,16,0.6086722021148251
+Paket Masak F,Sayur & Buah E,16,0.9906099490650374
+"Susu, Roti, dan Olahannya D",Unggas F,16,1.130758075148319
+Bumbu Dapur D,Makanan Beku B,16,0.5365463053324325
+Bumbu Dapur A,Daging Beku D,16,0.9953001520197742
+Snack B,"Susu, Roti, dan Olahannya B",16,1.063248456598815
+Bumbu Dapur B,Daging Beku E,16,0.9960052025269417
+Makanan Beku E,Paket Masak C,16,0.6376802973977695
+Kebutuhan Pokok E,Paket Masak A,16,0.8031162799408207
+Sayur & Buah B,"Susu, Roti, dan Olahannya A",16,0.8162744771467321
+Makanan Beku B,Sayur & Buah D,16,0.44841792667879626
+Bumbu Dapur D,Daging Beku E,16,0.8607096981374438
+Bumbu Dapur C,"Susu, Roti, dan Olahannya A",16,0.7613569282255451
+Makanan Beku C,Sayur & Buah B,16,0.7191983564630414
+Bumbu Dapur C,Sayur & Buah D,16,1.2670891873125618
+Makanan Beku F,Paket Masak E,16,1.0075535976505139
+Bumbu Dapur E,Makanan Beku F,16,1.403157464212679
+Bumbu Dapur F,Unggas B,16,0.8011695087035922
+Bumbu Dapur E,Daging Beku A,16,0.9744149057032493
+Bumbu Dapur D,Unggas E,16,1.0264364102011752
+Makanan Beku D,"Susu, Roti, dan Olahannya F",16,0.9793103448275862
+Kebutuhan Pokok B,Minuman A,16,0.7969818614332441
+Paket Masak B,Sayur & Buah B,16,1.1966236484129753
+Makanan Beku B,Minuman C,16,0.9282251082251082
+Bumbu Dapur E,Sayur & Buah E,16,1.4069092221383812
+Kebutuhan Pokok D,Unggas F,16,1.057852055132435
+Daging Beku A,"Susu, Roti, dan Olahannya F",16,1.0953767560664112
+Daging Beku F,Sayur & Buah D,16,1.7556701875051175
+Minuman A,Snack D,16,4.066761498340446
+Bumbu Dapur D,Daging Beku A,16,0.9180903446799401
+Paket Masak C,Sayur & Buah A,16,1.4851601731601731
+Sayur & Buah A,Unggas B,15,1.0437313810627153
+Paket Masak E,Sayur & Buah E,15,0.9471071167754246
+Bumbu Dapur A,Kebutuhan Pokok D,15,0.7419924884881929
+Daging Beku C,Sayur & Buah B,15,0.7597439410402986
+Minuman D,Snack A,15,4.691629955947136
+Bumbu Dapur B,"Susu, Roti, dan Olahannya C",15,0.6535149567005449
+Daging Beku B,Minuman A,15,0.8838708613639361
+Makanan Beku A,Unggas E,15,0.41463301439477734
+Makanan Beku F,Sayur & Buah C,15,1.2046067415730337
+Paket Masak A,Unggas B,15,0.7879148660963636
+Makanan Beku C,Paket Masak A,15,0.6720450328468983
+Daging Beku D,Paket Masak A,15,0.8355154462420898
+Kebutuhan Pokok A,Sayur & Buah A,15,0.7229167509541341
+Paket Masak C,Sayur & Buah E,15,0.8599732620320856
+Bumbu Dapur E,Makanan Beku A,15,0.6143182391186425
+Paket Masak B,"Susu, Roti, dan Olahannya F",15,1.1798606016140867
+Paket Masak E,Unggas A,15,0.8180555696859326
+Makanan Beku E,Sayur & Buah A,15,1.29399410997924
+Kebutuhan Pokok D,Snack D,15,1.0989510370041344
+Bumbu Dapur A,Kebutuhan Pokok E,15,0.8408539518540983
+Bumbu Dapur B,Makanan Beku E,15,0.9997078240976738
+Bumbu Dapur B,Makanan Beku C,14,0.6419266266925557
+Bumbu Dapur B,Daging Beku D,14,0.7980709412934477
+Bumbu Dapur C,Daging Beku C,14,0.6613876917924719
+Snack C,"Susu, Roti, dan Olahannya C",14,0.9073345302648362
+Bumbu Dapur B,Daging Beku B,14,0.6290559173854369
+Bumbu Dapur B,"Susu, Roti, dan Olahannya D",14,0.6783603000994305
+Minuman C,"Susu, Roti, dan Olahannya B",14,0.9861629434954008
+Daging Beku E,Sayur & Buah A,14,1.1280513468013469
+Sayur & Buah B,Unggas B,14,0.7377983139577752
+Bumbu Dapur C,Unggas C,14,0.7574307889504547
+Paket Masak C,Sayur & Buah C,14,0.8432247191011236
+Kebutuhan Pokok D,Minuman C,14,0.9487610619469027
+Bumbu Dapur C,Makanan Beku C,14,0.586960432358025
+Makanan Beku E,Sayur & Buah C,14,0.7836660958188881
+Bumbu Dapur D,"Susu, Roti, dan Olahannya C",14,0.5270931808763933
+Makanan Beku A,Snack B,14,0.8816819004205926
+Makanan Beku A,Snack A,14,0.8234209818905975
+Daging Beku F,Unggas A,14,1.4688025991310134
+Makanan Beku B,Minuman A,14,0.7124534821903243
+Makanan Beku B,Minuman B,14,0.7885407472786113
+Kebutuhan Pokok A,Minuman A,14,0.6836002259022427
+Daging Beku D,Minuman C,14,1.1931160572337043
+Makanan Beku F,"Susu, Roti, dan Olahannya A",14,0.5809153362360909
+Paket Masak A,"Susu, Roti, dan Olahannya E",14,0.9134139068414454
+Bumbu Dapur D,Unggas B,14,0.6503713461188481
+Daging Beku B,Minuman C,14,0.9404385964912281
+Minuman B,Snack D,14,3.9384413539753345
+Bumbu Dapur F,Makanan Beku A,14,0.5822945884397683
+Bumbu Dapur F,Paket Masak F,14,1.009897525954933
+Bumbu Dapur D,Makanan Beku A,14,0.5402212800264903
+Bumbu Dapur F,Sayur & Buah E,14,1.250220734003032
+Bumbu Dapur C,Sayur & Buah C,14,1.2893344328763359
+Paket Masak D,Sayur & Buah C,14,0.7895362538400034
+Paket Masak D,Snack A,14,1.2382154465508424
+Makanan Beku C,Snack D,14,1.037492223681482
+Makanan Beku C,Snack C,14,0.9549057780152944
+Daging Beku A,Paket Masak A,14,0.9083393851367707
+Daging Beku B,Snack D,14,1.0166903745851115
+"Susu, Roti, dan Olahannya A",Unggas E,14,0.4510212237857849
+Snack D,Unggas C,14,1.338810097225939
+Sayur & Buah D,Unggas F,14,1.7685165547307646
+Kebutuhan Pokok C,Snack A,14,0.7171443041845442
+Bumbu Dapur A,Makanan Beku B,13,0.5504984674692703
+Minuman C,"Susu, Roti, dan Olahannya D",13,0.9417094594594595
+Sayur & Buah A,Unggas E,13,1.2491642243195038
+Makanan Beku F,Paket Masak C,13,0.7433226666666667
+Makanan Beku A,Minuman A,13,0.7612516659019903
+Makanan Beku B,Sayur & Buah A,13,0.6529722081670134
+Paket Masak C,"Susu, Roti, dan Olahannya F",13,0.9611931034482759
+Kebutuhan Pokok E,Paket Masak B,13,0.424839968298482
+Kebutuhan Pokok B,Minuman D,13,0.9777542372881356
+Bumbu Dapur E,Unggas D,13,0.848262975947025
+Daging Beku B,Minuman B,13,0.8478295252694844
+Paket Masak A,Unggas D,13,0.903705000518726
+Minuman A,"Susu, Roti, dan Olahannya A",13,0.8872062231049321
+Daging Beku A,Sayur & Buah A,13,1.117308000641334
+Bumbu Dapur D,Unggas D,13,0.7992304339847692
+Makanan Beku A,Paket Masak F,13,0.3748712307249542
+Paket Masak C,Snack C,13,1.3867960199004976
+Paket Masak C,Unggas A,13,0.6437551963048499
+Paket Masak C,Sayur & Buah F,13,0.6437551963048499
+Makanan Beku D,Paket Masak A,13,0.7540849673202614
+Bumbu Dapur C,Daging Beku B,13,0.5341066734113571
+Makanan Beku D,Minuman D,13,1.5281456953642385
+Sayur & Buah B,"Susu, Roti, dan Olahannya E",13,0.8509509417834356
+Kebutuhan Pokok D,Paket Masak A,13,0.5758120357287457
+"Susu, Roti, dan Olahannya C",Unggas F,13,0.826085410307323
+Bumbu Dapur B,Unggas E,13,0.9650733639391484
+Snack A,Unggas B,13,0.9205067069989235
+Bumbu Dapur B,Unggas A,13,1.076513706195401
+Daging Beku F,Makanan Beku B,13,0.6391380512143224
+Kebutuhan Pokok A,Minuman B,13,0.7025627841796973
+Minuman D,Paket Masak B,13,1.9638297872340424
+Daging Beku C,Minuman D,13,1.3299711815561959
+Bumbu Dapur A,Makanan Beku D,13,0.8421532846715328
+Daging Beku B,Snack C,13,0.8689198119677303
+Makanan Beku C,Minuman B,13,0.8651764209271721
+Bumbu Dapur D,Paket Masak D,13,0.7543298478058497
+Makanan Beku B,Snack C,13,0.7504307466994035
+Minuman A,Unggas B,13,0.9164693968805071
+Bumbu Dapur F,Paket Masak E,13,0.956351983751218
+Kebutuhan Pokok C,Minuman C,13,0.7558188720173535
+Kebutuhan Pokok F,"Susu, Roti, dan Olahannya B",13,0.48195933328722596
+Daging Beku E,Makanan Beku A,13,0.30132878441953787
+Makanan Beku F,Sayur & Buah B,13,1.2185617486338798
+Daging Beku F,Kebutuhan Pokok B,13,0.6255969908072393
+Sayur & Buah F,"Susu, Roti, dan Olahannya A",13,0.46716632533007973
+Makanan Beku B,Snack D,13,0.8153328653328653
+Bumbu Dapur B,Kebutuhan Pokok F,12,1.1323006512937863
+Bumbu Dapur A,Unggas B,12,0.7039472964247803
+Bumbu Dapur B,Makanan Beku A,12,0.5358334339870969
+Sayur & Buah B,Unggas E,12,0.873312289990836
+Makanan Beku D,Snack C,12,1.0597014925373134
+Makanan Beku D,Sayur & Buah A,12,0.922077922077922
+Kebutuhan Pokok A,Snack B,12,0.630165167812849
+Bumbu Dapur C,Unggas E,12,0.8145573347009326
+Kebutuhan Pokok A,Snack A,12,0.5885242976930573
+Paket Masak C,Sayur & Buah D,12,0.6215072463768115
+Paket Masak B,Unggas A,12,0.632165495553044
+Paket Masak B,Sayur & Buah A,12,1.1849682232660956
+Bumbu Dapur E,Paket Masak F,12,0.8523499715114815
+Makanan Beku F,Sayur & Buah A,12,1.4851601731601731
+Paket Masak D,Unggas E,12,0.49880196338427896
+Kebutuhan Pokok B,Minuman B,12,0.6615723218693434
+Makanan Beku A,Sayur & Buah A,12,0.6935679513512639
+Bumbu Dapur E,Paket Masak C,12,0.7892760736196319
+Makanan Beku A,Sayur & Buah E,12,0.4283802052463689
+Makanan Beku A,Sayur & Buah F,12,0.37000969229132097
+Snack A,"Susu, Roti, dan Olahannya A",12,0.8225673420586561
+Bumbu Dapur D,Makanan Beku E,12,0.69112748995423
+Paket Masak D,Snack C,12,1.1986136732069987
+Makanan Beku C,Snack A,12,0.7247428371846728
+Bumbu Dapur D,Sayur & Buah B,12,1.2191035724438548
+Bumbu Dapur D,Sayur & Buah E,12,0.994188742233625
+Bumbu Dapur C,"Susu, Roti, dan Olahannya C",12,0.47804519156810504
+Kebutuhan Pokok B,Snack C,12,0.6780293448014166
+Bumbu Dapur F,"Susu, Roti, dan Olahannya A",12,0.5816909241349375
+Minuman B,"Susu, Roti, dan Olahannya A",12,0.9064212944044415
+Bumbu Dapur F,Paket Masak B,12,0.8527341419765361
+Bumbu Dapur F,Paket Masak D,12,0.7505337953726067
+Bumbu Dapur F,"Susu, Roti, dan Olahannya B",12,0.5266557775676373
+Bumbu Dapur D,Kebutuhan Pokok F,12,0.9784910252509887
+Minuman C,"Susu, Roti, dan Olahannya C",12,0.7816038882138517
+Minuman C,Snack A,12,2.8337444933920706
+Daging Beku E,Snack E,12,2.6910140562248994
+Bumbu Dapur B,Sayur & Buah D,12,1.0393097765498522
+"Susu, Roti, dan Olahannya B",Unggas E,12,0.35001346707911296
+Paket Masak F,Snack D,12,1.5019788687175297
+Sayur & Buah A,Unggas C,12,0.9190347606189191
+Paket Masak E,Sayur & Buah C,12,0.7959956442112558
+Paket Masak F,Sayur & Buah B,12,0.9110363629925999
+Snack E,"Susu, Roti, dan Olahannya E",12,2.886450831257993
+Bumbu Dapur A,Daging Beku C,12,0.6765602978607038
+Bumbu Dapur A,Daging Beku A,11,0.7970464990537983
+Kebutuhan Pokok C,Snack B,11,0.6033387222199484
+Bumbu Dapur F,"Susu, Roti, dan Olahannya F",11,1.266849285637555
+Makanan Beku F,Paket Masak D,11,0.5889188514357053
+Daging Beku A,Minuman A,11,0.9578541260558805
+Kebutuhan Pokok F,Makanan Beku B,11,0.33587092731829576
+Minuman A,"Susu, Roti, dan Olahannya D",11,0.6989746325272641
+Bumbu Dapur B,"Susu, Roti, dan Olahannya E",11,0.7344842834276888
+Sayur & Buah E,Unggas A,11,0.7282298600733595
+Kebutuhan Pokok C,Minuman D,11,0.8470715835140998
+Kebutuhan Pokok F,Paket Masak A,11,1.0141984864121087
+Kebutuhan Pokok C,Snack E,11,1.5410579410919165
+Minuman D,Unggas B,11,1.1709145427286356
+Daging Beku F,"Susu, Roti, dan Olahannya A",11,0.7252650611301075
+Sayur & Buah A,"Susu, Roti, dan Olahannya B",11,0.6708591452349665
+Bumbu Dapur E,"Susu, Roti, dan Olahannya A",11,0.5250385105113662
+Paket Masak F,Unggas A,11,0.5882461504696253
+Bumbu Dapur F,Sayur & Buah F,11,0.8484671889951293
+Minuman D,Snack D,11,4.221621621621622
+Minuman D,"Susu, Roti, dan Olahannya D",11,1.0554054054054054
+Sayur & Buah C,Unggas A,11,0.7650504709759451
+Bumbu Dapur B,Makanan Beku F,11,1.0517814938684504
+Bumbu Dapur F,Sayur & Buah C,11,1.0319839686373342
+Bumbu Dapur B,Sayur & Buah E,11,1.0545937438520558
+Bumbu Dapur B,Unggas C,11,0.6508548848195856
+Bumbu Dapur C,Paket Masak C,11,0.7212905198776759
+Bumbu Dapur C,Makanan Beku B,11,0.3903087228775302
+Bumbu Dapur C,Makanan Beku D,11,0.5970948012232415
+Bumbu Dapur C,Kebutuhan Pokok F,11,0.9490664735232577
+Minuman B,"Susu, Roti, dan Olahannya B",11,0.7522740900450353
+Minuman B,Unggas B,11,0.8582917279224466
+Makanan Beku B,Snack B,11,0.6020327942497754
+Minuman B,Snack A,11,2.521940892177409
+Daging Beku C,Snack B,11,0.8015537491164156
+Makanan Beku E,Sayur & Buah B,11,0.7186970564933878
+Makanan Beku E,Snack E,11,2.640995207596184
+Daging Beku C,Snack E,11,2.047342106176869
+Kebutuhan Pokok D,Minuman E,11,1.961724000266152
+Kebutuhan Pokok D,Minuman D,11,0.9873577749683944
+Bumbu Dapur D,"Susu, Roti, dan Olahannya A",11,0.4946894636609982
+Snack C,"Susu, Roti, dan Olahannya B",11,0.7709873758670511
+Bumbu Dapur B,Kebutuhan Pokok E,11,0.5650688541556861
+Bumbu Dapur A,Unggas A,11,0.9940071812680163
+Kebutuhan Pokok E,Snack E,11,2.0356094866572305
+Paket Masak C,Unggas E,11,0.4883271221532091
+Kebutuhan Pokok A,Minuman C,11,0.6123104880581516
+Bumbu Dapur E,Sayur & Buah C,11,1.016155993658234
+Paket Masak A,Sayur & Buah C,11,1.0825714180803407
+Paket Masak A,Unggas A,11,0.8900587178674395
+Paket Masak C,Sayur & Buah B,11,0.7733180327868853
+Bumbu Dapur D,Sayur & Buah D,11,0.8232875373488593
+Bumbu Dapur D,"Susu, Roti, dan Olahannya B",11,0.44788572991120595
+Bumbu Dapur D,"Susu, Roti, dan Olahannya F",11,1.1753139326290611
+Bumbu Dapur E,"Susu, Roti, dan Olahannya B",11,0.4753633820529978
+Sayur & Buah A,"Susu, Roti, dan Olahannya D",11,0.6898970398970399
+Snack B,"Susu, Roti, dan Olahannya C",10,0.6144684655769275
+Bumbu Dapur A,Daging Beku E,10,0.67930099351176
+Bumbu Dapur A,Sayur & Buah F,10,0.9036428920618331
+Snack D,Unggas B,10,0.8688358523440982
+Kebutuhan Pokok F,Paket Masak C,10,0.5642631578947368
+Paket Masak B,Sayur & Buah D,10,0.5509816013978827
+Daging Beku F,Sayur & Buah C,10,1.2760664635307561
+Bumbu Dapur E,Makanan Beku B,10,0.3559145353623881
+Snack C,"Susu, Roti, dan Olahannya D",10,0.7207879521312357
+Kebutuhan Pokok F,Makanan Beku A,10,0.35134692272399554
+Bumbu Dapur A,"Susu, Roti, dan Olahannya D",10,0.528753205760505
+Bumbu Dapur A,"Susu, Roti, dan Olahannya C",10,0.4754281558478417
+Snack C,Unggas C,10,0.8801701065628951
+Snack D,"Susu, Roti, dan Olahannya C",10,0.704147647039506
+Kebutuhan Pokok D,Minuman A,10,0.5944618182624704
+Kebutuhan Pokok D,Snack E,10,1.6329794525764245
+Kebutuhan Pokok B,Minuman C,10,0.5678495762711865
+Kebutuhan Pokok B,Sayur & Buah A,10,0.491644654780248
+Bumbu Dapur D,Unggas C,10,0.5113126919628379
+Paket Masak E,Sayur & Buah B,10,0.7742471293420957
+Paket Masak B,Unggas E,10,0.47226994405532796
+Bumbu Dapur D,Makanan Beku F,10,0.8262813102119461
+Sayur & Buah B,Unggas A,10,0.8117972210653844
+Minuman C,Paket Masak B,10,1.140531914893617
+Bumbu Dapur D,Daging Beku F,10,1.3129469971588126
+Bumbu Dapur B,Sayur & Buah F,10,0.8280874663041548
+Sayur & Buah A,Unggas A,10,1.0718534737010488
+Paket Masak F,Sayur & Buah D,10,0.5593117767969866
+Paket Masak F,Sayur & Buah C,10,0.6504356056009901
+Bumbu Dapur C,Paket Masak F,10,0.7081194972292125
+Bumbu Dapur D,Paket Masak C,10,0.6197109826589595
+Minuman C,Paket Masak F,10,1.1577753779697624
+Sayur & Buah D,Snack D,10,1.3997910954432693
+Bumbu Dapur C,Daging Beku A,10,0.6071469022539359
+Bumbu Dapur B,Sayur & Buah C,10,1.0071962722182557
+Bumbu Dapur B,Paket Masak B,10,0.7628976019355298
+Sayur & Buah C,"Susu, Roti, dan Olahannya F",10,1.03845408756296
+Sayur & Buah C,Unggas F,10,1.4690326116744314
+Minuman B,"Susu, Roti, dan Olahannya C",10,0.6323656053510127
+Makanan Beku B,Snack A,10,0.5111371741327688
+Makanan Beku B,"Susu, Roti, dan Olahannya F",10,0.40009702940737424
+Minuman B,Paket Masak C,10,1.040873786407767
+Minuman C,Snack E,10,6.458433734939759
+Daging Beku F,Kebutuhan Pokok A,10,0.4717338120632909
+Minuman D,"Susu, Roti, dan Olahannya A",10,1.0304789550072568
+Minuman E,"Susu, Roti, dan Olahannya D",10,1.906294452347084
+Daging Beku C,Snack D,10,0.8350338811433913
+Daging Beku C,Minuman B,10,0.7499090680171232
+Daging Beku C,Minuman C,10,0.7724063400576369
+Daging Beku C,Sayur & Buah A,10,0.6687500779719799
+Paket Masak A,Sayur & Buah B,10,1.148719597128469
+Paket Masak B,Unggas D,10,0.4525920297196893
+Makanan Beku C,Snack B,9,0.5820163586353327
+Makanan Beku F,Minuman F,9,4.678254545454545
+Daging Beku A,Minuman C,9,0.8934166666666666
+Bumbu Dapur A,Paket Masak C,9,0.7042992700729928
+Snack E,Unggas E,9,2.4068697148843823
+Daging Beku A,Sayur & Buah B,9,0.5858469945355191
+Snack A,"Susu, Roti, dan Olahannya C",9,0.5164783402294174
+Snack A,"Susu, Roti, dan Olahannya B",9,0.5585567332573069
+Kebutuhan Pokok B,Unggas F,9,0.498599627945432
+Kebutuhan Pokok F,Sayur & Buah A,9,1.099213943950786
+Bumbu Dapur B,Unggas B,9,0.4838166201180346
+Kebutuhan Pokok B,"Susu, Roti, dan Olahannya F",9,0.352458357685564
+Minuman A,"Susu, Roti, dan Olahannya B",9,0.5561069230237222
+Daging Beku D,Minuman D,9,1.0158982511923689
+Daging Beku F,"Susu, Roti, dan Olahannya B",9,0.5372558408873249
+Minuman D,Snack B,9,3.0141509433962264
+Minuman D,"Susu, Roti, dan Olahannya B",9,0.8396846254927727
+Makanan Beku C,Minuman C,9,0.6169373401534527
+Sayur & Buah B,Unggas D,9,0.6276932084309134
+Sayur & Buah B,Snack B,9,1.4922517785338694
+Bumbu Dapur C,Daging Beku D,9,0.46911509458730183
+Bumbu Dapur B,Paket Masak F,9,0.6969885218547065
+Paket Masak G,"Susu, Roti, dan Olahannya D",9,5.01502079002079
+Bumbu Dapur C,Snack B,9,1.3918556344123247
+Bumbu Dapur C,Unggas D,9,0.5854630843162953
+Paket Masak E,Unggas F,9,1.0367357902653915
+Bumbu Dapur C,Sayur & Buah B,9,0.9674537524439766
+Bumbu Dapur D,Paket Masak F,9,0.6023108902732868
+Bumbu Dapur D,Makanan Beku D,9,0.46170520231213874
+Paket Masak E,Snack B,9,1.0025039481339872
+Paket Masak A,Sayur & Buah E,9,0.843111041207927
+Paket Masak A,Sayur & Buah D,9,0.7616510372264848
+Bumbu Dapur E,Unggas A,9,0.6835531815412517
+Bumbu Dapur F,Daging Beku F,9,1.2736812925708856
+Bumbu Dapur E,"Susu, Roti, dan Olahannya F",9,1.0206156124391792
+Daging Beku F,Sayur & Buah B,9,1.3404973603778827
+Makanan Beku A,Snack C,9,0.5978141670229178
+Bumbu Dapur E,Paket Masak B,9,0.6297415481007701
+Kebutuhan Pokok A,Unggas F,9,0.4887622521085024
+Bumbu Dapur E,Daging Beku F,9,1.2541463034210252
+Bumbu Dapur D,Sayur & Buah C,9,0.7833425342599207
+Paket Masak C,Snack D,9,1.0431243243243242
+Paket Masak B,Sayur & Buah E,9,0.5489191034247355
+Paket Masak B,Snack A,9,0.9043865404442778
+Daging Beku B,Snack A,9,0.5326587393594118
+Daging Beku C,Snack A,9,0.6124807982835887
+Daging Beku C,Minuman A,9,0.6097944789928712
+Makanan Beku D,Snack D,9,0.8635135135135135
+Daging Beku D,Snack C,9,0.7631872434330731
+Daging Beku D,Snack E,9,1.8482004328921409
+Kebutuhan Pokok D,Minuman B,9,0.592153228676985
+Snack B,Unggas B,9,0.6823640066759074
+Snack D,"Susu, Roti, dan Olahannya B",9,0.6853642078346415
+Bumbu Dapur A,"Susu, Roti, dan Olahannya B",9,0.4627459067496667
+Bumbu Dapur B,Makanan Beku D,8,0.47491638795986624
+Bumbu Dapur A,"Susu, Roti, dan Olahannya A",8,0.45431334950684904
+Kebutuhan Pokok E,Minuman E,8,1.6167998793545468
+Daging Beku D,Snack D,8,0.7370601125768057
+Makanan Beku D,Minuman C,8,0.71
+Kebutuhan Pokok D,Minuman F,8,1.9714515572922653
+Makanan Beku E,Paket Masak B,8,0.33919164755200504
+Paket Masak B,Sayur & Buah F,8,0.4214436637020294
+Paket Masak B,Snack B,8,0.8607788036932958
+Bumbu Dapur D,Sayur & Buah F,8,0.5724812772831035
+Paket Masak B,Snack C,8,0.9078861014078543
+Bumbu Dapur E,Sayur & Buah A,8,1.138926513159642
+Kebutuhan Pokok I,Makanan Beku E,8,4.087694214088266
+Paket Masak E,Sayur & Buah A,8,0.8178194786124302
+Paket Masak A,Unggas E,8,0.5803055521725599
+Makanan Beku F,Paket Masak B,8,0.48662695035460996
+Bumbu Dapur F,Unggas A,8,0.6170670465419121
+Daging Beku A,Snack A,8,0.6996899983684125
+Kebutuhan Pokok D,Snack B,8,0.5114614889201632
+Bumbu Dapur A,Sayur & Buah D,8,0.7560915406043937
+Bumbu Dapur A,Daging Beku B,8,0.3922580173060388
+Makanan Beku F,Paket Masak A,8,0.747433551198257
+Snack E,Unggas D,8,2.0502964237903996
+Daging Beku F,Paket Masak F,8,0.7849324596405169
+Daging Beku F,Sayur & Buah A,8,1.5732628952967935
+Minuman B,Paket Masak A,8,1.3606193286376038
+Kebutuhan Pokok C,Minuman A,8,0.40799939110248507
+Kebutuhan Pokok C,Minuman B,8,0.45157214160857573
+Minuman A,Sayur & Buah C,8,1.0566725803272226
+Bumbu Dapur B,"Susu, Roti, dan Olahannya B",8,0.3769375799313524
+Kebutuhan Pokok C,Snack D,8,0.502831682007387
+Minuman A,Snack C,8,1.871519595007419
+Daging Beku D,Minuman B,8,0.66192291663451
+Daging Beku D,Minuman A,8,0.5980531615206538
+Makanan Beku F,Minuman E,8,3.0094035087719297
+Minuman A,Paket Masak F,8,0.8124739494524649
+Minuman A,Paket Masak E,8,0.8285802612257516
+Makanan Beku F,"Susu, Roti, dan Olahannya B",8,0.300544897065265
+Daging Beku E,Minuman E,8,1.9592470760233918
+Minuman C,Sayur & Buah D,8,1.0358454106280193
+Bumbu Dapur B,Sayur & Buah A,8,1.2417727200335895
+Bumbu Dapur B,Minuman C,8,1.434247491638796
+Bumbu Dapur C,Daging Beku F,8,1.1113875498885606
+Daging Beku F,Paket Masak E,8,0.8004927947435228
+Daging Beku E,Paket Masak A,8,0.4866103848946986
+Bumbu Dapur F,Paket Masak C,8,0.534380062305296
+Bumbu Dapur D,Paket Masak A,8,0.8100797158940648
+Sayur & Buah A,"Susu, Roti, dan Olahannya F",8,1.2803104941035977
+Paket Masak F,Snack A,8,0.8160531298465286
+Sayur & Buah A,"Susu, Roti, dan Olahannya A",8,0.538882501146652
+Bumbu Dapur E,Unggas F,8,1.283375729462816
+Paket Masak A,Sayur & Buah F,8,0.6473154311763196
+Paket Masak A,"Susu, Roti, dan Olahannya F",8,0.9665089024115393
+Kebutuhan Pokok A,Snack C,8,0.443101212525121
+Kebutuhan Pokok A,Minuman D,8,0.5898234683281413
+Bumbu Dapur A,Sayur & Buah B,8,1.0263013042958
+Kebutuhan Pokok D,Snack C,8,0.5394519186620627
+Bumbu Dapur A,Unggas E,8,0.6480784633751946
+Snack E,"Susu, Roti, dan Olahannya D",7,1.2218658417453598
+Bumbu Dapur B,"Susu, Roti, dan Olahannya F",7,0.8654941759889286
+Daging Beku D,Minuman F,7,2.1693019222430987
+Minuman A,"Susu, Roti, dan Olahannya C",7,0.3999435100509475
+Minuman A,Snack E,7,3.96570492496301
+Bumbu Dapur A,Minuman A,7,1.2012901779997438
+Bumbu Dapur A,Paket Masak F,7,0.591564061736375
+Bumbu Dapur A,Kebutuhan Pokok F,7,0.7207741067998463
+Minuman B,Paket Masak D,7,0.6822206465219447
+Minuman B,Paket Masak F,7,0.7868376355134308
+Daging Beku F,Paket Masak D,7,0.5954976829810195
+Makanan Beku C,Minuman D,7,0.6355498721227621
+Sayur & Buah I,"Susu, Roti, dan Olahannya F",7,8.347830923248054
+Minuman E,Paket Masak E,7,2.175023185717598
+Minuman D,Unggas A,7,1.1478060046189376
+Bumbu Dapur C,Makanan Beku F,7,0.6120040774719674
+Daging Beku B,Snack E,7,1.1330585499894315
+Daging Beku C,Snack C,7,0.5379944657117869
+Makanan Beku D,Snack E,7,1.4969879518072289
+Kebutuhan Pokok A,"Susu, Roti, dan Olahannya F",7,0.2687256060443299
+Daging Beku B,Snack B,7,0.44360311155246607
+Makanan Beku E,Minuman B,7,0.6771483740570975
+Makanan Beku E,Minuman F,7,2.5362284555593106
+Bumbu Dapur D,Unggas A,7,0.5009211176227155
+Paket Masak D,Snack D,7,0.7596619091001113
+Bumbu Dapur E,Paket Masak E,7,0.5070606199832437
+Bumbu Dapur D,Sayur & Buah A,7,0.9389560343317569
+Kebutuhan Pokok A,Snack D,7,0.4212455446100306
+Kebutuhan Pokok I,Unggas D,7,3.818019943019943
+Bumbu Dapur A,Unggas C,7,0.45197056201970565
+Kebutuhan Pokok E,Snack D,7,0.5811740106869047
+Makanan Beku E,Snack D,7,0.7540138651662815
+Kebutuhan Pokok E,Minuman C,7,0.5375859598853868
+Snack D,"Susu, Roti, dan Olahannya A",7,0.5887655434825246
+Snack C,Unggas B,7,0.5597723526296553
+Daging Beku B,Minuman D,7,0.6228070175438597
+Makanan Beku D,Snack A,7,0.5473568281938326
+Kebutuhan Pokok C,Snack C,7,0.4049546195270934
+Bumbu Dapur B,Unggas D,7,0.49800260126347085
+Snack B,"Susu, Roti, dan Olahannya A",7,0.5137812525672975
+Daging Beku E,Snack C,7,0.6482086097291321
+Sayur & Buah I,Unggas E,7,5.012155212716222
+Makanan Beku A,"Susu, Roti, dan Olahannya F",7,0.3222699360158028
+Bumbu Dapur C,Paket Masak D,7,0.4297781442921119
+Minuman D,"Susu, Roti, dan Olahannya C",7,0.6038882138517618
+Minuman C,Unggas C,7,0.6191996699669967
+Bumbu Dapur C,Sayur & Buah A,7,0.9935131127791679
+Bumbu Dapur C,Unggas A,7,0.5300266259861149
+Bumbu Dapur F,Sayur & Buah A,7,1.0120834513357877
+Minuman C,Paket Masak E,7,0.8265088105726872
+Minuman C,Paket Masak D,7,0.702687265917603
+Sayur & Buah B,"Susu, Roti, dan Olahannya F",7,0.8484680610514415
+Minuman C,Paket Masak C,7,0.75047
+Minuman E,"Susu, Roti, dan Olahannya C",7,1.1998305301528427
+Paket Masak F,Unggas F,7,0.790675867881789
+Bumbu Dapur B,Daging Beku C,6,0.30999585554152653
+Bumbu Dapur B,Daging Beku F,6,0.911597981973811
+Bumbu Dapur A,"Susu, Roti, dan Olahannya E",6,0.4371814215226522
+Snack C,"Susu, Roti, dan Olahannya A",6,0.4644845438987934
+Daging Beku B,Kebutuhan Pokok I,6,2.0668980142664353
+Makanan Beku D,Minuman B,6,0.5169902912621359
+Kebutuhan Pokok I,"Susu, Roti, dan Olahannya F",6,5.687533156498674
+Bumbu Dapur E,Paket Masak A,6,0.6448333934800914
+Bumbu Dapur D,Snack B,6,0.8769495037626786
+Paket Masak C,Snack B,6,0.6068490566037736
+Makanan Beku E,Minuman D,6,0.79182156133829
+Makanan Beku E,Minuman C,6,0.5978252788104089
+Paket Masak E,Sayur & Buah F,6,0.32722222787437305
+Bumbu Dapur D,"Susu, Roti, dan Olahannya D",6,0.25123418215903764
+Daging Beku D,Snack F,6,3.1958465818759936
+Makanan Beku E,Paket Masak A,6,0.3907354763466725
+Snack D,Unggas A,6,0.8030210348917046
+Snack C,Unggas D,6,0.6349798625918028
+Kebutuhan Pokok E,Minuman F,6,1.6755926022401668
+Bumbu Dapur B,Paket Masak D,6,0.40287850888730226
+Minuman C,Sayur & Buah E,6,0.8599732620320856
+Bumbu Dapur B,Sayur & Buah B,6,0.7053676188387521
+Minuman E,Unggas E,6,1.752370055573717
+Makanan Beku A,Snack D,6,0.4330113426003837
+Bumbu Dapur C,Paket Masak E,6,0.4332942650446591
+Daging Beku F,Paket Masak A,6,0.890744433366567
+Bumbu Dapur E,Snack B,6,0.9307500868156037
+Paket Masak F,Snack B,6,0.6553445535677901
+Paket Masak G,"Susu, Roti, dan Olahannya A",6,3.590822820140672
+Bumbu Dapur C,Sayur & Buah E,6,0.5259775302948535
+Minuman E,"Susu, Roti, dan Olahannya E",6,1.5761540723316672
+Minuman D,Sayur & Buah D,6,1.0289855072463767
+Paket Masak E,Snack D,6,0.765876890105965
+Paket Masak E,Snack C,6,0.7049115655204156
+Minuman C,Unggas D,6,0.638154761904762
+Bumbu Dapur C,Paket Masak A,6,0.6428614259159321
+Bumbu Dapur C,Minuman D,6,1.3027522935779816
+Minuman C,Unggas E,6,0.6659006211180124
+Makanan Beku B,Unggas F,6,0.33959455178967374
+Daging Beku E,Snack F,6,3.4899088541666665
+Daging Beku E,Sayur & Buah H,6,3.4899088541666665
+Minuman B,Unggas C,6,0.5152840526771124
+Sayur & Buah C,Snack B,6,0.8523160907356371
+Bumbu Dapur B,Snack B,6,1.014797753518016
+Minuman C,"Susu, Roti, dan Olahannya E",6,0.5989385474860335
+Minuman C,Unggas B,6,0.4822038980509745
+Kebutuhan Pokok F,Snack E,6,2.0395053899809765
+Bumbu Dapur F,Paket Masak A,6,0.6548775273349215
+Minuman B,Sayur & Buah C,6,0.8771408312425003
+Minuman B,Sayur & Buah D,6,0.75425636696215
+Minuman B,Paket Masak E,6,0.6878020615029298
+Minuman B,Paket Masak B,6,0.6643875232390002
+Snack A,Unggas C,6,0.46761460286997864
+Snack A,Unggas A,6,0.6544444557487461
+Daging Beku D,Sayur & Buah I,6,3.2989384070978
+Kebutuhan Pokok F,Paket Masak B,6,0.3601679731243001
+Kebutuhan Pokok F,Minuman C,6,0.8463947368421053
+Bumbu Dapur B,"Susu, Roti, dan Olahannya A",6,0.312245462620928
+Daging Beku E,Kebutuhan Pokok I,6,2.8635149572649574
+Daging Beku D,Minuman E,6,1.345619613421471
+Minuman A,Paket Masak D,6,0.5283362901636113
+Minuman A,Paket Masak C,6,0.5642631578947368
+Snack E,Unggas C,6,1.2788977692950019
+Daging Beku A,Snack E,6,1.4352074966532797
+Snack E,Unggas F,6,3.780546576550103
+Bumbu Dapur A,Unggas F,6,1.1452020651593378
+Bumbu Dapur A,Paket Masak E,6,0.5171066593781151
+Bumbu Dapur A,Paket Masak D,6,0.43963749692446485
+Bumbu Dapur A,Makanan Beku C,6,0.300212817592921
+Bumbu Dapur A,Makanan Beku E,6,0.43636881664993354
+Bumbu Dapur A,Sayur & Buah A,5,0.8469207191834929
+Minuman F,"Susu, Roti, dan Olahannya C",5,1.184248315475533
+Minuman F,"Susu, Roti, dan Olahannya E",5,1.8149652954122228
+Makanan Beku B,Minuman E,5,0.7633430166324903
+Minuman F,Unggas A,5,2.2508922947722025
+Daging Beku F,Minuman F,5,4.129815100154083
+Paket Masak A,Snack B,5,0.8263195215192995
+Makanan Beku D,Minuman A,5,0.3892543859649123
+Makanan Beku D,Minuman E,5,1.167763157894737
+Makanan Beku F,Minuman D,5,0.9466666666666667
+Makanan Beku E,Sayur & Buah I,5,3.2141144022064996
+Daging Beku C,Kebutuhan Pokok I,5,1.980529077070864
+Kebutuhan Pokok C,Minuman E,5,0.7649988583171595
+Kebutuhan Pokok F,Snack C,5,0.7018198481277821
+Sayur & Buah E,Snack E,5,1.726853939823465
+Bumbu Dapur B,Paket Masak C,5,0.358561872909699
+Sayur & Buah F,Snack E,5,1.4915551350900136
+Minuman E,Snack A,5,3.1071759795965685
+Paket Masak A,Sayur & Buah A,5,0.7583538465891407
+Minuman F,Paket Masak F,5,2.1050461417632045
+Minuman E,Unggas B,5,1.0574646887082775
+Makanan Beku A,Minuman D,5,0.44209215442092153
+Makanan Beku A,Sayur & Buah B,5,0.21887185350019395
+Daging Beku F,Sayur & Buah I,5,7.327091306724986
+Kebutuhan Pokok I,"Susu, Roti, dan Olahannya C",5,1.670093778234726
+Minuman C,Sayur & Buah B,5,0.8787704918032787
+Minuman D,Sayur & Buah F,5,0.8198614318706697
+Bumbu Dapur F,Sayur & Buah B,5,0.547520555640672
+Bumbu Dapur F,Snack D,5,0.9026690241643512
+Minuman D,"Susu, Roti, dan Olahannya F",5,1.2241379310344827
+Minuman D,Unggas D,5,0.7043650793650794
+Minuman D,Unggas E,5,0.7349896480331263
+Minuman D,Paket Masak D,5,0.6647940074906367
+Minuman D,Paket Masak E,5,0.7819383259911894
+Minuman D,Paket Masak F,5,0.7667386609071274
+Bumbu Dapur D,Minuman B,5,0.7520764352657275
+Kebutuhan Pokok B,Minuman E,5,0.7471704950936664
+Minuman A,Paket Masak A,5,0.7683321866758399
+Minuman A,Paket Masak B,5,0.5002332960059723
+Daging Beku A,Minuman B,5,0.48188601222581806
+Daging Beku A,Minuman E,5,1.306164717348928
+Sayur & Buah B,Snack C,5,0.874398499306745
+Sayur & Buah C,Snack C,5,0.7491335457543742
+Bumbu Dapur B,Unggas F,5,0.8745411534382902
+Sayur & Buah E,Snack A,5,0.6314047445169497
+Bumbu Dapur C,Minuman A,5,0.7189897526691346
+Bumbu Dapur C,Minuman C,5,0.8196483180428135
+Makanan Beku C,Minuman E,5,0.9019551756629425
+Bumbu Dapur D,Paket Masak B,5,0.32963350141434017
+Paket Masak E,Snack E,5,1.4225624966827664
+Minuman B,"Susu, Roti, dan Olahannya E",5,0.4845781128527779
+Minuman B,Unggas D,5,0.5163064416705193
+Daging Beku E,Paket Masak B,5,0.19800901300236406
+Daging Beku E,Snack D,5,0.503049924924925
+Paket Masak F,Sayur & Buah A,5,0.5012014623245725
+Paket Masak I,"Susu, Roti, dan Olahannya D",5,1.906294452347084
+Daging Beku D,Snack A,5,0.3754298480911593
+Makanan Beku C,Snack E,5,0.825886666872092
+Minuman B,Sayur & Buah B,5,0.8531752347604648
+Minuman A,Sayur & Buah B,5,0.7708513085993672
+Minuman A,Sayur & Buah E,5,0.6286354254620509
+Daging Beku A,Snack D,5,0.5365865865865865
+Sayur & Buah B,Snack A,5,0.7742471293420957
+Snack E,"Susu, Roti, dan Olahannya F",5,2.2270461154964685
+"Susu, Roti, dan Olahannya A",Unggas F,5,0.37951785903925805
+Kebutuhan Pokok D,Snack A,5,0.2985402963961305
+Snack B,Unggas A,5,0.5839579066625997
+Minuman F,Snack D,5,5.268304668304668
+Daging Beku C,Minuman E,5,1.0163241316547853
+Daging Beku D,Kebutuhan Pokok H,5,1.7392362350345543
+Daging Beku D,Kebutuhan Pokok I,5,2.1851942440177736
+Makanan Beku E,Minuman E,5,1.3110203482684406
+Snack A,Unggas E,5,0.48891381873569195
+Kebutuhan Pokok F,Minuman F,5,2.5648325358851674
+Snack A,"Susu, Roti, dan Olahannya D",5,0.3191153708774854
+Bumbu Dapur A,Makanan Beku F,4,0.4173625304136253
+Bumbu Dapur A,"Susu, Roti, dan Olahannya F",4,0.5396929272589982
+Snack B,"Susu, Roti, dan Olahannya D",4,0.2733554309026007
+Snack D,"Susu, Roti, dan Olahannya E",4,0.4316674216115557
+Kebutuhan Pokok F,Sayur & Buah I,4,3.6404074702886247
+Kebutuhan Pokok F,Minuman D,4,0.7473684210526316
+Minuman F,Snack C,4,3.8791497060153777
+Sayur & Buah H,Unggas C,4,2.211427392739274
+Daging Beku C,Paket Masak H,4,1.7655002058460272
+Daging Beku C,Minuman F,4,1.1235001309929264
+Daging Beku C,Sayur & Buah I,4,1.993306684019708
+Makanan Beku E,Paket Masak I,4,2.097632557229505
+Bumbu Dapur A,Daging Beku F,4,0.6631819868860571
+Snack F,"Susu, Roti, dan Olahannya E",4,2.495577281191806
+Snack E,Unggas B,4,0.7746247358248587
+Bumbu Dapur A,Snack B,4,0.7382591929486296
+Minuman B,Sayur & Buah E,4,0.5566169980790198
+Paket Masak I,Unggas E,4,2.3364934074316226
+Minuman A,Unggas D,4,0.3731899192425508
+Snack E,"Susu, Roti, dan Olahannya C",4,0.6277942877219693
+Kebutuhan Pokok E,Minuman D,4,0.4068767908309456
+Kebutuhan Pokok E,Sayur & Buah H,4,1.9199498567335243
+Kebutuhan Pokok E,Minuman A,4,0.26946664655909114
+Snack B,Unggas C,4,0.3338003611681923
+Kebutuhan Pokok E,Snack A,4,0.2706537242972369
+Snack C,Unggas E,4,0.44172512180299334
+Snack C,Unggas A,4,0.49273264164167613
+Kebutuhan Pokok C,Sayur & Buah I,4,1.500384857602687
+Paket Masak H,"Susu, Roti, dan Olahannya C",4,1.4887693108835272
+Paket Masak G,Unggas C,4,2.7217567910637217
+Paket Masak F,Snack E,4,1.1159280751515783
+Paket Masak F,Snack C,4,0.46080612058498005
+Paket Masak F,Snack F,4,2.894438444924406
+Bumbu Dapur C,Snack A,4,0.5777256867262122
+Minuman B,"Susu, Roti, dan Olahannya D",4,0.28131723956966675
+Minuman C,Paket Masak A,4,0.700718954248366
+Paket Masak I,Sayur & Buah I,4,36.40407470288625
+Paket Masak I,"Susu, Roti, dan Olahannya B",4,1.482951794729926
+Makanan Beku C,Paket Masak G,4,2.1091874877041117
+Paket Masak I,"Susu, Roti, dan Olahannya F",4,3.891470054446461
+Daging Beku D,Paket Masak H,4,1.9479445832387008
+Kebutuhan Pokok F,Snack F,4,3.526644736842105
+Paket Masak A,Snack A,4,0.6173735279721286
+Paket Masak A,Snack D,4,0.7575340045928282
+Makanan Beku A,Unggas F,4,0.2605108890441333
+Daging Beku F,Makanan Beku A,4,0.2262912383646073
+Makanan Beku B,Minuman D,4,0.30735930735930733
+Daging Beku F,Kebutuhan Pokok I,4,4.659278574532812
+Bumbu Dapur A,Sayur & Buah C,4,0.43963749692446485
+Bumbu Dapur A,Paket Masak A,4,0.5114736892323839
+Snack D,Unggas D,4,0.4599313599313599
+Minuman F,Sayur & Buah C,4,2.190194075587334
+Minuman F,Unggas B,4,1.1689791467902413
+Makanan Beku E,Snack A,4,0.3511455382146308
+Bumbu Dapur B,Paket Masak E,4,0.31591354441383174
+Bumbu Dapur B,Paket Masak A,4,0.4687083306009137
+Daging Beku B,Minuman F,4,0.9770790612895877
+Minuman F,"Susu, Roti, dan Olahannya F",4,2.6886520376175547
+Bumbu Dapur E,Snack D,4,0.7110595257834522
+Bumbu Dapur E,Minuman F,4,2.391745677635248
+Kebutuhan Pokok I,Sayur & Buah I,4,35.47063688999173
+Kebutuhan Pokok I,Makanan Beku D,4,1.8205128205128205
+Bumbu Dapur D,Snack A,4,0.546000865778819
+Kebutuhan Pokok H,Unggas F,4,4.269188651070184
+Paket Masak C,Snack A,4,0.37783259911894274
+Minuman D,Sayur & Buah A,4,1.2294372294372293
+Minuman D,Sayur & Buah E,4,0.7593582887700535
+Paket Masak C,Unggas F,4,0.4183804878048781
+Minuman D,Unggas C,4,0.46864686468646866
+Makanan Beku A,Minuman C,4,0.26702366127023663
+Bumbu Dapur E,Minuman A,4,0.5769561941663975
+Bumbu Dapur E,Minuman C,4,0.6577300613496933
+Paket Masak A,Unggas F,4,0.6836282480471864
+Minuman C,Sayur & Buah A,4,0.9282251082251082
+Minuman D,Paket Masak C,4,0.568
+Minuman C,"Susu, Roti, dan Olahannya F",4,0.7393793103448276
+Minuman E,Unggas F,4,2.7525032092426187
+Kebutuhan Pokok I,"Susu, Roti, dan Olahannya E",4,2.047653153798405
+Kebutuhan Pokok I,Unggas E,4,2.276583320061581
+Bumbu Dapur D,Kebutuhan Pokok H,4,2.5294325822814674
+Daging Beku A,Snack B,4,0.37459818308874915
+Makanan Beku F,Sayur & Buah I,4,3.68894623655914
+Daging Beku A,Minuman D,4,0.5259259259259259
+Kebutuhan Pokok I,Sayur & Buah D,4,2.6560138734051777
+Daging Beku E,Minuman F,4,1.3536616161616162
+Sayur & Buah D,Snack E,4,1.2480065188289389
+Bumbu Dapur C,Minuman B,4,0.6366200528487872
+Sayur & Buah E,Snack C,4,0.570463192061085
+Sayur & Buah C,Snack A,4,0.5306637628075038
+Sayur & Buah B,Snack D,4,0.7600177226406735
+Sayur & Buah C,Snack D,4,0.6511387792286669
+Bumbu Dapur C,Paket Masak B,4,0.27902921465287267
+Kebutuhan Pokok A,Minuman E,4,0.5859430507733508
+Minuman E,Unggas D,4,1.1195697577276524
+Minuman E,Unggas C,4,0.9311273232586417
+Minuman E,Paket Masak D,4,1.0566725803272226
+Minuman E,Snack E,4,6.798351299936589
+Minuman E,Paket Masak B,4,1.2005599104143336
+Sayur & Buah F,Snack C,4,0.49273264164167613
+Bumbu Dapur F,Minuman C,3,0.5009813084112149
+Minuman B,Unggas A,3,0.36057983362855667
+Minuman B,Snack E,3,1.881097204351386
+Paket Masak I,"Susu, Roti, dan Olahannya E",3,1.5761540723316672
+Paket Masak I,"Susu, Roti, dan Olahannya C",3,1.0284261687024365
+Paket Masak H,"Susu, Roti, dan Olahannya E",3,1.7112529928172386
+Paket Masak H,"Susu, Roti, dan Olahannya F",3,3.168768472906404
+Paket Masak H,Unggas A,3,2.1222698779280766
+Paket Masak H,"Susu, Roti, dan Olahannya B",3,1.2075464614229396
+Minuman B,Sayur & Buah F,3,0.36057983362855667
+Minuman A,Sayur & Buah F,3,0.32578704266439773
+Minuman A,Sayur & Buah D,3,0.34073862191711163
+Bumbu Dapur F,Minuman B,3,0.4863896198167135
+Bumbu Dapur C,Snack E,3,1.1850337128329833
+Bumbu Dapur F,Kebutuhan Pokok H,3,2.044821666984551
+Paket Masak H,Sayur & Buah C,3,2.581300160513644
+Paket Masak H,"Susu, Roti, dan Olahannya D",3,1.2418146718146719
+Paket Masak I,"Susu, Roti, dan Olahannya A",3,1.2284393858375984
+Daging Beku D,Snack B,3,0.24119596844347121
+Snack F,Unggas B,3,1.5068871814092955
+Daging Beku A,Snack C,3,0.29632393587617467
+Kebutuhan Pokok H,Makanan Beku E,3,1.2200515894089978
+Kebutuhan Pokok H,Paket Masak I,3,17.273361976369497
+Kebutuhan Pokok H,Sayur & Buah H,3,20.512117346938776
+Sayur & Buah A,Snack B,3,0.6567630482724822
+Kebutuhan Pokok C,Paket Masak I,3,0.9179986299805913
+Kebutuhan Pokok E,Paket Masak I,3,1.2125999095159101
+Snack B,Unggas D,3,0.3010163971248877
+Snack F,"Susu, Roti, dan Olahannya D",3,1.3582347972972972
+Bumbu Dapur A,Snack C,3,0.5839960780041399
+Snack D,"Susu, Roti, dan Olahannya F",3,0.5994967381174278
+Sayur & Buah I,Unggas F,3,5.061054287962235
+Daging Beku B,Kebutuhan Pokok H,3,0.8225410464937855
+Daging Beku B,Snack F,3,1.259515977443609
+Makanan Beku E,Minuman A,3,0.26220406965368814
+Kebutuhan Pokok F,Minuman E,3,1.1136772853185595
+Daging Beku C,Paket Masak I,3,1.2195889579857424
+Sayur & Buah H,"Susu, Roti, dan Olahannya F",3,3.465840517241379
+Kebutuhan Pokok H,Makanan Beku B,3,0.710376358335542
+Minuman F,Snack A,3,2.576131357629155
+Kebutuhan Pokok C,Sayur & Buah H,3,1.0901233731019522
+Sayur & Buah H,Unggas F,3,4.902896341463415
+Sayur & Buah I,"Susu, Roti, dan Olahannya E",3,1.9320598306001082
+Snack A,Unggas D,3,0.28112544577302284
+Kebutuhan Pokok E,Sayur & Buah I,3,1.4864127923098254
+Snack C,"Susu, Roti, dan Olahannya F",3,0.5517756047349459
+Kebutuhan Pokok E,Snack B,3,0.21735281396983294
+Kebutuhan Pokok E,Snack C,3,0.229247744087585
+Snack F,Unggas D,3,1.994233630952381
+"Susu, Roti, dan Olahannya B",Unggas F,3,0.20616646902342875
+Snack F,"Susu, Roti, dan Olahannya F",3,3.465840517241379
+Makanan Beku F,Snack F,3,2.68025
+Daging Beku A,Sayur & Buah H,3,1.8612847222222222
+Kebutuhan Pokok H,Unggas A,3,1.5159070556629117
+Daging Beku E,Minuman C,3,0.2791927083333333
+Daging Beku E,Minuman D,3,0.3697916666666667
+Makanan Beku F,Snack E,3,1.0333493975903614
+Bumbu Dapur E,Sayur & Buah B,3,0.32347380066378356
+Bumbu Dapur E,Paket Masak D,3,0.184755635210588
+Makanan Beku A,Sayur & Buah H,3,1.2516734122042341
+Paket Masak B,Snack D,3,0.3699022426682001
+Minuman C,Unggas F,3,0.7844634146341464
+Minuman D,Snack F,3,6.65625
+Paket Masak D,Sayur & Buah A,3,0.2607373899508731
+Minuman C,Sayur & Buah F,3,0.37139722863741337
+Minuman D,"Susu, Roti, dan Olahannya E",3,0.39664804469273746
+Kebutuhan Pokok H,Unggas E,3,1.3589808594245152
+Kebutuhan Pokok I,Makanan Beku F,3,2.199179487179487
+Kebutuhan Pokok I,Paket Masak I,3,21.70242914979757
+Kebutuhan Pokok H,"Susu, Roti, dan Olahannya E",3,1.2223235662980276
+Bumbu Dapur D,Paket Masak E,3,0.20475032466705712
+Bumbu Dapur D,Paket Masak H,3,2.6559042113955407
+Makanan Beku C,Minuman F,3,0.7478028365496396
+Sayur & Buah E,Snack D,3,0.46485041190923543
+Daging Beku E,Paket Masak I,3,1.4694353070175439
+Daging Beku F,Paket Masak H,3,3.893825665859564
+Makanan Beku B,Sayur & Buah I,3,1.1228529534981149
+Makanan Beku B,Snack E,3,0.41937881395712723
+Makanan Beku B,Snack F,3,1.0877637987012987
+Kebutuhan Pokok H,"Susu, Roti, dan Olahannya F",3,2.263406052076003
+Kebutuhan Pokok H,"Susu, Roti, dan Olahannya D",3,0.8870104798676227
+Makanan Beku F,Snack C,3,0.42670646766169157
+Sayur & Buah F,Snack D,3,0.4015105174458523
+Sayur & Buah F,Snack A,3,0.32722222787437305
+Sayur & Buah F,Snack B,3,0.3503747439975598
+Kebutuhan Pokok F,"Susu, Roti, dan Olahannya A",3,0.12284393858375983
+Minuman E,Snack C,3,2.1054595443833466
+Minuman E,"Susu, Roti, dan Olahannya B",3,0.5561069230237222
+Minuman F,Paket Masak C,3,1.1695636363636364
+Sayur & Buah D,Snack C,3,0.38650948157761916
+Sayur & Buah D,Snack A,3,0.3422396731149844
+Makanan Beku D,Sayur & Buah I,3,1.717741935483871
+Makanan Beku D,Sayur & Buah H,3,1.6640625
+Makanan Beku D,Paket Masak I,3,1.4013157894736843
+Makanan Beku D,Minuman F,3,0.9681818181818181
+Makanan Beku E,Snack C,3,0.2974255118459746
+Makanan Beku E,Sayur & Buah G,3,7.4728159851301115
+Kebutuhan Pokok G,Makanan Beku A,3,1.6021419676214197
+Daging Beku B,Paket Masak I,3,1.0606450336367235
+Bumbu Dapur B,Minuman A,3,0.47179193803907765
+Bumbu Dapur B,Minuman D,3,0.7123745819397993
+Minuman H,Snack A,3,9.445814977973567
+Minuman H,Snack H,3,306.3142857142857
+Paket Masak A,Snack E,3,1.266359555870541
+Bumbu Dapur E,Snack E,3,1.1886687855717348
+Makanan Beku B,Minuman F,3,0.6328807556080284
+Daging Beku F,Paket Masak B,3,0.2899657410746484
+Daging Beku F,Minuman E,3,1.7932091882247994
+Minuman F,Unggas D,3,1.1602813852813854
+Minuman F,Unggas E,3,1.2107284020327498
+Makanan Beku B,Paket Masak I,3,0.9160116199589884
+Daging Beku F,Snack F,3,4.258871822033898
+Daging Beku F,Kebutuhan Pokok H,3,2.781304047042546
+Minuman F,"Susu, Roti, dan Olahannya D",3,0.7902457002457003
+Minuman F,Snack E,3,7.045564074479737
+Makanan Beku A,Snack G,3,5.0066936488169365
+Makanan Beku A,Snack E,3,0.48257288181368063
+Minuman F,Sayur & Buah F,3,1.3505353768633215
+Bumbu Dapur A,Kebutuhan Pokok G,3,4.695328467153285
+Bumbu Dapur A,Sayur & Buah E,3,0.3138588547562356
+Bumbu Dapur A,Snack A,3,0.5171066593781151
+Bumbu Dapur A,Unggas D,2,0.1552687985169737
+Bumbu Dapur A,Snack D,2,0.423002564608404
+Bumbu Dapur A,Kebutuhan Pokok I,2,2.006550626988583
+Daging Beku B,Sayur & Buah H,2,0.8396773182957393
+Sayur & Buah H,"Susu, Roti, dan Olahannya C",2,0.8141707168894289
+Sayur & Buah H,"Susu, Roti, dan Olahannya D",2,0.9054898648648648
+Sayur & Buah H,Unggas A,2,1.5474884526558892
+Sayur & Buah G,"Susu, Roti, dan Olahannya F",2,9.242241379310345
+Bumbu Dapur A,Sayur & Buah H,2,2.445483576642336
+Kebutuhan Pokok G,Unggas B,2,1.2858770614692654
+Kebutuhan Pokok G,Unggas C,2,1.4153135313531353
+Kebutuhan Pokok G,Unggas D,2,1.7017460317460318
+Bumbu Dapur B,Snack D,2,0.3876344571996746
+Bumbu Dapur E,Snack C,2,0.3272288862436285
+Makanan Beku B,Paket Masak H,2,0.6630179344465059
+Daging Beku F,Kebutuhan Pokok G,2,3.6342372881355933
+Daging Beku F,Minuman A,2,0.39849093071662206
+Daging Beku F,Minuman C,2,0.45427966101694917
+Minuman F,Unggas C,2,0.6433243324332433
+Minuman F,Unggas F,2,1.9017294900221728
+Daging Beku F,Snack C,2,0.45201956320094444
+Daging Beku F,Snack E,2,1.09464978558301
+Makanan Beku B,Paket Masak G,2,0.8925241425241425
+Kebutuhan Pokok G,"Susu, Roti, dan Olahannya A",2,1.2448185776487664
+Kebutuhan Pokok G,Paket Masak C,2,1.71536
+Bumbu Dapur B,Snack A,2,0.31591354441383174
+Kebutuhan Pokok C,Minuman F,2,0.4228357325971209
+Makanan Beku E,Snack B,2,0.18799537069509714
+Makanan Beku F,Minuman B,2,0.2775663430420712
+Makanan Beku F,Minuman C,2,0.28589333333333333
+Daging Beku A,Paket Masak I,2,1.0449317738791424
+Makanan Beku D,Snack B,2,0.16745283018867924
+Daging Beku C,Kebutuhan Pokok G,2,1.235850144092219
+Daging Beku C,Kebutuhan Pokok H,2,0.6305357878021526
+Daging Beku B,Minuman H,2,1.7913116123642439
+Makanan Beku E,Sayur & Buah H,2,1.2454693308550187
+Bumbu Dapur C,Kebutuhan Pokok I,2,1.6813298831647456
+Bumbu Dapur C,Minuman F,2,1.1922157353350014
+Makanan Beku D,Paket Masak G,2,1.3653846153846154
+Kebutuhan Pokok H,"Susu, Roti, dan Olahannya B",2,0.5750221244871142
+Kebutuhan Pokok H,"Susu, Roti, dan Olahannya C",2,0.5317033253155454
+Sayur & Buah B,Unggas F,2,0.34293482606957215
+Makanan Beku F,Snack D,2,0.30907387387387386
+Daging Beku E,Kebutuhan Pokok G,2,1.4890277777777778
+Daging Beku E,Kebutuhan Pokok H,2,0.7597080498866213
+Minuman E,Sayur & Buah A,2,1.2213488266119845
+Minuman E,Sayur & Buah D,2,0.6814772438342233
+Minuman E,Sayur & Buah E,2,0.754362510554461
+Minuman E,Snack B,2,1.3308093346573981
+Kebutuhan Pokok A,Sayur & Buah H,2,0.6958073727933541
+Kebutuhan Pokok A,Snack E,2,0.26826308348659433
+Minuman E,Paket Masak A,2,0.921998624011008
+Minuman E,Paket Masak C,2,0.5642631578947368
+Minuman I,"Susu, Roti, dan Olahannya F",2,14.787586206896552
+Paket Masak A,Snack C,2,0.3486163951484408
+Bumbu Dapur E,Kebutuhan Pokok I,2,1.6864873367940854
+Minuman H,"Susu, Roti, dan Olahannya C",2,1.7368975293641151
+Kebutuhan Pokok H,Snack B,2,2.0641124374278013
+Daging Beku A,Kebutuhan Pokok I,2,1.0181386514719848
+Daging Beku A,Minuman F,2,0.7219528619528619
+Kebutuhan Pokok H,Sayur & Buah C,2,1.2291905526255447
+Kebutuhan Pokok H,Paket Masak C,2,0.8751836734693877
+Kebutuhan Pokok H,Paket Masak E,2,0.9638586712217927
+Sayur & Buah A,Snack E,2,1.1183435038856726
+Sayur & Buah A,Unggas F,2,0.45279273571956496
+Kebutuhan Pokok H,Makanan Beku C,2,0.5595803538806827
+Minuman A,Snack G,2,11.755482456140351
+Minuman A,"Susu, Roti, dan Olahannya E",2,0.17512823025907412
+Minuman A,Unggas A,2,0.21719136177626513
+Minuman A,Unggas E,2,0.19470778395263522
+Daging Beku F,Paket Masak C,2,0.18171186440677967
+Makanan Beku C,Snack F,2,0.8568574168797954
+Daging Beku D,Sayur & Buah G,2,4.261128775834658
+Daging Beku D,Sayur & Buah H,2,1.0652821939586645
+Minuman A,Sayur & Buah A,2,0.40711627553732815
+Paket Masak I,Snack B,2,2.6616186693147963
+Makanan Beku C,Paket Masak H,2,0.7834124954329558
+Makanan Beku C,Paket Masak I,2,0.721564140530354
+Paket Masak H,Unggas C,2,1.0109382366808108
+Paket Masak I,Sayur & Buah D,2,1.3629544876684465
+Paket Masak I,Sayur & Buah H,2,17.633223684210527
+Bumbu Dapur F,Snack C,2,0.33232590939384077
+Minuman C,Sayur & Buah C,2,0.30115168539325843
+Minuman C,Snack F,2,3.3503125
+Minuman C,"Susu, Roti, dan Olahannya A",2,0.1556023222060958
+Daging Beku F,Sayur & Buah G,2,11.356991525423728
+Bumbu Dapur E,Minuman D,2,0.43558282208588955
+Paket Masak B,Snack E,2,0.5496539348884901
+Minuman F,Sayur & Buah A,2,1.6876820149547422
+Makanan Beku A,Minuman E,2,0.35134692272399554
+Minuman E,"Susu, Roti, dan Olahannya A",2,0.4094797952791995
+Minuman E,"Susu, Roti, dan Olahannya F",2,0.9728675136116153
+Minuman F,Paket Masak A,2,1.2740344622697564
+Minuman F,Paket Masak B,2,0.829477756286267
+Minuman F,Paket Masak E,2,0.8587104525430517
+Paket Masak H,Snack A,2,2.6988042794210196
+Paket Masak H,Snack C,2,3.0479033404406537
+Paket Masak H,"Susu, Roti, dan Olahannya A",2,0.889156126891976
+Paket Masak G,Unggas A,2,1.904601172499556
+Paket Masak H,Sayur & Buah D,2,1.4797791580400277
+Paket Masak G,Sayur & Buah C,2,2.316551426101988
+Paket Masak G,"Susu, Roti, dan Olahannya B",2,1.0836955423026382
+Bumbu Dapur F,Minuman E,2,0.8789145761600262
+Bumbu Dapur C,Snack C,2,0.3262281862856969
+Bumbu Dapur C,Snack D,2,0.3544425159104058
+Bumbu Dapur C,"Susu, Roti, dan Olahannya F",2,0.22610988083939682
+Bumbu Dapur C,Unggas F,2,0.3198627582606101
+Kebutuhan Pokok I,Paket Masak D,2,1.0295784116008835
+Kebutuhan Pokok I,Paket Masak E,2,1.2110019202530216
+Kebutuhan Pokok I,Paket Masak H,2,15.708424908424908
+Kebutuhan Pokok I,Sayur & Buah E,2,1.4700397641574112
+Kebutuhan Pokok I,Sayur & Buah G,2,68.72435897435898
+Bumbu Dapur D,Unggas F,2,0.3022980403214437
+Paket Masak D,Snack E,2,0.4837778078606561
+Kebutuhan Pokok I,Makanan Beku A,2,0.6846760545390682
+Kebutuhan Pokok I,Makanan Beku B,2,0.595016095016095
+Kebutuhan Pokok I,Makanan Beku C,2,0.7030624959013706
+Bumbu Dapur D,Paket Masak I,2,1.6308183754183145
+Bumbu Dapur D,Snack C,2,0.3083139217208754
+Bumbu Dapur D,Snack D,2,0.3349789095453835
+Paket Masak C,Snack E,2,0.5166746987951807
+Paket Masak C,Snack F,2,1.340125
+Daging Beku E,Sayur & Buah I,2,1.200828853046595
+Daging Beku E,Snack A,2,0.16398984336759667
+Bumbu Dapur D,Minuman F,2,1.1267472411981083
+Daging Beku F,Paket Masak I,2,2.3909455842997325
+Makanan Beku B,Sayur & Buah H,2,0.7251758658008658
+Makanan Beku B,Snack H,2,3.3150896722325296
+Paket Masak E,Snack A,2,0.20805759863377904
+Paket Masak E,Snack F,2,1.47590859030837
+Bumbu Dapur D,Kebutuhan Pokok I,2,1.5890025196383577
+Bumbu Dapur D,Minuman A,2,0.2718030625697191
+Paket Masak D,Snack F,2,1.2547986891385767
+Sayur & Buah I,Unggas D,2,1.3723758320532513
+Snack A,"Susu, Roti, dan Olahannya E",2,0.17589972026021541
+Bumbu Dapur A,Minuman E,2,1.029677295428352
+Kebutuhan Pokok F,Sayur & Buah H,2,1.7633223684210526
+Kebutuhan Pokok B,Snack F,2,0.709811970338983
+Sayur & Buah H,Unggas E,2,1.387292960662526
+Sayur & Buah H,Unggas D,2,1.3294890873015872
+Kebutuhan Pokok C,Snack F,2,0.7267489154013015
+Makanan Beku D,Snack F,2,1.109375
+Minuman F,"Susu, Roti, dan Olahannya B",2,0.5122924381794289
+Kebutuhan Pokok D,Paket Masak H,2,0.7744988260791043
+Kebutuhan Pokok E,Minuman H,2,2.0479465138490927
+Kebutuhan Pokok E,Snack F,2,0.9599749283667621
+Kebutuhan Pokok C,Paket Masak H,2,0.6644561512240471
+Snack F,Unggas E,2,1.387292960662526
+Snack D,Unggas E,2,0.23996418779027476
+Snack B,Unggas E,2,0.20940271104340014
+Kebutuhan Pokok D,Snack F,2,0.8471080910240202
+Makanan Beku E,Paket Masak H,2,1.1387148167817314
+Snack B,"Susu, Roti, dan Olahannya E",2,0.18834545518428727
+Bumbu Dapur A,Paket Masak B,2,0.16650100947352073
+Snack E,"Susu, Roti, dan Olahannya A",2,0.37494535471348384
+Snack E,Unggas A,2,0.5966220540360054
+Snack D,Unggas F,1,0.28268951878707976
+Kebutuhan Pokok F,Minuman B,1,0.1369570771589167
+Bumbu Dapur A,Minuman B,1,0.18994047197222025
+Snack E,"Susu, Roti, dan Olahannya B",1,0.16973544638475058
+Snack F,"Susu, Roti, dan Olahannya B",1,0.44025131406044676
+Snack F,"Susu, Roti, dan Olahannya C",1,0.40708535844471444
+Snack F,Unggas C,1,0.5528568481848185
+Kebutuhan Pokok E,Minuman B,1,0.07456115948479707
+Kebutuhan Pokok D,Paket Masak G,1,0.5212972867840124
+Kebutuhan Pokok D,Paket Masak I,1,0.3566770909574822
+Kebutuhan Pokok C,Paket Masak G,1,0.44723010178541633
+Minuman G,Snack G,1,191.44642857142858
+Minuman G,"Susu, Roti, dan Olahannya A",1,2.2228903172299397
+Minuman H,Paket Masak B,1,1.520709219858156
+Minuman H,Paket Masak C,1,1.4294666666666667
+Minuman H,Paket Masak F,1,1.5437005039596832
+Minuman H,Paket Masak H,1,20.420952380952382
+Minuman H,Sayur & Buah F,1,1.650654349499615
+Minuman H,Snack C,1,3.555887230514096
+Daging Beku F,Snack A,1,0.2001231986858807
+Daging Beku F,Snack B,1,0.21428285897025903
+Bumbu Dapur A,Sayur & Buah I,1,1.262185071815399
+Daging Beku F,Snack I,1,11.356991525423728
+Makanan Beku A,Snack F,1,0.4172244707347447
+Minuman G,Paket Masak I,1,40.30451127819549
+Minuman G,Snack C,1,7.619758351101635
+Minuman G,Snack D,1,8.27876447876448
+Kebutuhan Pokok G,Sayur & Buah B,1,1.4060327868852458
+Kebutuhan Pokok G,Sayur & Buah C,1,1.2046067415730337
+Kebutuhan Pokok G,Sayur & Buah D,1,1.0358454106280193
+Kebutuhan Pokok G,Sayur & Buah E,1,1.1466310160427808
+Kebutuhan Pokok G,Sayur & Buah H,1,13.40125
+Kebutuhan Pokok G,Snack A,1,1.8891629955947136
+Kebutuhan Pokok G,"Susu, Roti, dan Olahannya B",1,0.5635216819973718
+Kebutuhan Pokok G,"Susu, Roti, dan Olahannya C",1,0.5210692588092345
+Kebutuhan Pokok C,Minuman I,1,2.325596529284165
+Kebutuhan Pokok F,Snack B,1,0.13308093346573982
+Kebutuhan Pokok F,Snack D,1,0.1525035561877667
+Kebutuhan Pokok G,Makanan Beku D,1,0.71
+Kebutuhan Pokok G,Minuman I,1,85.768
+Kebutuhan Pokok G,Paket Masak G,1,16.493846153846153
+Kebutuhan Pokok G,Paket Masak H,1,12.252571428571429
+Kebutuhan Pokok G,Paket Masak I,1,11.285263157894736
+Minuman D,Snack H,1,10.142857142857142
+Paket Masak D,Sayur & Buah I,1,0.6476380331037815
+Paket Masak D,Snack B,1,0.09470178785951523
+Bumbu Dapur D,Sayur & Buah I,1,0.9995338429983218
+Bumbu Dapur D,Snack F,1,0.9682984104046243
+Bumbu Dapur D,Snack I,1,7.746387283236994
+Kebutuhan Pokok H,Unggas B,1,0.32802986261971057
+Kebutuhan Pokok H,Unggas C,1,0.36104937024314676
+Minuman B,Unggas E,1,0.10775090956602143
+Bumbu Dapur F,Minuman A,1,0.1464857626933377
+Bumbu Dapur F,Minuman D,1,0.22118380062305296
+Minuman C,Unggas A,1,0.12379907621247113
+Minuman D,Paket Masak A,1,0.23202614379084968
+Minuman D,Paket Masak G,1,2.730769230769231
+Minuman D,Paket Masak H,1,2.0285714285714285
+Minuman D,Snack E,1,0.8554216867469879
+Bumbu Dapur D,Minuman E,1,0.40770459385457863
+Bumbu Dapur D,Minuman G,1,4.426507018992568
+Bumbu Dapur C,Paket Masak H,1,0.9367409349060726
+Bumbu Dapur C,Sayur & Buah G,1,4.098241590214068
+Daging Beku E,Minuman H,1,1.2408564814814815
+Daging Beku E,Paket Masak H,1,0.531795634920635
+Daging Beku E,Snack B,1,0.08779644916142558
+Minuman B,Snack H,1,7.434812760055478
+Kebutuhan Pokok I,Snack I,1,68.72435897435898
+Kebutuhan Pokok B,Minuman F,1,0.20649075500770417
+Kebutuhan Pokok B,Paket Masak H,1,0.3244854721549637
+Paket Masak D,Unggas F,1,0.09793550744496209
+Paket Masak E,Sayur & Buah H,1,0.737954295154185
+Paket Masak E,Sayur & Buah I,1,0.7617592724172233
+Bumbu Dapur D,Minuman C,1,0.15492774566473988
+Bumbu Dapur D,Minuman D,1,0.20520231213872833
+Minuman E,Snack F,1,4.408305921052632
+Minuman E,Snack H,1,20.152255639097746
+Minuman F,Paket Masak D,1,0.36503234593122236
+Kebutuhan Pokok I,"Susu, Roti, dan Olahannya B",1,0.3612318474342127
+Kebutuhan Pokok I,"Susu, Roti, dan Olahannya D",1,0.3714830214830215
+Kebutuhan Pokok I,Unggas B,1,0.4121400838042517
+Kebutuhan Pokok I,Unggas C,1,0.4536261318439536
+Makanan Beku A,Minuman H,1,0.8900788709007887
+Paket Masak H,Sayur & Buah F,1,0.7074232926426922
+Paket Masak H,Sayur & Buah G,1,38.28928571428571
+Paket Masak H,Sayur & Buah H,1,9.572321428571428
+Paket Masak H,Sayur & Buah I,1,9.88110599078341
+Paket Masak H,Snack D,1,1.6557528957528957
+Paket Masak H,Snack F,1,9.572321428571428
+Paket Masak H,Snack I,1,76.57857142857142
+Paket Masak H,Unggas B,1,0.45924180766759476
+Paket Masak F,Sayur & Buah I,1,0.7469518567546855
+Paket Masak G,Sayur & Buah D,1,0.9960052025269417
+Paket Masak G,Sayur & Buah E,1,1.1025298231180585
+Paket Masak G,Snack C,1,2.051473402219671
+Paket Masak G,Snack E,1,4.9680259499536605
+Paket Masak G,Unggas B,1,0.6182101257063776
+Paket Masak H,Sayur & Buah A,1,1.3260358688930118
+Paket Masak H,Sayur & Buah B,1,1.0043091334894614
+Kebutuhan Pokok H,Unggas D,1,0.4341188856494979
+Kebutuhan Pokok I,Paket Masak C,1,0.5497948717948717
+Kebutuhan Pokok I,Sayur & Buah C,1,0.7721838087006626
+Kebutuhan Pokok I,Sayur & Buah F,1,0.634867057499852
+Bumbu Dapur F,Paket Masak G,1,1.2845674574646537
+Bumbu Dapur C,Sayur & Buah H,1,1.024560397553517
+Bumbu Dapur C,Sayur & Buah I,1,1.057610732958469
+Paket Masak F,Sayur & Buah H,1,0.7236096112311015
+Minuman A,Snack F,1,1.4694353070175439
+Minuman B,Paket Masak I,1,1.3695707715891672
+Minuman B,Sayur & Buah A,1,0.22529735636531753
+Sayur & Buah A,Snack A,1,0.20445486965310755
+Sayur & Buah A,Snack C,1,0.23090176821520106
+Sayur & Buah A,Snack D,1,0.25087165087165086
+Kebutuhan Pokok H,Makanan Beku F,1,0.5834557823129252
+Kebutuhan Pokok H,Minuman C,1,1.0939795918367348
+Paket Masak I,Snack I,1,70.53289473684211
+Paket Masak I,Unggas B,1,0.42298587548331096
+Paket Masak I,Unggas D,1,0.5597848788638262
+Makanan Beku C,Sayur & Buah H,1,0.4284287084398977
+Makanan Beku C,Sayur & Buah I,1,0.44224898935731377
+Makanan Beku C,Snack H,1,1.9585312385823894
+Daging Beku D,Paket Masak I,1,0.4485398711404903
+Minuman A,Paket Masak G,1,1.8085357624831309
+Bumbu Dapur F,Sayur & Buah H,1,1.0437110591900312
+Bumbu Dapur F,Snack A,1,0.1471310744232643
+Paket Masak H,Unggas D,1,0.607766439909297
+Paket Masak I,Sayur & Buah A,1,1.2213488266119845
+Paket Masak I,Sayur & Buah B,1,0.9250215703192407
+Paket Masak I,Sayur & Buah C,1,0.7925044352454169
+Paket Masak I,Sayur & Buah F,1,0.6515740853287955
+Paket Masak I,Snack C,1,1.4036396962555642
+Makanan Beku A,Paket Masak G,1,0.5135070409043012
+Bumbu Dapur E,Minuman E,1,0.4327171456247982
+Bumbu Dapur E,Minuman H,1,2.192433537832311
+Paket Masak B,Sayur & Buah H,1,0.7128324468085107
+Paket Masak B,Snack F,1,0.7128324468085107
+Paket Masak B,Unggas F,1,0.1112714063310846
+Paket Masak C,Sayur & Buah H,1,0.6700625
+Paket Masak C,Sayur & Buah I,1,0.6916774193548387
+Minuman I,Snack C,1,10.667661691542289
+Minuman I,Snack G,1,268.025
+Minuman I,Unggas E,1,4.439337474120083
+Paket Masak A,Snack F,1,1.0948733660130718
+Bumbu Dapur E,Kebutuhan Pokok H,1,0.6711531238262176
+Kebutuhan Pokok A,Minuman F,1,0.20241669026715756
+Kebutuhan Pokok A,Paket Masak H,1,0.31808337041981904
+Kebutuhan Pokok A,Paket Masak I,1,0.2929715253866754
+Daging Beku A,Kebutuhan Pokok H,1,0.40517762660619805
+Makanan Beku F,Paket Masak I,1,0.7523508771929824
+Bumbu Dapur E,Snack F,1,1.0277032208588956
+Minuman H,"Susu, Roti, dan Olahannya E",1,1.3309745499689634
+Minuman H,Unggas A,1,1.650654349499615
+Minuman I,Paket Masak I,1,56.42631578947368
+Minuman I,Sayur & Buah I,1,69.16774193548387
+Minuman I,Snack A,1,9.445814977973567
+Kebutuhan Pokok H,Paket Masak H,1,6.2513119533527695
+Kebutuhan Pokok H,Sayur & Buah A,1,0.9471684777807227
+Kebutuhan Pokok H,Sayur & Buah E,1,0.5850158245116228
+Kebutuhan Pokok H,Sayur & Buah F,1,0.5053023518876373
+Kebutuhan Pokok H,Sayur & Buah I,1,7.057932850559578
+Kebutuhan Pokok H,Snack A,1,0.9638586712217927
+Daging Beku A,Sayur & Buah I,1,0.640442054958184
+Daging Beku A,Kebutuhan Pokok G,1,0.7941481481481482
+Kebutuhan Pokok H,Minuman F,1,3.978107606679035
+Kebutuhan Pokok H,Minuman G,1,31.25655976676385
+Kebutuhan Pokok H,Minuman H,1,14.586394557823128
+Kebutuhan Pokok H,Paket Masak A,1,0.7150193410697613
+Kebutuhan Pokok H,Paket Masak B,1,0.4655232305688233
+Kebutuhan Pokok H,Paket Masak D,1,0.40973018420851487
+Kebutuhan Pokok H,Paket Masak F,1,0.47256137876316834
+Kebutuhan Pokok H,Paket Masak G,1,8.415227629513344
+Makanan Beku E,Snack F,1,0.6227346654275093
+Makanan Beku F,Minuman A,1,0.12539181286549708
+Daging Beku A,Paket Masak G,1,0.7636039886039886
+Daging Beku A,Paket Masak H,1,0.5672486772486772
+Sayur & Buah E,Snack F,1,0.8958054812834224
+Bumbu Dapur B,Minuman F,1,0.6519306780176345
+Bumbu Dapur B,Sayur & Buah H,1,1.1205058528428093
+Kebutuhan Pokok C,Minuman H,1,0.7751988430947216
+Bumbu Dapur C,Kebutuhan Pokok H,1,0.6691006677900518
+Bumbu Dapur C,Minuman H,1,2.1857288481141692
+Sayur & Buah D,Snack B,1,0.12215158144198342
+Sayur & Buah E,Snack B,1,0.1352159217031581
+Makanan Beku D,Paket Masak H,1,0.5071428571428571
+Daging Beku B,Minuman E,1,0.17677417227278724
+Daging Beku B,Paket Masak G,1,0.5167245035666088
+Daging Beku B,Paket Masak H,1,0.38385248836376656
+Makanan Beku F,Snack B,1,0.1348553459119497
+Daging Beku E,Snack I,1,4.653211805555555
+Daging Beku E,Minuman A,1,0.081635294834308
+Daging Beku E,Minuman B,1,0.09035362729234088
+Makanan Beku C,Minuman H,1,0.9139812446717818
+Kebutuhan Pokok H,Snack I,1,54.69897959183673
+Kebutuhan Pokok H,"Susu, Roti, dan Olahannya A",1,0.3175557596042771
+Bumbu Dapur C,Kebutuhan Pokok G,1,1.3114373088685016
+Kebutuhan Pokok A,Snack F,1,0.34790368639667707
+Minuman E,Paket Masak F,1,0.3046777310446743
+Minuman E,Sayur & Buah B,1,0.46251078515962035
+Minuman E,Sayur & Buah C,1,0.39625221762270846
+Minuman E,Sayur & Buah F,1,0.32578704266439773
+Minuman E,Snack D,1,0.7625177809388336
+Makanan Beku F,Sayur & Buah H,1,0.8934166666666666
+Makanan Beku F,Snack A,1,0.12594419970631424
+Daging Beku C,Minuman H,1,1.0298751200768492
+Daging Beku B,Sayur & Buah G,1,1.6793546365914787
+Daging Beku B,Sayur & Buah I,1,0.4333818417010268
+Bumbu Dapur A,Minuman C,1,0.19563868613138685
+Sayur & Buah G,Unggas F,1,6.537195121951219
+Bumbu Dapur B,Kebutuhan Pokok I,1,0.9193894177171769
+Bumbu Dapur A,Kebutuhan Pokok H,1,0.7985252495158648
+Kebutuhan Pokok C,Sayur & Buah G,1,1.453497830802603
+Sayur & Buah H,"Susu, Roti, dan Olahannya E",1,0.6238943202979516
+Sayur & Buah H,Unggas B,1,0.5022957271364318
+Snack F,Unggas F,1,1.6342987804878049
+Snack H,Unggas A,1,3.537116463213461
+Snack H,Unggas B,1,2.296209038337974
+Snack I,"Susu, Roti, dan Olahannya F",1,9.242241379310345
+Snack I,Unggas B,1,4.018365817091454
+Snack I,Unggas D,1,5.317956349206349
+Bumbu Dapur B,Snack C,1,0.17838899149736268
+Sayur & Buah G,Snack I,1,335.03125
+Sayur & Buah G,Unggas A,1,3.0949769053117784
+Sayur & Buah G,Unggas D,1,2.6589781746031744
+Sayur & Buah G,Unggas E,1,2.774585921325052
+Sayur & Buah H,Snack A,1,1.47590859030837
+Sayur & Buah H,"Susu, Roti, dan Olahannya A",1,0.48625725689404936
+Sayur & Buah H,"Susu, Roti, dan Olahannya B",1,0.44025131406044676
+Minuman H,Snack G,1,89.34166666666667
+Minuman H,Snack I,1,178.68333333333334
+Bumbu Dapur E,Sayur & Buah G,1,4.110812883435583
+Bumbu Dapur E,Sayur & Buah H,1,1.0277032208588956
+Bumbu Dapur E,Sayur & Buah I,1,1.0608549376607956
+Bumbu Dapur E,Snack A,1,0.14487446285235533
+Kebutuhan Pokok G,Unggas E,1,0.8878674948240166
+Kebutuhan Pokok G,Unggas F,1,2.0919024390243903
+Sayur & Buah I,"Susu, Roti, dan Olahannya C",1,0.4202171442009956
+Sayur & Buah I,"Susu, Roti, dan Olahannya D",1,0.4673496076721883
+Sayur & Buah I,Unggas B,1,0.5184988151085748
+Snack A,"Susu, Roti, dan Olahannya F",1,0.16285887893057877
+Bumbu Dapur A,Minuman D,1,0.2591240875912409
+Daging Beku F,Snack H,1,6.489709443099273
+Kebutuhan Pokok I,Snack A,1,1.2110019202530216
+Kebutuhan Pokok I,Snack F,1,8.590544871794872
+Kebutuhan Pokok D,Sayur & Buah H,1,0.4235540455120101
+Kebutuhan Pokok F,Paket Masak H,1,0.8060902255639097
+Kebutuhan Pokok F,Paket Masak I,1,0.7424515235457064
+Kebutuhan Pokok F,Sayur & Buah G,1,3.526644736842105
+Kebutuhan Pokok F,Snack A,1,0.12428703918386275
+Kebutuhan Pokok B,Snack D,1,0.0613891433806688
+Kebutuhan Pokok B,Snack E,1,0.13683122319787624
+Sayur & Buah I,"Susu, Roti, dan Olahannya A",1,0.5019429748583735
+Makanan Beku E,Minuman I,1,3.9855018587360593
+Makanan Beku E,Paket Masak G,1,0.7664426651415499
+Kebutuhan Pokok D,Sayur & Buah I,1,0.43721707923820397
+Daging Beku B,Kebutuhan Pokok G,1,0.5373934837092732
+Daging Beku C,Snack F,1,0.48275396253602304
+Daging Beku D,Kebutuhan Pokok G,1,0.6817806041335454
+Kebutuhan Pokok C,Snack I,1,2.906995661605206
+Kebutuhan Pokok F,Minuman A,1,0.12374192059095106
+Snack C,"Susu, Roti, dan Olahannya E",1,0.09932645895290772
+Snack C,Unggas F,1,0.26018687052542167
+Bumbu Dapur A,Minuman I,1,7.8255474452554745
+Minuman F,Sayur & Buah B,1,0.6391058122205663
+Minuman F,Sayur & Buah D,1,0.47083882301273605
+Minuman F,Snack B,1,0.9194682675814752
+Minuman F,Snack F,1,6.091477272727273
+Daging Beku B,Snack H,1,1.9192624418188329

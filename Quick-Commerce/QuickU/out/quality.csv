@@ -1,0 +1,39 @@
+check,affected,denominator,pct,impact,treatment
+transactions invalid UTC,0,37741,0.0,Integrity,Investigate any failures
+sessions invalid UTC,0,123248,0.0,Integrity,Investigate any failures
+events invalid UTC,0,132777,0.0,Integrity,Investigate any failures
+users invalid UTC,0,11102,0.0,Integrity,Investigate any failures
+sessions to users,0,123248,0.0,Unattributed activity,"Keep fact, exclude missing links from session measures"
+transactions to users,0,37741,0.0,Unattributed activity,"Keep fact, exclude missing links from session measures"
+events to users,0,132777,0.0,Unattributed activity,"Keep fact, exclude missing links from session measures"
+transactions to payment_method,0,37741,0.0,Unattributed activity,"Keep fact, exclude missing links from session measures"
+transactions_item to products,0,107664,0.0,Unattributed activity,"Keep fact, exclude missing links from session measures"
+transactions_item to transactions,0,107664,0.0,Unattributed activity,"Keep fact, exclude missing links from session measures"
+events to sessions,35589,132777,26.8035879708082,Unattributed activity,"Keep fact, exclude missing links from session measures"
+transactions to sessions,7898,37741,20.92684348586418,Unattributed activity,"Keep fact, exclude missing links from session measures"
+events linked user conflict,0,97188,0.0,Integrity,Investigate any failures
+events precedes visit,0,97188,0.0,Integrity,Investigate any failures
+events before signup,0,132777,0.0,Integrity,Investigate any failures
+orders linked user conflict,0,29843,0.0,Integrity,Investigate any failures
+orders precedes visit,0,29843,0.0,Integrity,Investigate any failures
+orders before signup,0,37741,0.0,Integrity,Investigate any failures
+visit before signup,0,123248,0.0,Integrity,Investigate any failures
+missing medium,15286,123248,12.402635336881735,Instagram only,"Keep source, unknown medium"
+missing campaign name,104483,123248,84.77460080488122,Only CPC named,Use source and medium
+line math,0,107664,0.0,Integrity,Investigate any failures
+nonpositive price or units,0,107664,0.0,Integrity,Investigate any failures
+bad status,0,37741,0.0,Integrity,Investigate any failures
+duplicate session orders,0,37741,0.0,Integrity,Investigate any failures
+duplicate SKU in order,0,107664,0.0,Integrity,Investigate any failures
+missing items,4,37741,0.010598553297474894,Unknown units,Exclude from item results
+zero completed,4,37741,0.010598553297474894,AOV dilution,"Count as recorded, flag"
+item mismatch,20,37741,0.05299276648737447,SKU allocation,"Header for GMV, lines for products, verify source"
+checkout after outcome,0,37741,0.0,Leakage,Investigate
+negative tenure,0,37741,0.0,Chronology,Review
+cancel without order,49,11543,0.42449969678593086,Event overcount,Use header outcome only
+cancel time differs,0,11494,0.0,Integrity,Investigate any failures
+total_amount outside 1.5 IQR,78,37741,0.20667178930076044,Tail observations,Keep plausible values
+product_qty outside 1.5 IQR,25299,107664,23.498105216228264,Tail observations,Keep plausible values
+product_price outside 1.5 IQR,0,107664,0.0,Tail observations,Keep plausible values
+product_amount outside 1.5 IQR,1715,107664,1.5929187100609303,Tail observations,Keep plausible values
+age outside 1.5 IQR,0,11102,0.0,Tail observations,Keep plausible values

@@ -1,0 +1,8 @@
+table,rows,cols,key,duplicates,duplicate_key,null_key
+transactions,37741,7,transactions_id,0,0,0
+transactions_item,107664,6,transaction_items_id,0,0,0
+sessions,123248,6,sessions_id,0,0,0
+events,132777,5,event_id,0,0,0
+users,11102,4,user_id,0,0,0
+products,75,3,product_id,0,0,0
+payment_method,5,2,payment_method_id,0,0,0

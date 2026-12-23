@@ -1,0 +1,101 @@
+# %% Report figures. Read exported data so each chart can be regenerated separately.
+import pandas as pd, numpy as np
+from pathlib import Path
+import matplotlib.pyplot as plt
+from matplotlib.ticker import PercentFormatter
+P=Path('figures');P.mkdir(exist_ok=True)
+def read(k):return pd.read_csv('out/'+k+'.csv')
+def last(k):return read(k).query('year==2022')
+navy='#142f4a';teal='#008679';red='#ce5238';blue='#4278b4'
+plt.rcParams.update({'font.size':10,'axes.spines.top':False,'axes.spines.right':False,'axes.spines.left':False,'axes.spines.bottom':False,'axes.titleweight':'bold','axes.titlecolor':navy,'text.color':navy,'axes.labelcolor':navy,'xtick.color':navy,'ytick.color':navy,'axes.axisbelow':True})
+def start(h=3.2,n=2):
+    return plt.subplots(1,n,figsize=(10,h),layout='constrained')[1]
+def end(name):
+    plt.savefig(P/(name+'.png'),dpi=170,bbox_inches='tight',pad_inches=.08);plt.close()
+def bars(ax,x,y,title,unit='Orders cancelled (%)',color=teal):
+    y=np.array(y)
+    bar=ax.barh(x,y,color=color,height=.6)
+    ax.invert_yaxis();ax.bar_label(bar,fmt='%.1f',padding=3,fontsize=9)
+    ax.set(xlim=(0,y.max()*1.27),xlabel=unit)
+    ax.set_title(title,loc='left',fontsize=12);ax.grid(axis='x',alpha=.2)
+def line(ax,d,fields,names,title,unit):
+    for k,n,c in zip(fields,names,[teal,red,blue]):
+        ax.plot(range(len(d)),d[k],label=n,c=c,lw=2)
+    ax.set_xticks(range(0,len(d),6),[v[2:].replace('-','/') for v in d.month[::6]])
+    ax.set(xlabel='Month (YY/MM)',ylabel=unit,ylim=(0,None))
+    ax.set_title(title,loc='left',fontsize=12);ax.grid(alpha=.2)
+    if len(fields)>1:ax.legend(frameon=False,fontsize=9)
+b=read('year').tail(3)
+l,r=start()
+bars(l,b.year.astype(str),b.gmv/1e6,'Completed merchandise value','IDR million')
+bars(r,b.year.astype(str),b.cancel_rate*100,'Order cancellation',color=red)
+end('annual')
+d=read('month').tail(36).copy()
+d['value']=d.gmv/1e6
+d[['cancel_rate','completion']]*=100
+l,r=start()
+line(l,d,['completed','cancelled'],['Completed','Cancelled'],'Monthly orders','Transactions')
+line(r,d,['value'],['GMV'],'Completed GMV','IDR million')
+end('trend')
+l,r=start()
+line(l,d,['completion','cancel_rate'],['Completed','Cancelled'],'Order outcomes','Share of orders (%)')
+line(r,d,['registered'],['Registered'],'New accounts','Registrations')
+end('rates')
+l,r=start()
+b=last('by_value_band')
+bars(l,['<50','50–99','100–149','150–199','200+'],100*b.cancel_rate,'Basket value (IDR thousands)',color=red)
+b=last('by_payment_method')
+bars(r,b.payment_method,100*b.cancel_rate,'Payment method')
+end('basket')
+b=read('segments').sort_values('cancel_rate',ascending=False)
+l,r=start(4)
+bars(l,b.segment,b.users,'RFM and service groups','Registered users')
+bars(r,b.segment,b.cancel_rate*100,'2022 cancellations',color=red)
+end('rfm')
+b=last('channels').sort_values('conversion',ascending=False)
+l,r=start()
+names=b.channel.str.replace(' Organic Social',' organic')
+bars(l,names,b.conversion*100,'Visit conversion','Linked completions per 100 visits')
+bars(r,names,b.gmv_visit/1000,'Completed GMV per visit','IDR thousands')
+end('traffic')
+l,r=start()
+for ax,k,f,title in [(l,'cohorts','purchase90','Purchase after registration'),(r,'retention_year','repeat90','Repeat after first purchase')]:
+    b=read(k).tail(3);bars(ax,b.year.astype(str),b[f]*100,title,'Eligible cohort within 90 days (%)')
+end('retention')
+b=read('models').query("period=='test'").iloc[:4]
+l,r=start()
+bars(l,b.model,b.ap*100,'Test average precision','Average precision (%)')
+b=read('importance')
+bars(r,b.feature.str.replace('_',' '),b['drop']*100,'Forest feature importance','Decrease in AP (percentage points)')
+end('models')
+l,r=start(3.6)
+b=read('models').query("period=='test' and model=='Forest'").iloc[0]
+mat=np.array([[b.tn,b.fp],[b.fn,b.tp]])
+l.imshow(mat,cmap='GnBu',vmin=0)
+for (row,col),value in np.ndenumerate(mat):l.text(col,row,f'{value:,}',ha='center',va='center',color='white' if value>1500 else navy,fontsize=16)
+l.set(xticks=[0,1],xticklabels=['Standard','Flagged'],yticks=[0,1],yticklabels=['Completed','Cancelled'],xlabel='Forest decision',ylabel='Observed outcome',title='Orders in H2 2022')
+r.plot([0,1],[0,1],'--',color='grey',label='Ideal')
+for k,color in [('Forest',teal),('Boost',red)]:
+    b=read('calibration').query("period=='test' and model==@k")
+    r.plot(b.score,b.observed,'o-',c=color,label=k)
+r.set(title='Calibration by score group',xlabel='Mean model score',ylabel='Observed cancellation fraction')
+r.legend(frameon=False)
+end('calibration')
+b=read('demand').groupby('month').sum(numeric_only=True).reset_index()
+l,r=start()
+line(l,b,['sold','attempt_cancel'],['Completed','Cancelled'],'Monthly product units','Units')
+v=read('volatility').query("series=='sold'").head(5)
+bars(r,v.category.str.replace('Susu, Roti, dan Olahannya','Susu / Roti'),v.cv*100,'Most variable categories','Monthly SD / mean in 2022 (%)',red)
+end('demand')
+fig,axes=plt.subplots(5,2,figsize=(10,9),layout='constrained')
+for ax,(cat,b) in zip(axes.flat,read('demand').groupby('product_category')):
+    f=read('forecast').query("series=='sold' and category==@cat")
+    ax.plot(range(12),b.sold.tail(12),c=teal)
+    ax.plot(range(12),b.attempt_cancel.tail(12),c=red,alpha=.75)
+    ax.fill_between([12,13,14],f.low,f.high,color=blue,alpha=.2)
+    ax.plot([12,13,14],f.forecast,'o-',c=blue,ms=3)
+    ax.set_xticks([0,3,6,9,12,14],['Jan 22','Apr','Jul','Oct','Jan 23','Mar'])
+    ax.set(ylim=(0,None),ylabel='Units')
+    ax.set_title(cat,loc='left',fontsize=10);ax.grid(alpha=.15)
+fig.legend(['Completed','Cancelled','Error band','Completed forecast'],loc='outside upper center',ncols=4,frameon=False)
+end('panels')
