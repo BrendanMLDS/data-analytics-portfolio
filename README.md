@@ -2,8 +2,6 @@
 
 I use SQL and Python to investigate changes in sales, customer behavior and credit risk. These five case studies connect a business decision to the queries, calculations and evidence behind it.
 
-**Start with [EcommerceU](E-Commerce/EcommerceU/EcommerceU_Report.pdf) for customer analytics or [RevoFin](FinTech/RevoFin/notebooks/revofin_loan_analysis.ipynb) for credit risk.**
-
 ## Projects
 
 | Case study | Finding and business decision | Explore the work |
