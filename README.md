@@ -1,22 +1,38 @@
-# Data Analyst Portfolio
+# Brendan Ramdani Syahrul | Data Analyst Portfolio
 
-Five case studies on customer behavior, pricing, sales performance and lending risk. Each project starts with a business decision and includes supporting evidence.
+I use SQL and Python to investigate changes in sales, customer behavior and credit risk. These five case studies connect a business decision to the queries, calculations and evidence behind it.
 
-| Industry | Project and decision | Start here |
+**Start with [EcommerceU](E-Commerce/EcommerceU/EcommerceU_Report.pdf) for customer analytics or [RevoFin](FinTech/RevoFin/notebooks/revofin_loan_analysis.ipynb) for credit risk.**
+
+## Projects
+
+| Case study | Finding and business decision | Explore the work |
 |---|---|---|
-| E-commerce | [Olist](E-Commerce/Olist) · Which sellers should the team review first after a decline in daily orders? | [Presentation](E-Commerce/Olist/deepp.pptx) · [Category gaps](E-Commerce/Olist/results/categories.csv) |
-| E-commerce | [EcommerceU](E-Commerce/EcommerceU) · How much of the GMV decline came from first orders? | [Report](E-Commerce/EcommerceU/EcommerceU_Report.pdf) · [Executive slides](E-Commerce/EcommerceU/EcommerceU_Executive_Review.pptx) |
-| Quick commerce | [QuickU](Quick-Commerce/QuickU) · Where should the team investigate cancellations and demand variability? | [Report](Quick-Commerce/QuickU/QuickU_Report.pdf) · [Dashboard](Quick-Commerce/QuickU/QuickU_Dashboard.html) · [Slides](Quick-Commerce/QuickU/QuickU_Presentation.pptx) |
-| B2B SaaS | [PeopleU](B2B-SaaS/PeopleU) · What would narrower discounts mean for subscription revenue at fixed volume? | [Pricing review](B2B-SaaS/PeopleU/PeopleU_Pricing_Review.pdf) · [Evidence](B2B-SaaS/PeopleU/PeopleU_Aggregates.xlsx) · [Slides](B2B-SaaS/PeopleU/PeopleU_Presentation.pptx) |
-| FinTech | [RevoFin](FinTech/RevoFin) · How does loan grade affect the comparison of adverse outcomes across products? | [Analysis](FinTech/RevoFin/README.md) · [Notebook](FinTech/RevoFin/notebooks/revofin_loan_analysis.ipynb) · [Executive slides](FinTech/RevoFin/RevoFin_Presentation.pptx) · [Detailed report](FinTech/RevoFin/RevoFin_Report.pptx) |
+| [EcommerceU](E-Commerce/EcommerceU) · E-commerce | First-order merchandise value fell **50%** in 2022. First-time buyers declined 8.6%, while their average order value fell 44.9%. Investigate which products new buyers chose before increasing acquisition spend. | [SQL](E-Commerce/EcommerceU/analysis.sql) · [Python](E-Commerce/EcommerceU/analysis.py) · [Excel](E-Commerce/EcommerceU/EcommerceU_Evidence.xlsx) · [Slides](E-Commerce/EcommerceU/EcommerceU_Executive_Review.pptx) |
+| [Olist](E-Commerce/Olist) · Marketplace | Daily orders fell **9.7%** while average order value rose 5.1%. Ten sellers accounted for 52% of the shortfall in two categories, giving the category team a shortlist for review. | [SQL](E-Commerce/Olist/analysis.sql) · [Python](E-Commerce/Olist/analysis.py) · [Category gaps](E-Commerce/Olist/results/categories.csv) · [Slides](E-Commerce/Olist/deepp.pptx) |
+| [QuickU](Quick-Commerce/QuickU) · Quick commerce | Orders rose **34%** in 2022, yet completed sales fell **Rp46.2 million**. Cancellations rose from 25.6% to 39.6%. Review cancellation risk alongside basket size when planning demand. | [SQL](Quick-Commerce/QuickU/views.sql) · [Notebook](Quick-Commerce/QuickU/QuickU.ipynb) · [Dashboard](Quick-Commerce/QuickU/QuickU_Dashboard.html) · [Report](Quick-Commerce/QuickU/QuickU_Report.pdf) · [Slides](Quick-Commerce/QuickU/QuickU_Presentation.pptx) |
+| [PeopleU](B2B-SaaS/PeopleU) · B2B SaaS | A targeted discount would raise modeled sales by **21.9%** at unchanged volume. Test whether enough customers still buy at the higher price before scaling the offer. | [SQL](B2B-SaaS/PeopleU/analysis.sql) · [Python](B2B-SaaS/PeopleU/analysis.py) · [Excel](B2B-SaaS/PeopleU/PeopleU_Aggregates.xlsx) · [Report](B2B-SaaS/PeopleU/PeopleU_Pricing_Review.pdf) · [Slides](B2B-SaaS/PeopleU/PeopleU_Presentation.pptx) |
+| [RevoFin](FinTech/RevoFin) · Lending | The gap in adverse outcomes between car and credit card loans fell from **2.18 to 0.04 percentage points** when comparing only grades A and B. Review borrower mix before tightening car loan rules. | [PostgreSQL](FinTech/RevoFin/sql/06_advanced_analysis.sql) · [Notebook](FinTech/RevoFin/notebooks/revofin_loan_analysis.ipynb) · [Executive slides](FinTech/RevoFin/RevoFin_Presentation.pptx) · [Detailed report](FinTech/RevoFin/RevoFin_Report.pptx) |
 
-Download HTML files and open them locally in a browser. The findings describe historical data. Recovery and pricing scenarios are estimates under stated assumptions.
+## How the analysis works
 
-## Reproducing the analyses
+- **SQL joins and window functions** — The [EcommerceU query](E-Commerce/EcommerceU/analysis.sql) sums line items before joining orders to sessions. It ranks purchases across the full history before filtering by year so returning buyers keep their correct classification.
+- **Python and pandas** — The [PeopleU model](B2B-SaaS/PeopleU/analysis.py) separates new agreements from renewals and compares five pricing policies across four sales volumes. It checks the baseline against the original workbook.
+- **Statistical analysis** — The [RevoFin comparison](FinTech/RevoFin/outputs/reports/sensitivity.csv) includes confidence intervals. For grades A and B, the interval spans zero, so the data leave the direction of the risk difference uncertain.
+- **Data validation** — The [QuickU checks](Quick-Commerce/QuickU/checks.py) reconcile order totals and check customer counts, cancellations and forecast coverage before reporting results.
 
-QuickU and RevoFin include their original code, notebooks, setup instructions and aggregate outputs. Follow the README inside each project.
+Download the HTML dashboard and open it in a browser to use the filters.
 
-The Python and SQLite scripts for Olist, EcommerceU and PeopleU were reconstructed from the source CSVs and the earlier analyses. They reproduce the main findings and check them against the original presentations, reports or workbooks. They do not rebuild every exhibit. Each project contains its own analysis.py and analysis.sql. From the project directory, use Python 3.11 or later with SQLite 3.32 or later.
+<details>
+<summary><strong>Technical notes, source files and run instructions</strong></summary>
+
+### Reproducing the analyses
+
+[QuickU](Quick-Commerce/QuickU/README.md) and [RevoFin](FinTech/RevoFin/README.md) include the original pipelines and notebooks. Each project README covers setup and dependencies.
+
+For Olist, EcommerceU and PeopleU, the Python and SQLite scripts were reconstructed from the source data and checked against the earlier reports. They reproduce the central metrics and selected tables. The presentations contain additional exhibits.
+
+Run the following commands from the relevant project folder with Python 3.11 or later and SQLite 3.32 or later.
 
 ```bash
 python -m pip install pandas==2.2.3
@@ -42,3 +58,5 @@ First purchases use all available completed orders, including December 2019. The
 Use contract.csv, leads.csv, stage.csv, funnel_new.csv, discounts.csv, discount_type.csv, industries.csv, sessions_source.csv and google_analytics.csv.
 
 Registration cohorts and signing periods use different dates. The signing analysis ends in 2022. The renewal table includes 2023 follow-up. Scenario D raises modeled GMV by 133,833,750 source currency units at unchanged volume. The analysis does not establish the effect of price on demand. The public workbook omits individual contracts, matched renewals, lead records and browsing paths.
+
+</details>
