@@ -2,6 +2,10 @@
 
 I use SQL and Python to investigate changes in sales, customer behavior and credit risk. These five case studies connect a business decision to the queries, calculations and evidence behind it.
 
+## Portfolio website
+
+Open [index.html](index.html) in a browser to explore the responsive portfolio site. It uses no build tools or dependencies; project cards link directly to the analysis and reports in this repository.
+
 ## Projects
 
 | Case study | Finding and business decision | Explore the work |
