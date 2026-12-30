@@ -4,7 +4,7 @@ I use SQL, Python and Excel to investigate changes in sales, customer behavior a
 
 ## Portfolio website
 
-Open [index.html](index.html) in a browser to explore the responsive portfolio site. It uses no build tools or dependencies; project cards link directly to the analysis and reports in this repository.
+[Visit my portfolio](https://brendanmlds.github.io/data-analytics-portfolio/) to explore five case studies. Choose **Excel dashboards** to find the QuickU, Olist and RevoFin workbooks.
 
 ## Projects
 

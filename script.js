@@ -14,7 +14,8 @@ filterButtons.forEach((button) => {
     });
 
     projectCards.forEach((card) => {
-      const visible = category === "all" || card.dataset.category === category;
+      const visible = category === "all" || card.dataset.category === category ||
+        (category === "interactive" && !!card.querySelector(".open-live"));
       card.hidden = !visible;
       if (visible) visibleCount += 1;
     });

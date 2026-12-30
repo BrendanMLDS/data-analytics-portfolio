@@ -259,3 +259,17 @@ h1, h2, h3, p { margin-top: 0; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
 }
+
+/* Interactive project navigation */
+.filters { flex-wrap: wrap; }
+.project-links { align-items: center; }
+.project-links a { font-size: 12px; padding-block: 5px; }
+.project-links a.open-live { background: var(--ink); color: var(--white); border-radius: 20px; padding: 10px 14px; }
+.project-links a.open-live:hover { background: #355d49; }
+.project-links a.open-live span { color: #ffd6ae; }
+.hero h1 { font-size: clamp(40px, 5.5vw, 69px); }
+@media (max-width: 650px) { .hero h1 { font-size: clamp(32px, 10.4vw, 61px); } }
+:focus-visible { outline: 3px solid #b44920; outline-offset: 4px; }
+.explain { margin-top: 18px; font-size: 14px; line-height: 1.6; }
+.explain summary { cursor: pointer; color: #355d49; font-weight: 600; }
+.explain p { margin: 10px 0; }
