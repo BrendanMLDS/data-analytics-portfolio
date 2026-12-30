@@ -1,6 +1,6 @@
 # Brendan Ramdani Syahrul | Data Analyst Portfolio
 
-I use SQL and Python to investigate changes in sales, customer behavior and credit risk. These five case studies connect a business decision to the queries, calculations and evidence behind it.
+I use SQL, Python and Excel to investigate changes in sales, customer behavior and credit risk. These five case studies connect a business decision to the queries, calculations and evidence behind it.
 
 ## Portfolio website
 
@@ -11,10 +11,18 @@ Open [index.html](index.html) in a browser to explore the responsive portfolio s
 | Case study | Finding and business decision | Explore the work |
 |---|---|---|
 | [EcommerceU](E-Commerce/EcommerceU) · E-commerce | First-order merchandise value fell **50%** in 2022. First-time buyers declined 8.6%, while their average order value fell 44.9%. Investigate which products new buyers chose before increasing acquisition spend. | [SQL](E-Commerce/EcommerceU/analysis.sql) · [Python](E-Commerce/EcommerceU/analysis.py) · [Excel](E-Commerce/EcommerceU/EcommerceU_Evidence.xlsx) · [Slides](E-Commerce/EcommerceU/EcommerceU_Executive_Review.pptx) |
-| [Olist](E-Commerce/Olist) · Marketplace | Daily orders fell **9.7%** while average order value rose 5.1%. Ten sellers accounted for 52% of the shortfall in two categories, giving the category team a shortlist for review. | [SQL](E-Commerce/Olist/analysis.sql) · [Python](E-Commerce/Olist/analysis.py) · [Category gaps](E-Commerce/Olist/results/categories.csv) · [Slides](E-Commerce/Olist/deepp.pptx) |
-| [QuickU](Quick-Commerce/QuickU) · Quick commerce | Orders rose **34%** in 2022, yet completed sales fell **Rp46.2 million**. Cancellations rose from 25.6% to 39.6%. Review cancellation risk alongside basket size when planning demand. | [SQL](Quick-Commerce/QuickU/views.sql) · [Notebook](Quick-Commerce/QuickU/QuickU.ipynb) · [Dashboard](Quick-Commerce/QuickU/QuickU_Dashboard.html) · [Report](Quick-Commerce/QuickU/QuickU_Report.pdf) · [Slides](Quick-Commerce/QuickU/QuickU_Presentation.pptx) |
+| [Olist](E-Commerce/Olist) · Marketplace | Daily orders fell **9.7%** while average order value rose 5.1%. Ten sellers accounted for 52% of the shortfall in two categories, giving the category team a shortlist for review. | [Excel dashboard](E-Commerce/Olist/Olist_Interactive.xlsx) · [SQL](E-Commerce/Olist/analysis.sql) · [Python](E-Commerce/Olist/analysis.py) · [Category gaps](E-Commerce/Olist/results/categories.csv) · [Slides](E-Commerce/Olist/deepp.pptx) |
+| [QuickU](Quick-Commerce/QuickU) · Quick commerce | Orders rose **34%** in 2022, yet completed sales fell **Rp46.2 million**. Cancellations rose from 25.6% to 39.6%. Review cancellation risk alongside basket size when planning demand. | [Excel dashboard](Quick-Commerce/QuickU/QuickU_Interactive.xlsx) · [SQL](Quick-Commerce/QuickU/views.sql) · [Notebook](Quick-Commerce/QuickU/QuickU.ipynb) · [Dashboard](Quick-Commerce/QuickU/QuickU_Dashboard.html) · [Report](Quick-Commerce/QuickU/QuickU_Report.pdf) · [Slides](Quick-Commerce/QuickU/QuickU_Presentation.pptx) |
 | [PeopleU](B2B-SaaS/PeopleU) · B2B SaaS | A targeted discount would raise modeled sales by **21.9%** at unchanged volume. Test whether enough customers still buy at the higher price before scaling the offer. | [SQL](B2B-SaaS/PeopleU/analysis.sql) · [Python](B2B-SaaS/PeopleU/analysis.py) · [Excel](B2B-SaaS/PeopleU/PeopleU_Aggregates.xlsx) · [Report](B2B-SaaS/PeopleU/PeopleU_Pricing_Review.pdf) · [Slides](B2B-SaaS/PeopleU/PeopleU_Presentation.pptx) |
-| [RevoFin](FinTech/RevoFin) · Lending | The gap in adverse outcomes between car and credit card loans fell from **2.18 to 0.04 percentage points** when comparing only grades A and B. Review borrower mix before tightening car loan rules. | [PostgreSQL](FinTech/RevoFin/sql/06_advanced_analysis.sql) · [Notebook](FinTech/RevoFin/notebooks/revofin_loan_analysis.ipynb) · [Executive slides](FinTech/RevoFin/RevoFin_Presentation.pptx) · [Detailed report](FinTech/RevoFin/RevoFin_Report.pptx) |
+| [RevoFin](FinTech/RevoFin) · Lending | The gap in adverse outcomes between car and credit card loans fell from **2.18 to 0.04 percentage points** when comparing only grades A and B. Review borrower mix before tightening car loan rules. | [Excel dashboard](FinTech/RevoFin/RevoFin_Interactive.xlsx) · [PostgreSQL](FinTech/RevoFin/sql/06_advanced_analysis.sql) · [Notebook](FinTech/RevoFin/notebooks/revofin_loan_analysis.ipynb) · [Executive slides](FinTech/RevoFin/RevoFin_Presentation.pptx) · [Detailed report](FinTech/RevoFin/RevoFin_Report.pptx) |
+
+## Interactive Excel dashboards
+
+Download a workbook and open it in Excel. Each uses embedded summaries and works offline.
+
+- **QuickU** — On **Explore**, filter by year, month, region and payment method. Compare a selected month with the full-year trend.
+- **Olist** — On **Dashboard**, choose **Both focus categories** and change the recovery percentage in G3 to model how much of the sales gap would remain.
+- **RevoFin** — On **GradeMix**, compare car and credit card loans across all grades and then within grades A and B. Change the region on **Portfolio** to repeat the comparison.
 
 ## How the analysis works
 
